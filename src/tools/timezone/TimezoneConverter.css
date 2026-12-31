@@ -5,23 +5,23 @@
   flex-direction: column;
   min-height: 100vh;
   width: 100%;
-  background-color: var(--bg-canvas, #0f172a);
-  color: var(--text-primary, #f1f5f9);
-  font-family: var(--font-family-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  background-color: var(--bg-canvas, #131815);
+  color: var(--text-primary, #d2dad4);
+  font-family: var(--font-family-sans);
   box-sizing: border-box;
 
   /* Local Scoped Aliases mapped to Design Tokens */
-  --tz-bg: var(--bg-canvas, #0f172a);
-  --tz-surface: var(--bg-surface, #1e293b);
-  --tz-surface-secondary: var(--bg-elevated, #0b1120);
-  --tz-surface-hover: var(--bg-surface-hover, #334155);
-  --tz-border: var(--border-subtle, #334155);
-  --tz-border-strong: var(--border-strong, #475569);
-  --tz-text: var(--text-primary, #f1f5f9);
-  --tz-text-strong: var(--text-strong, #f8fafc);
-  --tz-text-muted: var(--text-muted, #94a3b8);
-  --tz-accent: var(--accent, #38bdf8);
-  --tz-accent-on: var(--accent-on, #0f172a);
+  --tz-bg: var(--bg-canvas, #131815);
+  --tz-surface: var(--bg-surface, #1b211d);
+  --tz-surface-secondary: var(--bg-elevated, #0d110f);
+  --tz-surface-hover: var(--bg-surface-hover, #252e28);
+  --tz-border: var(--border-subtle, #2f3a33);
+  --tz-border-strong: var(--border-strong, #435248);
+  --tz-text: var(--text-primary, #d2dad4);
+  --tz-text-strong: var(--text-strong, #e6ece8);
+  --tz-text-muted: var(--text-muted, #96a69c);
+  --tz-accent: var(--accent, #8fb99e);
+  --tz-accent-on: var(--accent-on, #131815);
 }
 
 /* Header */
@@ -52,6 +52,7 @@
   border: 1px solid var(--tz-border-strong);
   padding: 0.5rem 0.85rem;
   border-radius: var(--radius-sm, 6px);
+  font-family: inherit;
   font-size: 0.8125rem;
   font-weight: 600;
   cursor: pointer;
@@ -66,32 +67,33 @@
 }
 
 .tz-now-btn {
-  background-color: var(--accent-solid, #0369a1);
-  border-color: var(--accent-solid-hover, #0284c7);
-  color: var(--accent-solid-on, #ffffff);
+  background-color: var(--accent-solid, #335942);
+  border-color: var(--accent-solid-hover, #406e52);
+  color: var(--accent-solid-on, #f2f6f3);
 }
 
 .tz-now-btn:hover {
-  background-color: var(--accent-solid-hover, #0284c7);
+  background-color: var(--accent-solid-hover, #406e52);
   border-color: var(--tz-accent);
-  color: var(--accent-solid-on, #ffffff);
+  color: var(--accent-solid-on, #f2f6f3);
 }
 
 .tz-copy-btn {
-  background-color: #15803d;
-  border-color: #16a34a;
-  color: #ffffff;
+  background-color: #2d5a3e;
+  border-color: #4c8c64;
+  color: #f2f6f3;
 }
 
 .tz-copy-btn:hover {
-  background-color: #16a34a;
-  border-color: #22c55e;
-  color: #ffffff;
+  background-color: #386e4d;
+  border-color: var(--tz-accent);
+  color: #f2f6f3;
 }
 
 .tz-copy-btn.copied {
-  background-color: #059669;
-  border-color: #10b981;
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-on);
 }
 
 .tz-reset-btn {
@@ -101,9 +103,9 @@
 }
 
 .tz-reset-btn:hover {
-  background-color: var(--status-danger-bg, rgba(239, 68, 68, 0.15));
-  color: var(--status-danger, #f87171);
-  border-color: var(--status-danger, #f87171);
+  background-color: var(--status-danger-bg, rgba(240, 138, 138, 0.15));
+  color: var(--status-danger, #f08a8a);
+  border-color: var(--status-danger, #f08a8a);
 }
 
 /* Controls Bar (Search + Manual Input) */
@@ -137,7 +139,7 @@
 
 .tz-search-input-box:focus-within {
   border-color: var(--tz-accent);
-  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+  box-shadow: 0 0 0 2px var(--accent-tint, rgba(143, 185, 158, 0.2));
 }
 
 .tz-search-icon {
@@ -150,6 +152,7 @@
   background: transparent;
   border: none;
   color: var(--tz-text);
+  font-family: inherit;
   font-size: 0.875rem;
   width: 100%;
   min-width: 0;
@@ -166,6 +169,7 @@
   color: var(--tz-text-muted);
   cursor: pointer;
   padding: 0.2rem;
+  font-family: inherit;
   font-size: 0.8rem;
 }
 
@@ -207,6 +211,7 @@
   padding: 0.5rem 0.85rem;
   cursor: pointer;
   color: var(--tz-text);
+  font-family: inherit;
   text-align: left;
   transition: background-color 0.15s ease;
 }
@@ -256,7 +261,7 @@
 .tz-date-input:focus-visible,
 .tz-time-input:focus-visible {
   border-color: var(--tz-accent);
-  outline: var(--focus-ring, 2px solid #38bdf8);
+  outline: var(--focus-ring, 2px solid #8fb99e);
   outline-offset: var(--focus-offset, 2px);
 }
 
@@ -293,8 +298,8 @@
 }
 
 .work-legend {
-  background-color: #064e3b;
-  border: 1px solid #10b981;
+  background-color: #193524;
+  border: 1px solid #4c8c64;
 }
 
 .night-legend {
@@ -303,7 +308,7 @@
 }
 
 .selected-legend {
-  background-color: #1e3a8a;
+  background-color: #2b4d39;
   border: 1px solid var(--tz-accent);
 }
 
@@ -400,10 +405,10 @@
 }
 
 .tz-hour-header-cell.midnight-header {
-  background-color: #172554;
-  color: #93c5fd;
+  background-color: #1d3025;
+  color: #b9d8c4;
   font-weight: 700;
-  border-left: 2px solid #3b82f6;
+  border-left: 2px solid var(--tz-accent);
 }
 
 .tz-header-day-badge {
@@ -413,8 +418,8 @@
 }
 
 .tz-hour-header-cell.selected-column-header {
-  background-color: #1e3a8a;
-  color: var(--tz-accent);
+  background-color: #2b4d39;
+  color: #eef5f0;
   box-shadow: inset 0 -2px 0 var(--tz-accent);
 }
 
@@ -433,7 +438,7 @@
 }
 
 .tz-zone-row.reference-row {
-  background-color: var(--accent-tint, rgba(56, 189, 248, 0.08));
+  background-color: var(--accent-tint, rgba(143, 185, 158, 0.08));
 }
 
 .tz-row-sidebar {
@@ -518,6 +523,7 @@
   background: transparent;
   border: 1px solid transparent;
   color: var(--tz-text-muted);
+  font-family: inherit;
   font-size: 0.6875rem;
   padding: 0.2rem 0.35rem;
   border-radius: 4px;
@@ -536,11 +542,11 @@
 }
 
 .tz-star-btn:hover {
-  color: var(--status-warning, #fbbf24);
+  color: var(--status-warning, #f0be67);
 }
 
 .tz-remove-btn:hover {
-  color: var(--status-danger, #f87171);
+  color: var(--status-danger, #f08a8a);
 }
 
 .tz-row-bottom {
@@ -581,21 +587,21 @@
 }
 
 .status-work {
-  background-color: var(--status-success-bg, rgba(74, 222, 128, 0.14));
-  color: var(--status-success, #4ade80);
-  border: 1px solid #059669;
+  background-color: var(--status-success-bg, rgba(122, 209, 154, 0.14));
+  color: var(--status-success, #7ad19a);
+  border: 1px solid #3c7552;
 }
 
 .status-night {
-  background-color: rgba(15, 23, 42, 0.5);
+  background-color: rgba(19, 24, 21, 0.65);
   color: var(--tz-text-muted);
   border: 1px solid var(--tz-border);
 }
 
 .status-off {
-  background-color: var(--status-warning-bg, rgba(251, 191, 36, 0.14));
-  color: var(--status-warning, #fbbf24);
-  border: 1px solid #d97706;
+  background-color: var(--status-warning-bg, rgba(240, 190, 103, 0.14));
+  color: var(--status-warning, #f0be67);
+  border: 1px solid #99732f;
 }
 
 /* Hours Track */
@@ -619,6 +625,7 @@
   position: relative;
   transition: filter 0.1s ease, outline-color 0.1s ease;
   padding: 0;
+  font-family: inherit;
   box-sizing: border-box;
 }
 
@@ -636,28 +643,28 @@
 
 /* Working Hours */
 .tz-hour-tile.work-hours {
-  background-color: #064e3b;
-  border-color: #047857;
+  background-color: #193524;
+  border-color: #2f5e42;
 }
 
 .tz-hour-tile.work-hours .tz-tile-hour {
-  color: #a7f3d0;
+  color: #c7e8d2;
   font-weight: 700;
 }
 
 /* Night Hours */
 .tz-hour-tile.night-hours {
-  background-color: var(--bg-elevated, #0b1120);
+  background-color: var(--bg-elevated, #0d110f);
 }
 
 .tz-hour-tile.night-hours .tz-tile-hour {
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, #96a69c);
 }
 
 /* Midnight Boundary */
 .tz-hour-tile.midnight-boundary {
-  border-left: 2px solid #3b82f6;
-  background-color: #172554;
+  border-left: 2px solid var(--tz-accent);
+  background-color: #1d3025;
 }
 
 .tz-tile-midnight-inner {
@@ -669,19 +676,19 @@
 .tz-badge-text {
   font-size: 0.5625rem;
   font-weight: 700;
-  color: #93c5fd;
+  color: #b9d8c4;
   white-space: nowrap;
 }
 
 .tz-tile-hour-sub {
   font-size: 0.75rem;
   font-weight: 600;
-  color: #dbeafe;
+  color: #d2dad4;
 }
 
 /* Selected Column */
 .tz-hour-tile.selected-tile {
-  background-color: #1e3a8a !important;
+  background-color: #2b4d39 !important;
   border-top: 2px solid var(--tz-accent) !important;
   border-bottom: 2px solid var(--tz-accent) !important;
   box-shadow: inset 0 0 0 1px var(--tz-accent);
@@ -689,7 +696,7 @@
 }
 
 .tz-hour-tile.selected-tile .tz-tile-hour {
-  color: #ffffff;
+  color: #eef5f0;
   font-weight: 800;
 }
 
@@ -700,9 +707,9 @@
   right: 4px;
   width: 6px;
   height: 6px;
-  background-color: var(--status-danger, #f87171);
+  background-color: var(--status-danger, #f08a8a);
   border-radius: 50%;
-  box-shadow: 0 0 6px var(--status-danger, #f87171);
+  box-shadow: 0 0 6px var(--status-danger, #f08a8a);
 }
 
 /* Responsive Styles */

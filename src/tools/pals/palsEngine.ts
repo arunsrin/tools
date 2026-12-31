@@ -445,7 +445,7 @@ export function renderEnvironmentBackground(
       ctx.fill();
     }
 
-    ctx.fillStyle = '#0f172a';
+    ctx.fillStyle = '#131815';
     ctx.fillRect(40, 160, 90, 250);
     ctx.fillRect(150, 110, 110, 300);
     ctx.fillRect(280, 140, 130, 270);
@@ -453,7 +453,7 @@ export function renderEnvironmentBackground(
     ctx.fillRect(550, 130, 120, 280);
     ctx.fillRect(690, 150, 80, 260);
 
-    ctx.fillStyle = '#38bdf8';
+    ctx.fillStyle = '#8fb99e';
     for (let row = 0; row < 6; row++) {
       for (let col = 0; col < 3; col++) {
         if ((row + col + Math.floor(tick * 0.02)) % 4 !== 0) {
@@ -498,7 +498,7 @@ export function renderEnvironmentBackground(
     ctx.fillStyle = sky;
     ctx.fillRect(0, 0, VIRTUAL_WIDTH, VIRTUAL_HEIGHT);
 
-    const buntingColors = ['#f43f5e', '#38bdf8', '#fbbf24', '#34d399', '#a855f7'];
+    const buntingColors = ['#f43f5e', '#8fb99e', '#fbbf24', '#34d399', '#a855f7'];
     ctx.strokeStyle = 'rgba(255, 255, 255, 0.4)';
     ctx.lineWidth = 1.5;
     ctx.beginPath();
@@ -529,9 +529,9 @@ export function renderPlatforms(
   for (const plat of platforms) {
     if (plat.id === 'floor') {
       if (env === 'city') {
-        ctx.fillStyle = '#1e293b';
+        ctx.fillStyle = '#1b211d';
         ctx.fillRect(plat.x, plat.y, plat.width, plat.height);
-        ctx.fillStyle = '#38bdf8';
+        ctx.fillStyle = '#8fb99e';
         ctx.fillRect(plat.x, plat.y, plat.width, 4);
       } else if (env === 'forest') {
         ctx.fillStyle = '#14532d';
@@ -548,9 +548,9 @@ export function renderPlatforms(
     }
 
     if (plat.type === 'bouncy') {
-      ctx.fillStyle = '#0284c7';
+      ctx.fillStyle = '#335942';
       ctx.fillRect(plat.x, plat.y, plat.width, plat.height);
-      ctx.fillStyle = '#38bdf8';
+      ctx.fillStyle = '#8fb99e';
       ctx.fillRect(plat.x, plat.y, plat.width, 4);
 
       ctx.strokeStyle = '#f59e0b';
@@ -586,11 +586,11 @@ export function renderPlatforms(
       ctx.fillStyle = '#fef08a';
       ctx.fillRect(plat.x + plat.width * 0.4, plat.y + 10, plat.width * 0.2, 40);
     } else {
-      const color = env === 'city' ? '#334155' : env === 'forest' ? '#713f12' : '#9a3412';
+      const color = env === 'city' ? '#2f3a33' : env === 'forest' ? '#713f12' : '#9a3412';
       ctx.fillStyle = color;
       ctx.fillRect(plat.x, plat.y, plat.width, plat.height);
 
-      ctx.fillStyle = env === 'city' ? '#64748b' : env === 'forest' ? '#15803d' : '#fb923c';
+      ctx.fillStyle = env === 'city' ? '#62786a' : env === 'forest' ? '#15803d' : '#fb923c';
       ctx.fillRect(plat.x, plat.y, plat.width, 4);
     }
   }
@@ -614,12 +614,12 @@ export function renderPal(ctx: CanvasRenderingContext2D, pal: PalEntity, palType
     ctx.ellipse(0, pal.radius, pal.radius * 0.8, 6, 0, 0, Math.PI * 2);
     ctx.fill();
 
-    ctx.fillStyle = '#0f172a';
+    ctx.fillStyle = '#131815';
     ctx.beginPath();
     ctx.ellipse(0, 0, pal.radius * 0.85, pal.radius, 0, 0, Math.PI * 2);
     ctx.fill();
 
-    ctx.fillStyle = '#f8fafc';
+    ctx.fillStyle = '#e6ece8';
     ctx.beginPath();
     ctx.ellipse(2, 4, pal.radius * 0.55, pal.radius * 0.7, 0, 0, Math.PI * 2);
     ctx.fill();
@@ -632,7 +632,7 @@ export function renderPal(ctx: CanvasRenderingContext2D, pal: PalEntity, palType
     ctx.closePath();
     ctx.fill();
 
-    ctx.fillStyle = '#0f172a';
+    ctx.fillStyle = '#131815';
     ctx.beginPath();
     ctx.arc(pal.radius * 0.35, -7, 3.5, 0, Math.PI * 2);
     ctx.fill();
@@ -769,12 +769,12 @@ export function renderBall(ctx: CanvasRenderingContext2D, ball: Ball): void {
   ctx.save();
   ctx.translate(ball.x, ball.y);
 
-  ctx.fillStyle = '#38bdf8';
+  ctx.fillStyle = '#8fb99e';
   ctx.beginPath();
   ctx.arc(0, 0, ball.radius, 0, Math.PI * 2);
   ctx.fill();
 
-  ctx.fillStyle = '#e0f2fe';
+  ctx.fillStyle = '#e6ece8';
   ctx.beginPath();
   ctx.arc(-3, -3, ball.radius * 0.4, 0, Math.PI * 2);
   ctx.fill();

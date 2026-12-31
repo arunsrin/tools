@@ -142,13 +142,13 @@ export default function App() {
 
           <a
             href={TOOL_ROUTES.biomorphs}
-            className="tool-card featured"
+            className="tool-card moved"
             onClick={handleCardClick('biomorphs')}
           >
-            <span className="tool-badge-featured">Featured</span>
+            <span className="tool-badge-moved">Moved</span>
             <div className="tool-icon">🧬</div>
             <h2>Biomorphs</h2>
-            <p>Evolutionary Watchmaker: guide alien organism morphology through comparative duels.</p>
+            <p>Moved to biomorphs.arunsr.in — standalone Evolutionary Watchmaker sandbox.</p>
           </a>
 
           <a

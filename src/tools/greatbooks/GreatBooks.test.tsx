@@ -139,11 +139,12 @@ describe('GreatBooks Component', { timeout: 35000 }, () => {
   it('shows verified public domain download links with formats for public domain works', () => {
     render(<GreatBooks onBack={onBackMock} />);
 
-    // Homer's Iliad link
+    // Homer's Iliad link is rendered directly on the book title
     const iliadLink = screen.getByRole('link', { name: /download or read iliad/i });
     expect(iliadLink).toHaveAttribute('href', 'https://www.gutenberg.org/ebooks/2199');
     expect(iliadLink).toHaveAttribute('target', '_blank');
     expect(iliadLink).toHaveAttribute('rel', 'noopener noreferrer');
+    expect(iliadLink).toHaveTextContent('Iliad');
     expect(screen.getAllByText(/Free on Project Gutenberg/i).length).toBeGreaterThan(0);
   });
 
@@ -190,6 +191,7 @@ describe('GreatBooks Component', { timeout: 35000 }, () => {
 
     const copyrightBadges = screen.getAllByText(/in copyright · reference only/i);
     expect(copyrightBadges.length).toBeGreaterThan(0);
+    expect(screen.queryByRole('link', { name: /first circle/i })).not.toBeInTheDocument();
   });
 
   it('renders empty state when search finds no results and clears with button', () => {

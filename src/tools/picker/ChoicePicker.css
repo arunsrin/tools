@@ -185,7 +185,7 @@
 }
 
 .picker-card-front {
-  background: linear-gradient(135deg, #075985 0%, var(--accent-solid) 100%);
+  background: linear-gradient(135deg, #274432 0%, var(--accent-solid) 100%);
   transform: rotateY(180deg);
   color: var(--accent-solid-on);
   padding: 1.5rem;
@@ -224,14 +224,14 @@
   font-weight: 700;
   cursor: pointer;
   transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-  box-shadow: 0 4px 16px rgba(3, 105, 161, 0.4);
+  box-shadow: 0 4px 16px rgba(51, 89, 66, 0.4);
 }
 
 .picker-primary-action-btn:hover:not(:disabled) {
   background: var(--accent);
   color: var(--accent-on);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(56, 189, 248, 0.45);
+  box-shadow: 0 6px 20px rgba(143, 185, 158, 0.35);
 }
 
 .picker-primary-action-btn:disabled {
@@ -538,7 +538,7 @@
 
 .picker-coin-heads {
   background: radial-gradient(circle at 35% 35%, #eab308 0%, #ca8a04 60%, #a16207 100%);
-  color: var(--accent-on, #0f172a);
+  color: var(--accent-on, #131815);
 }
 
 .picker-coin-heads .picker-coin-text {
@@ -546,7 +546,7 @@
 }
 
 .picker-coin-tails {
-  background: radial-gradient(circle at 35% 35%, var(--accent-solid-hover) 0%, var(--accent-solid) 60%, #075985 100%);
+  background: radial-gradient(circle at 35% 35%, var(--accent-solid-hover) 0%, var(--accent-solid) 60%, #274432 100%);
   border-color: var(--accent);
   color: var(--accent-solid-on);
   transform: rotateY(180deg);

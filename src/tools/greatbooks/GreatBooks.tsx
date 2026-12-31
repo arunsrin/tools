@@ -403,59 +403,68 @@ const AuthorCard = memo(function AuthorCard({ author }: AuthorCardProps) {
       <div className="works-list">
         <h4 className="works-heading">Recommended Works:</h4>
         <ul className="works-items">
-          {author.works.map((work) => (
-            <li key={work.id} className="work-item">
-              <div className="work-title-row">
-                <span className="work-title">
-                  {work.title}
-                  {work.gbww && (
-                    <span className="gbww-marker" title="Included in Great Books of the Western World">
-                      {' '}*
-                    </span>
-                  )}
-                </span>
-              </div>
+          {author.works.map((work) => {
+            const isAvailable = !work.inCopyright && Boolean(work.downloadUrl);
 
-              {work.note && (
-                <p className="work-note">
-                  <em>{work.note}</em>
-                </p>
-              )}
+            return (
+              <li key={work.id} className="work-item">
+                <div className="work-title-row">
+                  <span className="work-title">
+                    {isAvailable ? (
+                      <a
+                        href={work.downloadUrl!}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="work-title-link"
+                        title={`Download or read ${work.title} on ${work.source}`}
+                        aria-label={`Download or read ${work.title} on ${work.source}`}
+                      >
+                        <span>{work.title}</span>
+                        <span className="ext-icon" aria-hidden="true">↗</span>
+                      </a>
+                    ) : (
+                      work.title
+                    )}
+                    {work.gbww && (
+                      <span className="gbww-marker" title="Included in Great Books of the Western World">
+                        {' '}*
+                      </span>
+                    )}
+                  </span>
+                </div>
 
-              {/* Download / Ebook Link Action */}
-              <div className="work-download-action">
-                {work.inCopyright ? (
-                  <span className="copyright-badge" title="Under active copyright protection. Available at public libraries or bookstores.">
-                    🔒 In Copyright · Reference Only
-                  </span>
-                ) : !work.downloadUrl ? (
-                  <span className="unavailable-badge" title="Public domain work not currently available in English on Project Gutenberg.">
-                    📄 Not Available on Project Gutenberg
-                  </span>
-                ) : (
-                  <a
-                    href={work.downloadUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="download-link-btn"
-                    title={`Download or read ${work.title} on ${work.source}`}
-                    aria-label={`Download or read ${work.title} on ${work.source}`}
-                  >
-                    <span className="dl-icon" aria-hidden="true">⬇</span>
-                    <span>Free on {work.source}</span>
-                    <span className="format-tags">
-                      {work.formats.map((fmt) => (
-                        <span key={fmt} className="format-pill">
-                          {fmt}
-                        </span>
-                      ))}
-                    </span>
-                    <span className="ext-icon" aria-hidden="true">↗</span>
-                  </a>
+                {work.note && (
+                  <p className="work-note">
+                    <em>{work.note}</em>
+                  </p>
                 )}
-              </div>
-            </li>
-          ))}
+
+                {/* Availability / Format Metadata */}
+                <div className="work-download-action">
+                  {work.inCopyright ? (
+                    <span className="copyright-badge" title="Under active copyright protection. Available at public libraries or bookstores.">
+                      🔒 In Copyright · Reference Only
+                    </span>
+                  ) : !work.downloadUrl ? (
+                    <span className="unavailable-badge" title="Public domain work not currently available in English on Project Gutenberg.">
+                      📄 Not Available on Project Gutenberg
+                    </span>
+                  ) : (
+                    <div className="work-source-meta">
+                      <span className="work-source-label">Free on {work.source}</span>
+                      <span className="format-tags">
+                        {work.formats.map((fmt) => (
+                          <span key={fmt} className="format-pill">
+                            {fmt}
+                          </span>
+                        ))}
+                      </span>
+                    </div>
+                  )}
+                </div>
+              </li>
+            );
+          })}
         </ul>
       </div>
     </article>

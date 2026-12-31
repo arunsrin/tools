@@ -22,9 +22,8 @@ export const TOOL_REGISTRY: readonly ToolRegistryEntry[] = [
     key: 'biomorphs',
     path: '/biomorphs',
     title: 'Biomorphs',
-    description: 'Evolutionary Watchmaker: guide alien organism morphology through comparative duels.',
+    description: 'Moved to biomorphs.arunsr.in — standalone Evolutionary Watchmaker sandbox.',
     icon: '🧬',
-    featured: true,
   },
   {
     key: 'pomo',

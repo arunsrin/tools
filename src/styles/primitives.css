@@ -1,7 +1,11 @@
 /* Tools Hub Global Accessibility & Shared UI Primitives */
 
+:where(button, input, select, textarea) {
+  font-family: var(--font-family-sans);
+}
+
 :where(button, a, input, select, textarea, [tabindex]):focus-visible {
-  outline: var(--focus-ring, 2px solid #38bdf8);
+  outline: var(--focus-ring, 2px solid #8fb99e);
   outline-offset: var(--focus-offset, 2px);
 }
 
@@ -18,10 +22,10 @@
 }
 
 .ui-surface {
-  background: var(--bg-surface, #1e293b);
-  border: 1px solid var(--border-subtle, #334155);
+  background: var(--bg-surface, #1b211d);
+  border: 1px solid var(--border-subtle, #2f3a33);
   border-radius: var(--radius-lg, 12px);
-  color: var(--text-primary, #f1f5f9);
+  color: var(--text-primary, #d2dad4);
 }
 
 .ui-btn {
@@ -32,9 +36,9 @@
   min-height: 38px;
   padding: 0.5rem 0.9rem;
   border-radius: var(--radius-md, 8px);
-  border: 1px solid var(--border-subtle, #334155);
-  background: var(--bg-surface, #1e293b);
-  color: var(--text-primary, #f1f5f9);
+  border: 1px solid var(--border-subtle, #2f3a33);
+  background: var(--bg-surface, #1b211d);
+  color: var(--text-primary, #d2dad4);
   font-family: inherit;
   font-size: 0.9rem;
   font-weight: 600;
@@ -44,8 +48,8 @@
 }
 
 .ui-btn:hover:not(:disabled) {
-  background: var(--bg-surface-hover, #334155);
-  border-color: var(--border-strong, #475569);
+  background: var(--bg-surface-hover, #252e28);
+  border-color: var(--border-strong, #435248);
 }
 
 .ui-btn:disabled {
@@ -54,12 +58,12 @@
 }
 
 .ui-btn-primary {
-  background: var(--accent-solid, #0369a1);
-  border-color: var(--accent-solid, #0369a1);
-  color: var(--accent-solid-on, #ffffff);
+  background: var(--accent-solid, #335942);
+  border-color: var(--accent-solid, #335942);
+  color: var(--accent-solid-on, #f2f6f3);
 }
 
 .ui-btn-primary:hover:not(:disabled) {
-  background: var(--accent-solid-hover, #0284c7);
-  border-color: var(--accent-solid-hover, #0284c7);
+  background: var(--accent-solid-hover, #406e52);
+  border-color: var(--accent-solid-hover, #406e52);
 }

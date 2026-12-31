@@ -1,65 +1,68 @@
-/* Biomorphs: The Evolutionary Watchmaker Styles */
+/* Biomorphs moved placeholder styles consuming Tools Hub design tokens */
 
-.biomorphs-container {
-  display: flex;
-  flex-direction: column;
+.biomorphs-wrapper {
   min-height: 100vh;
-  background: var(--bg-canvas, #0f172a);
-  color: var(--text-primary, #f1f5f9);
-  font-family: inherit;
-  padding: 1.5rem 1.25rem 3rem;
-  box-sizing: border-box;
-  overflow-x: clip;
-}
-
-.biomorphs-header-wrap {
-  max-width: 1200px;
-  width: 100%;
-  margin: 0 auto 1.25rem;
+  background-color: var(--bg-canvas, #131815);
+  color: var(--text-primary, #d2dad4);
+  font-family: var(--font-family-sans);
+  padding: 1.5rem 1rem 3rem;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  align-items: center;
+  box-sizing: border-box;
 }
 
 .biomorphs-header {
+  width: min(680px, 100%);
+  margin-bottom: 1.5rem;
+}
+
+.biomorphs-main {
+  width: min(680px, 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+.biomorphs-card {
+  background-color: var(--bg-surface, #1b211d);
+  border: 1px solid var(--border-subtle, #2f3a33);
+  border-radius: var(--radius-xl, 16px);
+  padding: 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.35);
+}
+
+.biomorphs-icon {
+  font-size: 2.75rem;
+  line-height: 1;
+}
+
+.biomorphs-card-title {
+  margin: 0;
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  font-weight: 700;
+  color: var(--text-strong, #e6ece8);
+}
+
+.biomorphs-card-desc {
+  margin: 0;
+  max-width: 48ch;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--text-muted, #96a69c);
+}
+
+.biomorphs-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
   width: 100%;
-}
-
-/* How to Play Guidance Callout */
-.biomorphs-how-to-play-guide {
-  background: var(--bg-surface, #1e293b);
-  border: 1px solid var(--border-subtle, #334155);
-  border-radius: var(--radius-md, 8px);
-  padding: 0.65rem 1rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-  text-align: left;
-}
-
-.biomorphs-guide-title {
-  font-size: 0.78rem;
-  font-weight: 800;
-  color: var(--accent, #38bdf8);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.biomorphs-guide-steps {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  font-size: 0.8rem;
-  color: var(--text-primary, #f1f5f9);
-  line-height: 1.4;
-}
-
-.biomorphs-guide-steps code {
-  color: var(--status-success, #4ade80);
-  background: var(--status-success-bg, rgba(74, 222, 128, 0.14));
-  padding: 0.1rem 0.3rem;
-  border-radius: 0.25rem;
-  font-size: 0.75rem;
 }
 
 .biomorphs-btn {
@@ -67,1071 +70,53 @@
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
-  background: var(--bg-surface, #1e293b);
-  color: var(--text-primary, #f1f5f9);
-  border: 1px solid var(--border-subtle, #334155);
-  padding: 0.5rem 0.9rem;
+  padding: 0.7rem 1.25rem;
   border-radius: var(--radius-md, 8px);
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
-  user-select: none;
-}
-
-.biomorphs-btn:hover:not(:disabled) {
-  background: var(--bg-surface-hover, #334155);
-  border-color: var(--border-strong, #475569);
-  color: var(--text-strong, #f8fafc);
-  transform: translateY(-1px);
-}
-
-.biomorphs-btn:active:not(:disabled) {
-  transform: translateY(0);
-}
-
-.biomorphs-btn:disabled {
-  opacity: 0.55;
-  cursor: not-allowed;
-}
-
-.biomorphs-btn.biomorphs-btn-primary {
-  background: var(--accent-solid, #0369a1);
-  border-color: var(--accent, #38bdf8);
-  color: var(--accent-solid-on, #ffffff);
-  box-shadow: 0 2px 10px rgba(56, 189, 248, 0.25);
-}
-
-.biomorphs-btn.biomorphs-btn-primary:hover:not(:disabled) {
-  background: var(--accent-solid-hover, #0284c7);
-  box-shadow: 0 4px 14px rgba(56, 189, 248, 0.35);
-}
-
-/* Ecosystem & Environmental Pressures Bar */
-.biomorphs-ecosystem-bar {
-  max-width: 1200px;
-  width: 100%;
-  margin: 0 auto 1.5rem;
-  background: var(--bg-surface, #1e293b);
-  border: 1px solid var(--border-subtle, #334155);
-  border-radius: 0.85rem;
-  padding: 0.85rem 1.25rem;
-  box-sizing: border-box;
-}
-
-.biomorphs-ecosystem-controls-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1rem;
-}
-
-.biomorphs-ecosystem-select-group {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  min-width: 0;
-}
-
-.biomorphs-ecosystem-label {
-  font-size: 0.78rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--text-muted, #94a3b8);
-}
-
-.biomorphs-ecosystem-dropdown {
-  background: var(--bg-elevated, #0b1120);
-  color: var(--text-primary, #f1f5f9);
-  border: 1px solid var(--border-subtle, #334155);
-  padding: 0.45rem 0.75rem;
-  border-radius: 0.45rem;
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-  max-width: 100%;
-  min-width: 0;
-  transition: border-color 0.18s ease, box-shadow 0.18s ease;
-}
-
-.biomorphs-ecosystem-dropdown:focus {
-  border-color: var(--accent, #38bdf8);
-}
-
-.biomorphs-ecosystem-dropdown option {
-  background: var(--bg-canvas, #0f172a);
-  color: var(--text-primary, #f1f5f9);
-}
-
-.biomorphs-btn-random-ecosystem {
-  margin-left: auto;
-  background: var(--bg-elevated, #0b1120);
-  color: var(--text-primary, #f1f5f9);
-}
-
-.biomorphs-btn-random-ecosystem:hover:not(:disabled) {
-  background: var(--bg-surface-hover, #334155);
-  color: var(--accent, #38bdf8);
-  border-color: var(--accent, #38bdf8);
-}
-
-.biomorphs-ecosystem-narrative-bar {
-  margin-top: 0.75rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid var(--border-subtle, #334155);
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-}
-
-.biomorphs-narrative-headline {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-}
-
-.biomorphs-narrative-tag {
-  font-size: 0.72rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  color: var(--accent, #38bdf8);
-  letter-spacing: 0.05em;
-}
-
-.biomorphs-narrative-title {
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--text-primary, #f1f5f9);
-}
-
-.biomorphs-narrative-desc {
-  font-size: 0.8rem;
-  color: var(--text-muted, #94a3b8);
-  margin: 0;
-  line-height: 1.4;
-}
-
-/* 2-Way Duel Arena */
-.biomorphs-duel-arena {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-  max-width: 1200px;
-  width: 100%;
-  margin: 0 auto 1.5rem;
-  position: relative;
-}
-
-.biomorphs-specimen-card {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  background: var(--bg-surface, #1e293b);
-  border: 2px solid var(--border-subtle, #334155);
-  border-radius: 1rem;
-  overflow: hidden;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
-  cursor: pointer;
-  transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
-}
-
-.biomorphs-specimen-card:hover {
-  border-color: var(--accent, #38bdf8);
-  transform: translateY(-3px);
-  box-shadow: 0 12px 35px rgba(56, 189, 248, 0.18);
-}
-
-/* Apex Specimen Highlight */
-.biomorphs-specimen-card.biomorphs-apex-specimen {
-  border-color: var(--status-warning, #fbbf24);
-  box-shadow: 0 0 25px rgba(245, 158, 11, 0.3);
-}
-
-.biomorphs-specimen-card.biomorphs-apex-specimen:hover {
-  border-color: var(--status-warning, #fbbf24);
-  box-shadow: 0 0 35px rgba(251, 191, 36, 0.45);
-}
-
-.biomorphs-apex-banner {
-  background: linear-gradient(135deg, #b45309 0%, #92400e 100%);
-  color: var(--accent-solid-on, #ffffff);
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-align: center;
-  padding: 0.25rem 0.5rem;
-  border-bottom: 1px solid rgba(251, 191, 36, 0.5);
-}
-
-.biomorphs-card-header-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  padding: 0.85rem 1.25rem;
-  background: var(--bg-elevated, #0b1120);
-  border-bottom: 1px solid var(--border-subtle, #334155);
-}
-
-.biomorphs-specimen-tag {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  min-width: 0;
-  flex-wrap: wrap;
-}
-
-.biomorphs-btn-select-champion {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  background: var(--accent-solid, #0369a1);
-  color: var(--accent-solid-on, #ffffff);
-  border: 1px solid var(--accent, #38bdf8);
-  padding: 0.35rem 0.75rem;
-  border-radius: 0.375rem;
-  font-size: 0.78rem;
-  font-weight: 700;
-  cursor: pointer;
-  transition: background-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
-  box-shadow: 0 2px 6px rgba(3, 105, 161, 0.25);
-}
-
-.biomorphs-btn-select-champion:hover {
-  background: var(--accent-solid-hover, #0284c7);
-  box-shadow: 0 0 10px rgba(56, 189, 248, 0.45);
-  transform: translateY(-1px);
-}
-
-.biomorphs-tag-badge {
-  font-size: 0.7rem;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  padding: 0.2rem 0.5rem;
-  border-radius: 0.35rem;
-  background: var(--accent, #38bdf8);
-  color: var(--accent-on, #0f172a);
-}
-
-.biomorphs-specimen-name {
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: var(--text-primary, #f1f5f9);
-}
-
-/* Fitness & Adaptation Metrics Bar */
-.biomorphs-specimen-fitness-badge-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  padding: 0.6rem 1.25rem;
-  background: var(--bg-canvas, #0f172a);
-  border-bottom: 1px solid var(--border-subtle, #334155);
-}
-
-.biomorphs-fitness-score-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  font-size: 0.85rem;
-  font-weight: 800;
-  color: var(--accent, #38bdf8);
-}
-
-.biomorphs-fitness-score-tag.biomorphs-apex-score {
-  color: var(--status-warning, #fbbf24);
-  text-shadow: 0 0 8px rgba(251, 191, 36, 0.5);
-}
-
-.biomorphs-fitness-icon {
-  font-size: 0.95rem;
-}
-
-.biomorphs-fitness-val {
-  font-variant-numeric: tabular-nums;
-}
-
-.biomorphs-adaptive-delta-badge {
-  font-size: 0.75rem;
-  font-weight: 700;
-  padding: 0.2rem 0.55rem;
-  border-radius: var(--radius-pill, 9999px);
-  font-variant-numeric: tabular-nums;
-}
-
-.biomorphs-adaptive-delta-badge.biomorphs-delta-pos {
-  color: var(--status-success, #4ade80);
-  background: var(--status-success-bg, rgba(74, 222, 128, 0.14));
-  border: 1px solid rgba(74, 222, 128, 0.3);
-}
-
-.biomorphs-adaptive-delta-badge.biomorphs-delta-neg {
-  color: var(--status-warning, #fbbf24);
-  background: var(--status-warning-bg, rgba(251, 191, 36, 0.14));
-  border: 1px solid rgba(251, 191, 36, 0.3);
-}
-
-.biomorphs-adaptive-delta-badge.biomorphs-delta-neu {
-  color: var(--text-muted, #94a3b8);
-  background: rgba(148, 163, 184, 0.1);
-  border: 1px solid rgba(148, 163, 184, 0.25);
-}
-
-/* Canvas Display */
-.biomorphs-canvas-wrapper {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: radial-gradient(circle at 50% 50%, #0c162d 0%, #070c18 80%, #03060d 100%);
-  min-height: 280px;
-}
-
-.biomorphs-specimen-canvas {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-
-/* Adaptation Diagnostics & Mutation Sections (Above Canvas & Below Canvas) */
-.biomorphs-adaptation-diagnostics-section {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-  padding: 0.6rem 1.25rem;
-  background: var(--bg-elevated, #0b1120);
-  border-bottom: 1px solid var(--border-subtle, #334155);
-  box-sizing: border-box;
-}
-
-.biomorphs-mutations-section {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-  padding: 0.6rem 1.25rem;
-  background: var(--bg-elevated, #0b1120);
-  border-top: 1px solid var(--border-subtle, #334155);
-  box-sizing: border-box;
-}
-
-.biomorphs-trait-section-label {
-  font-size: 0.68rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--text-muted, #94a3b8);
-}
-
-.biomorphs-adaptation-diagnostics {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  min-height: 28px;
-}
-
-.biomorphs-diagnostic-tag {
-  font-size: 0.7rem;
-  font-weight: 600;
-  padding: 0.18rem 0.45rem;
-  border-radius: 0.3rem;
-  line-height: 1.2;
-}
-
-.biomorphs-diagnostic-tag.biomorphs-tag-pro {
-  color: #86efac;
-  background: rgba(34, 197, 94, 0.12);
-  border: 1px solid rgba(34, 197, 94, 0.3);
-}
-
-.biomorphs-diagnostic-tag.biomorphs-tag-con {
-  color: #fde047;
-  background: rgba(234, 179, 8, 0.12);
-  border: 1px solid rgba(234, 179, 8, 0.3);
-}
-
-/* Traits Bar */
-.biomorphs-card-traits-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  min-height: 28px;
-}
-
-.biomorphs-trait-pill {
-  font-size: 0.72rem;
-  font-weight: 600;
-  padding: 0.18rem 0.5rem;
-  border-radius: var(--radius-pill, 9999px);
-  background: var(--accent-tint, rgba(56, 189, 248, 0.12));
-  color: var(--accent, #38bdf8);
-  border: 1px solid rgba(56, 189, 248, 0.25);
-}
-
-.biomorphs-card-action-footer {
-  padding: 0.75rem 1.25rem;
-  background: var(--bg-canvas, #0f172a);
-  border-top: 1px solid var(--border-subtle, #334155);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-}
-
-.biomorphs-card-click-hint {
-  font-size: 0.75rem;
-  color: var(--text-muted, #94a3b8);
-  font-style: italic;
-}
-
-/* Ancestor Lineage Section */
-.biomorphs-lineage-section {
-  max-width: 1200px;
-  width: 100%;
-  margin: 0 auto;
-  background: var(--bg-surface, #1e293b);
-  border: 1px solid var(--border-subtle, #334155);
-  border-radius: 1rem;
-  padding: 1rem 1.25rem;
-  box-sizing: border-box;
-}
-
-.biomorphs-lineage-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.4rem;
-  margin-bottom: 0.75rem;
-}
-
-.biomorphs-lineage-title {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 0.9rem;
-  font-weight: 700;
-  color: var(--text-primary, #f1f5f9);
-}
-
-.biomorphs-lineage-hint {
-  font-size: 0.75rem;
-  color: var(--text-muted, #94a3b8);
-}
-
-.biomorphs-lineage-scroll {
-  display: flex;
-  gap: 0.75rem;
-  overflow-x: auto;
-  padding-bottom: 0.5rem;
-  scroll-behavior: smooth;
-  scrollbar-width: thin;
-  scrollbar-color: var(--border-subtle, #334155) transparent;
-}
-
-.biomorphs-lineage-scroll::-webkit-scrollbar {
-  height: 6px;
-}
-
-.biomorphs-lineage-scroll::-webkit-scrollbar-thumb {
-  background: var(--border-subtle, #334155);
-  border-radius: 3px;
-}
-
-.biomorphs-lineage-card {
-  flex: 0 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  background: var(--bg-canvas, #0f172a);
-  border: 1px solid var(--border-subtle, #334155);
-  border-radius: 0.6rem;
-  padding: 0.4rem 0.5rem;
-  cursor: pointer;
-  transition: border-color 0.18s ease, transform 0.18s ease, background-color 0.18s ease;
-  user-select: none;
-  min-width: 90px;
   font-family: inherit;
-}
-
-.biomorphs-lineage-card:hover {
-  border-color: var(--accent, #38bdf8);
-  transform: translateY(-2px);
-  background: var(--bg-surface-hover, #334155);
-}
-
-.biomorphs-lineage-card.biomorphs-active-ancestor {
-  border-color: var(--accent, #38bdf8);
-  background: var(--accent-tint, rgba(56, 189, 248, 0.12));
-  box-shadow: 0 0 10px rgba(56, 189, 248, 0.25);
-}
-
-.biomorphs-lineage-thumb-canvas {
-  width: 76px;
-  height: 60px;
-  border-radius: 0.35rem;
-  background: var(--bg-elevated, #0b1120);
-  display: block;
-}
-
-.biomorphs-lineage-gen-label {
-  font-size: 0.7rem;
-  font-weight: 700;
-  color: var(--text-primary, #f1f5f9);
-  margin-top: 0.35rem;
-}
-
-.biomorphs-lineage-name-label {
-  font-size: 0.65rem;
-  color: var(--text-muted, #94a3b8);
-  max-width: 80px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  text-align: center;
-}
-
-/* Bottom Utility Dock */
-.biomorphs-bottom-dock {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.25rem;
-  max-width: 1200px;
-  width: 100%;
-  margin: 1.5rem auto 0;
-  background: var(--bg-surface, #1e293b);
-  border: 1px solid var(--border-subtle, #334155);
-  border-radius: 0.85rem;
-  padding: 0.9rem 1.4rem;
-  box-sizing: border-box;
-}
-
-.biomorphs-dock-stats {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1.5rem;
-}
-
-.biomorphs-stat-item {
-  display: flex;
-  flex-direction: column;
-}
-
-.biomorphs-stat-label {
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--text-muted, #94a3b8);
-  font-weight: 700;
-}
-
-.biomorphs-stat-value {
-  font-size: 1.15rem;
-  font-weight: 800;
-  color: var(--accent, #38bdf8);
-  font-variant-numeric: tabular-nums;
-}
-
-.biomorphs-champion-name {
-  color: var(--text-primary, #f1f5f9);
   font-size: 0.95rem;
-  max-width: 160px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
 }
 
-.biomorphs-fitness-highlight {
-  color: var(--status-success, #4ade80);
-}
-
-.biomorphs-dock-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.6rem;
-}
-
-/* DNA Modal Body */
-.biomorphs-dna-modal-desc {
-  font-size: 0.85rem;
-  color: var(--text-muted, #94a3b8);
-  margin: 0;
-}
-
-.biomorphs-dna-textarea {
-  width: 100%;
-  height: 100px;
-  background: var(--bg-elevated, #0b1120);
-  border: 1px solid var(--border-subtle, #334155);
-  border-radius: 0.5rem;
-  color: var(--accent, #38bdf8);
-  font-family: var(--font-family-mono, ui-monospace, monospace);
-  font-size: 0.8rem;
-  padding: 0.75rem;
-  box-sizing: border-box;
-  resize: vertical;
-}
-
-.biomorphs-dna-textarea:focus {
-  border-color: var(--accent, #38bdf8);
-}
-
-.biomorphs-dna-modal-actions {
-  display: flex;
-  justify-content: flex-end;
-  gap: 0.6rem;
-  margin-top: 0.25rem;
-  flex-wrap: wrap;
-}
-
-/* Toast Notification Override */
-.biomorphs-toast {
-  background: var(--accent-solid, #0369a1);
-  color: var(--accent-solid-on, #ffffff);
-  border-color: var(--accent, #38bdf8);
-}
-
-.biomorphs-toast.shared-toast--error {
-  background: var(--bg-elevated, #0b1120);
-  color: var(--text-strong, #f8fafc);
-  border-color: var(--status-danger, #f87171);
-}
-
-/* Card Launch Button */
-.biomorphs-btn-launch-specimen {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  background: var(--accent-solid, #0369a1);
-  color: var(--accent-solid-on, #ffffff);
-  border: 1px solid var(--accent, #38bdf8);
-  padding: 0.35rem 0.75rem;
-  border-radius: 0.375rem;
-  font-size: 0.78rem;
-  font-weight: 700;
-  cursor: pointer;
-  transition: background-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
-}
-
-.biomorphs-btn-launch-specimen:hover {
-  background: var(--accent-solid-hover, #0284c7);
-  box-shadow: 0 0 10px rgba(56, 189, 248, 0.4);
+.biomorphs-btn:hover {
   transform: translateY(-1px);
 }
 
-/* Biosphere Section */
-.biomorphs-biosphere-stage-section {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  max-width: 1200px;
-  width: 100%;
-  margin: 0 auto;
+.biomorphs-btn-primary {
+  background-color: var(--accent-solid, #335942);
+  border-color: var(--accent, #8fb99e);
+  color: var(--accent-solid-on, #f2f6f3);
 }
 
-.biomorphs-biosphere-hud-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  background: var(--bg-surface, #1e293b);
-  border: 1px solid var(--border-subtle, #334155);
-  border-radius: 0.75rem;
-  padding: 0.85rem 1.25rem;
+.biomorphs-btn-primary:hover {
+  background-color: var(--accent, #8fb99e);
+  color: var(--accent-on, #131815);
 }
 
-.biomorphs-hud-biome-badge {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.4rem 0.5rem;
-  background: var(--bg-elevated, #0b1120);
-  border: 1px solid var(--border-strong, #475569);
-  border-radius: var(--radius-pill, 9999px);
-  padding: 0.35rem 0.85rem;
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--text-primary, #f1f5f9);
+.biomorphs-btn-secondary {
+  background-color: var(--bg-canvas, #131815);
+  border-color: var(--border-strong, #435248);
+  color: var(--accent, #8fb99e);
 }
 
-.biomorphs-hud-vitals-group {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.75rem 1.25rem;
-}
-
-.biomorphs-hud-vital-item {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--text-muted, #94a3b8);
-}
-
-.biomorphs-hud-vital-val {
-  color: var(--text-strong, #f8fafc);
-  font-weight: 700;
-}
-
-.biomorphs-energy-bar-wrap {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.biomorphs-energy-track {
-  width: 120px;
-  height: 10px;
-  background: var(--bg-canvas, #0f172a);
-  border: 1px solid var(--border-subtle, #334155);
-  border-radius: var(--radius-pill, 9999px);
-  overflow: hidden;
-}
-
-.biomorphs-energy-fill {
-  height: 100%;
-  transition: width 0.15s ease-out, background 0.2s ease;
-}
-
-.biomorphs-energy-fill.biomorphs-energy-high {
-  background: linear-gradient(90deg, #38bdf8, #0ea5e9);
-}
-
-.biomorphs-energy-fill.biomorphs-energy-med {
-  background: linear-gradient(90deg, #fbbf24, #d97706);
-}
-
-.biomorphs-energy-fill.biomorphs-energy-low {
-  background: linear-gradient(90deg, #f87171, #dc2626);
-  animation: biomorphsPulseLow 1s infinite alternate;
-}
-
-@keyframes biomorphsPulseLow {
-  from {
-    opacity: 0.7;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-.biomorphs-biosphere-canvas-card {
-  position: relative;
-  background: var(--bg-elevated, #0b1120);
-  border: 1px solid var(--border-subtle, #334155);
-  border-radius: 0.75rem;
-  overflow: hidden;
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
-  display: flex;
-  flex-direction: column;
-}
-
-.biomorphs-biosphere-canvas {
-  width: 100%;
-  max-height: 520px;
-  aspect-ratio: 16 / 10;
-  display: block;
-  cursor: crosshair;
-}
-
-.biomorphs-biosphere-canvas-hint {
-  position: absolute;
-  top: 0.75rem;
-  right: 0.75rem;
-  z-index: var(--z-hud, 30);
-  background: rgba(15, 23, 42, 0.8);
-  backdrop-filter: blur(4px);
-  border: 1px solid var(--border-subtle, #334155);
-  border-radius: 0.375rem;
-  padding: 0.25rem 0.6rem;
-  font-size: 0.75rem;
-  color: var(--text-muted, #94a3b8);
-  pointer-events: none;
-}
-
-.biomorphs-biosphere-action-ticker {
-  background: var(--bg-canvas, #0f172a);
-  border-top: 1px solid var(--border-subtle, #334155);
-  padding: 0.5rem 1rem;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  font-size: 0.8rem;
-  color: var(--text-muted, #94a3b8);
-  overflow-x: auto;
-}
-
-.biomorphs-ticker-label {
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--accent, #38bdf8);
-  font-size: 0.7rem;
-  background: var(--accent-tint, rgba(56, 189, 248, 0.12));
-  padding: 0.15rem 0.45rem;
-  border-radius: 0.25rem;
-  white-space: nowrap;
-}
-
-.biomorphs-ticker-msg {
-  color: var(--text-primary, #f1f5f9);
-}
-
-.biomorphs-biosphere-controls-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  background: var(--bg-surface, #1e293b);
-  border: 1px solid var(--border-subtle, #334155);
-  border-radius: 0.75rem;
-  padding: 0.75rem 1.25rem;
-}
-
-.biomorphs-biosphere-controls-bar .biomorphs-controls-group {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
-  max-width: 100%;
-}
-
-.biomorphs-speed-btn-group {
-  max-width: 100%;
-}
-
-.biomorphs-extinction-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(2, 6, 23, 0.88);
-  backdrop-filter: blur(8px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
-  z-index: 50;
-  overflow-y: auto;
-}
-
-.biomorphs-extinction-card {
-  max-width: 520px;
-  width: 100%;
-  background: var(--bg-canvas, #0f172a);
-  border: 1px solid var(--status-danger, #f87171);
-  border-radius: 0.75rem;
-  box-shadow: 0 20px 40px rgba(239, 68, 68, 0.2);
-  padding: 1.25rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  box-sizing: border-box;
-}
-
-.biomorphs-extinction-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.6rem;
-}
-
-.biomorphs-extinction-badge {
-  background: var(--status-danger-bg, rgba(239, 68, 68, 0.15));
-  color: var(--status-danger, #f87171);
-  border: 1px solid rgba(248, 113, 113, 0.45);
-  font-size: 0.75rem;
-  font-weight: 800;
-  padding: 0.2rem 0.5rem;
-  border-radius: var(--radius-pill, 9999px);
-  text-transform: uppercase;
-}
-
-.biomorphs-extinction-title {
-  font-size: 1.25rem;
-  font-weight: 800;
-  color: var(--text-strong, #f8fafc);
-  margin: 0;
-}
-
-.biomorphs-extinction-stats-row {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.5rem;
-  background: var(--bg-elevated, #0b1120);
-  border: 1px solid var(--border-subtle, #334155);
-  border-radius: 0.5rem;
-  padding: 0.75rem;
-}
-
-.biomorphs-extinction-stat-cell {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.15rem;
-  text-align: center;
-}
-
-.biomorphs-extinction-stat-cell .biomorphs-stat-lbl {
-  font-size: 0.7rem;
-  color: var(--text-muted, #94a3b8);
-  text-transform: uppercase;
-}
-
-.biomorphs-extinction-stat-cell .biomorphs-stat-num {
-  font-size: 1rem;
-  font-weight: 800;
-  color: var(--text-primary, #f1f5f9);
-}
-
-.biomorphs-extinction-advice-box {
-  background: var(--status-danger-bg, rgba(239, 68, 68, 0.15));
-  border-left: 3px solid var(--status-danger, #f87171);
-  padding: 0.75rem 1rem;
-  border-radius: 0 0.375rem 0.375rem 0;
-  font-size: 0.85rem;
-  color: var(--text-primary, #f1f5f9);
-  line-height: 1.45;
-}
-
-.biomorphs-extinction-advice-box strong {
-  color: #fca5a5;
-  display: block;
-  margin-bottom: 0.25rem;
-}
-
-.biomorphs-extinction-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 0.6rem;
-  margin-top: 0.25rem;
-}
-
-.biomorphs-apex-dominance-banner {
-  background: linear-gradient(
-    90deg,
-    rgba(234, 179, 8, 0.2),
-    rgba(202, 138, 4, 0.35),
-    rgba(234, 179, 8, 0.2)
-  );
-  border: 1px solid var(--status-warning, #fbbf24);
-  color: #fef08a;
-  padding: 0.65rem 1rem;
-  border-radius: 0.5rem;
-  font-size: 0.85rem;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  animation: biomorphsPulseDominance 2s infinite ease-in-out;
-}
-
-@keyframes biomorphsPulseDominance {
-  0%,
-  100% {
-    box-shadow: 0 0 10px rgba(250, 204, 21, 0.3);
-  }
-  50% {
-    box-shadow: 0 0 20px rgba(250, 204, 21, 0.6);
-  }
-}
-
-/* Mobile Responsiveness */
-@media (max-width: 768px) {
-  .biomorphs-container {
-    padding: 1rem 0.75rem 2.5rem;
-  }
-
-  .biomorphs-ecosystem-controls-row {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .biomorphs-ecosystem-select-group {
-    justify-content: space-between;
-  }
-
-  .biomorphs-ecosystem-dropdown {
-    width: 65%;
-  }
-
-  .biomorphs-btn-random-ecosystem {
-    width: 100%;
-    margin-left: 0;
-  }
-
-  .biomorphs-duel-arena {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-
-  .biomorphs-card-header-bar {
-    padding: 0.75rem 1rem;
-  }
-
-  .biomorphs-specimen-name {
-    max-width: 140px;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .biomorphs-canvas-wrapper {
-    min-height: 240px;
-  }
-
-  .biomorphs-bottom-dock {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 1rem;
-    padding: 1rem;
-  }
-
-  .biomorphs-dock-stats {
-    justify-content: space-between;
-  }
-
-  .biomorphs-dock-actions {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.5rem;
-  }
+.biomorphs-btn-secondary:hover {
+  background-color: var(--bg-surface-hover, #252e28);
+  border-color: var(--accent, #8fb99e);
+  color: var(--accent-hover, #add0b9);
 }
 
 @media (max-width: 480px) {
-  .biomorphs-toast {
-    inset-inline: 1rem;
-    bottom: 1rem;
-    max-width: calc(100vw - 2rem);
+  .biomorphs-wrapper {
+    padding: 1rem 0.75rem 2rem;
   }
 
-  .biomorphs-extinction-stats-row {
-    grid-template-columns: 1fr;
+  .biomorphs-card {
+    padding: 1.25rem 1rem;
   }
 
-  .biomorphs-biosphere-controls-bar {
-    padding: 0.75rem;
-  }
-
-  .biomorphs-biosphere-hud-bar {
-    padding: 0.75rem;
-  }
-
-  .biomorphs-energy-track {
-    width: 84px;
+  .biomorphs-btn {
+    width: 100%;
   }
 }
