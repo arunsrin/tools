@@ -313,13 +313,13 @@
   background: var(--accent);
   color: var(--accent-on);
   min-width: 120px;
-  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.28);
+  box-shadow: 0 4px 12px rgba(143, 185, 158, 0.28);
 }
 
 .pomo-btn-primary:hover {
   background: var(--accent-hover);
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(56, 189, 248, 0.38);
+  box-shadow: 0 6px 16px rgba(143, 185, 158, 0.38);
 }
 
 .pomo-btn-primary.pomo-running {

@@ -1,44 +1,45 @@
-/* Tools Hub Design Tokens (Dark Theme Standard) */
+/* Tools Hub Design Tokens (Forest Sage Dark Theme Standard) */
 
 :root {
   /* Typography */
-  --font-family-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-family-sans: "Fira Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-family-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, "Ubuntu Mono", monospace;
 
   /* Surfaces */
-  --bg-canvas: #0f172a;
-  --bg-elevated: #0b1120;
-  --bg-surface: #1e293b;
-  --bg-surface-hover: #334155;
+  --bg-canvas: #131815;
+  --bg-elevated: #0d110f;
+  --bg-surface: #1b211d;
+  --bg-surface-hover: #252e28;
 
   /* Borders */
-  --border-subtle: #334155;
-  --border-strong: #475569;
+  --border-subtle: #2f3a33;
+  --border-strong: #435248;
 
   /* Text */
-  --text-primary: #f1f5f9;
-  --text-strong: #f8fafc;
-  --text-muted: #94a3b8;
+  --text-primary: #d2dad4;
+  --text-strong: #e6ece8;
+  --text-muted: #96a69c;
 
-  /* Accents (WCAG AA-safe pairs) */
-  --accent: #38bdf8;
-  --accent-hover: #7dd3fc;
-  --accent-on: #0f172a;
-  --accent-solid: #0369a1;
-  --accent-solid-hover: #0284c7;
-  --accent-solid-on: #ffffff;
-  --accent-tint: rgba(56, 189, 248, 0.12);
+  /* Accents & Hyperlinks (WCAG AA-safe pairs) */
+  --accent: #8fb99e;
+  --accent-hover: #add0b9;
+  --accent-on: #131815;
+  --accent-solid: #335942;
+  --accent-solid-hover: #406e52;
+  --accent-solid-on: #f2f6f3;
+  --accent-tint: rgba(143, 185, 158, 0.12);
+  --accent-border: rgba(143, 185, 158, 0.35);
 
   /* Semantic Status */
-  --status-success: #4ade80;
-  --status-success-bg: rgba(74, 222, 128, 0.14);
-  --status-warning: #fbbf24;
-  --status-warning-bg: rgba(251, 191, 36, 0.14);
-  --status-danger: #f87171;
-  --status-danger-bg: rgba(239, 68, 68, 0.15);
+  --status-success: #7ad19a;
+  --status-success-bg: rgba(122, 209, 154, 0.14);
+  --status-warning: #f0be67;
+  --status-warning-bg: rgba(240, 190, 103, 0.14);
+  --status-danger: #f08a8a;
+  --status-danger-bg: rgba(240, 138, 138, 0.15);
 
   /* Focus Ring */
-  --focus-ring: 2px solid #38bdf8;
+  --focus-ring: 2px solid #8fb99e;
   --focus-offset: 2px;
 
   /* Radii */

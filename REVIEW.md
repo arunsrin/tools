@@ -38,9 +38,9 @@ Every review conducted by Elrond must ruthlessly audit the diff across these 12 
 ### Gate 3: UI/UX, Design Tokens, Accessibility & Responsive Scaling
 - **The Trap:** Tools redeclare `:root` CSS variables, collide on unprefixed class names (`.back-btn`, `.btn-group`), fail WCAG AA contrast, strip focus outlines, call blocking `window.alert()`, or overflow mobile viewports (320px–420px).
 - **The Audit:**
-  - Verify every tool consumes unified dark-theme tokens from `src/styles/tokens.css`, NEVER redeclares `:root {`, and prefixes all tool-specific CSS selectors (`.<tool>-*`, zero unprefixed `.back-btn` or `.btn-group`).
+  - Verify every tool consumes unified Forest Sage dark-theme tokens (`#131815` background, `#1b211d` surface, `#d2dad4` text, `#8fb99e` hyperlinks/accent) and `"Fira Sans"` typography (`--font-family-sans`) from `src/styles/tokens.css`, NEVER redeclares `:root {`, and prefixes all tool-specific CSS selectors (`.<tool>-*`, zero unprefixed `.back-btn` or `.btn-group`).
   - Verify every tool uses shared `ToolHeader` (`"← Back to Tools Hub"` calling `onBack()`), `Modal` (`Escape` dismissal, `role="dialog"`, focus restoration), `SegmentedControl`, and `InlineAlert` / `Toast` instead of ad-hoc headers, dialogs, or `window.alert`/`confirm`/`prompt`.
-  - Ensure contrast ratios satisfy WCAG AA standards (minimum 4.5:1 for normal text; never pair `#64748b`/`#475569` on dark slate or `#ffffff` on `#38bdf8`/`#0284c7`) and `:focus-visible` outlines (`--focus-ring`) remain visible on all interactive elements.
+  - Ensure contrast ratios satisfy WCAG AA standards (minimum 4.5:1 for normal text; never pair light text on `#8fb99e` — use `--accent-on` `#131815`, or `--accent-solid` `#335942` + `--accent-solid-on` `#f2f6f3`) and `:focus-visible` outlines (`--focus-ring`) remain visible on all interactive elements.
   - **Visual Stage Mobile Scaling Rule:** Audit that button/control groups wrap (`flex-wrap: wrap`) and visual stages, wheels, canvases, and animated cards specify fluid width constraints (e.g. `width: min(320px, 100%)` and `aspect-ratio: 1`) rather than fixed pixel dimensions, with responsive card padding (`padding: 1rem` on `<= 480px`) for zero horizontal scroll on 320px–375px viewports.
 
 ### Gate 4: TypeScript Strictness & Type Safety

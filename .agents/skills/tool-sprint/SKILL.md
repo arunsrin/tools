@@ -127,7 +127,7 @@ This skill orchestrates an autonomous multi-agent feature sprint for **Tools Hub
    Gimli implements all requirements specified in `docs/specs/<feature-name>.md` within `.worktrees/<feature-name>`:
    - Create modular directory: `src/tools/<tool-name>/` (zero cross-tool imports).
    - Main component: `src/tools/<tool-name>/<ToolName>.tsx` exporting ONLY `export default` (Rule 25; put types in `types.ts`, subcomponents in separate `.tsx` files, engines/helpers in `<tool>Engine.ts`), using shared `ToolHeader` (`"← Back to Tools Hub"`), `Modal`, `SegmentedControl`, `InlineAlert`, `Toast`, and hooks/utils from `src/shared/`.
-   - Styles: `src/tools/<tool-name>/<ToolName>.css` consuming `src/styles/tokens.css` variables (`var(--...)`), prefixing all classes (`.<tool>-*`), never redeclaring `:root {` or `.back-btn`, preserving `:focus-visible`, and wrapping cleanly down to 320px.
+   - Styles: `src/tools/<tool-name>/<ToolName>.css` consuming Forest Sage `src/styles/tokens.css` variables (`#131815` canvas, `#1b211d` surface, `#d2dad4` text, `#8fb99e` accent/links) and `"Fira Sans"` (`var(--font-family-sans)`), prefixing all classes (`.<tool>-*`), never redeclaring `:root {` or `.back-btn`, preserving `:focus-visible`, and wrapping cleanly down to 320px.
    - Tool Spec: `src/tools/<tool-name>/SPEC.md` with standardized `Overview`, `Functional Requirements`, and `Acceptance Criteria` sections.
    - Registration & Tests: Register in `src/routes.ts`, wire alphabetical card & view switcher in `src/App.tsx` (inside `ToolErrorBoundary`), add direct route + card tests in `src/App.test.tsx`, update master `SPEC.md` (`Current Tools`), and update `README.md` (`Featured Tools` + `Project Structure`).
 

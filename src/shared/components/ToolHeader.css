@@ -18,10 +18,10 @@
   align-items: center;
   gap: 0.4rem;
   padding: 0.45rem 0.9rem;
-  background: var(--bg-surface, #1e293b);
-  border: 1px solid var(--border-subtle, #334155);
+  background: var(--bg-surface, #1b211d);
+  border: 1px solid var(--border-subtle, #2f3a33);
   border-radius: var(--radius-md, 8px);
-  color: var(--text-primary, #f1f5f9);
+  color: var(--text-primary, #d2dad4);
   font-family: inherit;
   font-size: 0.875rem;
   font-weight: 600;
@@ -31,9 +31,9 @@
 }
 
 .shared-tool-back-btn:hover {
-  background: var(--bg-surface-hover, #334155);
-  border-color: var(--accent, #38bdf8);
-  color: var(--text-strong, #f8fafc);
+  background: var(--bg-surface-hover, #252e28);
+  border-color: var(--accent, #8fb99e);
+  color: var(--text-strong, #e6ece8);
 }
 
 .shared-tool-header-actions {
@@ -55,9 +55,9 @@
   display: inline-flex;
   align-items: center;
   padding: 0.2rem 0.65rem;
-  background: var(--accent-tint, rgba(56, 189, 248, 0.12));
-  color: var(--accent, #38bdf8);
-  border: 1px solid rgba(56, 189, 248, 0.35);
+  background: var(--accent-tint, rgba(143, 185, 158, 0.12));
+  color: var(--accent, #8fb99e);
+  border: 1px solid var(--accent-border, rgba(143, 185, 158, 0.35));
   border-radius: var(--radius-pill, 9999px);
   font-size: 0.75rem;
   font-weight: 700;
@@ -70,14 +70,14 @@
   font-size: clamp(1.5rem, 3vw, 2rem);
   font-weight: 800;
   line-height: 1.2;
-  color: var(--text-primary, #f1f5f9);
+  color: var(--text-strong, #e6ece8);
 }
 
 .shared-tool-subtitle {
   margin: 0;
   font-size: 0.95rem;
   line-height: 1.5;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, #96a69c);
 }
 
 @media (max-width: 600px) {

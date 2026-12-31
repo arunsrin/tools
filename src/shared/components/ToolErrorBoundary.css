@@ -4,15 +4,15 @@
   align-items: center;
   justify-content: center;
   padding: 1.5rem;
-  background: var(--bg-canvas, #0f172a);
-  color: var(--text-primary, #f1f5f9);
+  background: var(--bg-canvas, #131815);
+  color: var(--text-primary, #d2dad4);
 }
 
 .shared-error-card {
   width: min(100%, 480px);
   padding: 1.75rem;
-  background: var(--bg-surface, #1e293b);
-  border: 1px solid var(--status-danger, #f87171);
+  background: var(--bg-surface, #1b211d);
+  border: 1px solid var(--status-danger, #f08a8a);
   border-radius: var(--radius-xl, 16px);
   box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.5);
   display: flex;
@@ -25,9 +25,9 @@
   display: inline-flex;
   padding: 0.2rem 0.65rem;
   border-radius: var(--radius-pill, 9999px);
-  background: var(--status-danger-bg, rgba(239, 68, 68, 0.15));
-  color: var(--status-danger, #f87171);
-  border: 1px solid var(--status-danger, #f87171);
+  background: var(--status-danger-bg, rgba(240, 138, 138, 0.15));
+  color: var(--status-danger, #f08a8a);
+  border: 1px solid var(--status-danger, #f08a8a);
   font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -38,14 +38,14 @@
   margin: 0;
   font-size: 1.4rem;
   font-weight: 700;
-  color: var(--text-strong, #f8fafc);
+  color: var(--text-strong, #e6ece8);
 }
 
 .shared-error-message {
   margin: 0;
   font-size: 0.95rem;
   line-height: 1.5;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, #96a69c);
   overflow-wrap: anywhere;
 }
 
@@ -68,23 +68,23 @@
 }
 
 .shared-error-retry-btn {
-  background: var(--accent-solid, #0369a1);
-  border: 1px solid var(--accent-solid, #0369a1);
-  color: var(--accent-solid-on, #ffffff);
+  background: var(--accent-solid, #335942);
+  border: 1px solid var(--accent-solid, #335942);
+  color: var(--accent-solid-on, #f2f6f3);
 }
 
 .shared-error-retry-btn:hover {
-  background: var(--accent-solid-hover, #0284c7);
-  border-color: var(--accent-solid-hover, #0284c7);
+  background: var(--accent-solid-hover, #406e52);
+  border-color: var(--accent-solid-hover, #406e52);
 }
 
 .shared-error-back-btn {
-  background: var(--bg-elevated, #0b1120);
-  border: 1px solid var(--border-subtle, #334155);
-  color: var(--text-primary, #f1f5f9);
+  background: var(--bg-elevated, #0d110f);
+  border: 1px solid var(--border-subtle, #2f3a33);
+  color: var(--text-primary, #d2dad4);
 }
 
 .shared-error-back-btn:hover {
-  background: var(--bg-surface-hover, #334155);
-  border-color: var(--border-strong, #475569);
+  background: var(--bg-surface-hover, #252e28);
+  border-color: var(--border-strong, #435248);
 }

@@ -3,10 +3,10 @@
 .bigtext-root {
   --bigtext-bg: #000000;
   --bigtext-text: #ffffff;
-  --bigtext-hint-color: #cbd5e1;
-  --bigtext-hub-bg: rgba(15, 23, 42, 0.88);
-  --bigtext-hub-border: rgba(148, 163, 184, 0.55);
-  --bigtext-hub-color: #f1f5f9;
+  --bigtext-hint-color: #d2dad4;
+  --bigtext-hub-bg: rgba(19, 24, 21, 0.88);
+  --bigtext-hub-border: rgba(150, 166, 156, 0.55);
+  --bigtext-hub-color: #d2dad4;
 
   position: relative;
   width: 100%;
@@ -29,10 +29,10 @@
 .bigtext-root.theme-dark {
   --bigtext-bg: #000000;
   --bigtext-text: #ffffff;
-  --bigtext-hint-color: #cbd5e1;
-  --bigtext-hub-bg: rgba(15, 23, 42, 0.88);
-  --bigtext-hub-border: rgba(148, 163, 184, 0.55);
-  --bigtext-hub-color: #f1f5f9;
+  --bigtext-hint-color: #d2dad4;
+  --bigtext-hub-bg: rgba(19, 24, 21, 0.88);
+  --bigtext-hub-border: rgba(150, 166, 156, 0.55);
+  --bigtext-hub-color: #d2dad4;
 }
 
 .bigtext-root.theme-light {

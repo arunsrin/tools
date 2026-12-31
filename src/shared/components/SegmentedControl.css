@@ -5,8 +5,8 @@
   gap: 0.35rem;
   padding: 0.3rem;
   max-width: 100%;
-  background: var(--bg-elevated, #0b1120);
-  border: 1px solid var(--border-subtle, #334155);
+  background: var(--bg-elevated, #0d110f);
+  border: 1px solid var(--border-subtle, #2f3a33);
   border-radius: var(--radius-lg, 12px);
 }
 
@@ -19,7 +19,7 @@
   border: 1px solid transparent;
   border-radius: var(--radius-md, 8px);
   background: transparent;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, #96a69c);
   font-family: inherit;
   font-size: 0.875rem;
   font-weight: 600;
@@ -29,14 +29,14 @@
 }
 
 .shared-segmented-btn:hover:not(:disabled):not(.is-selected) {
-  background: var(--bg-surface, #1e293b);
-  color: var(--text-primary, #f1f5f9);
+  background: var(--bg-surface, #1b211d);
+  color: var(--text-primary, #d2dad4);
 }
 
 .shared-segmented-btn.is-selected {
-  background: var(--accent-solid, #0369a1);
-  border-color: var(--accent, #38bdf8);
-  color: var(--accent-solid-on, #ffffff);
+  background: var(--accent-solid, #335942);
+  border-color: var(--accent, #8fb99e);
+  color: var(--accent-solid-on, #f2f6f3);
 }
 
 .shared-segmented-btn:disabled {

@@ -6,7 +6,7 @@
   align-items: center;
   justify-content: center;
   padding: 1rem;
-  background: rgba(2, 6, 23, 0.78);
+  background: rgba(9, 13, 11, 0.8);
   backdrop-filter: blur(4px);
 }
 
@@ -14,11 +14,11 @@
   width: min(100%, var(--shared-modal-max-width, 500px));
   max-height: calc(100vh - 2rem);
   overflow-y: auto;
-  background: var(--bg-surface, #1e293b);
-  border: 1px solid var(--border-strong, #475569);
+  background: var(--bg-surface, #1b211d);
+  border: 1px solid var(--border-strong, #435248);
   border-radius: var(--radius-xl, 16px);
   box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.6);
-  color: var(--text-primary, #f1f5f9);
+  color: var(--text-primary, #d2dad4);
   padding: 1.25rem;
 }
 
@@ -33,14 +33,14 @@
   gap: 0.75rem;
   margin-bottom: 1rem;
   padding-bottom: 0.75rem;
-  border-bottom: 1px solid var(--border-subtle, #334155);
+  border-bottom: 1px solid var(--border-subtle, #2f3a33);
 }
 
 .shared-modal-title {
   margin: 0;
   font-size: 1.15rem;
   font-weight: 700;
-  color: var(--text-strong, #f8fafc);
+  color: var(--text-strong, #e6ece8);
 }
 
 .shared-modal-close {
@@ -51,9 +51,9 @@
   height: 32px;
   padding: 0;
   border-radius: var(--radius-md, 8px);
-  border: 1px solid var(--border-subtle, #334155);
-  background: var(--bg-elevated, #0b1120);
-  color: var(--text-muted, #94a3b8);
+  border: 1px solid var(--border-subtle, #2f3a33);
+  background: var(--bg-elevated, #0d110f);
+  color: var(--text-muted, #96a69c);
   font-size: 0.95rem;
   line-height: 1;
   cursor: pointer;
@@ -62,9 +62,9 @@
 }
 
 .shared-modal-close:hover {
-  background: var(--bg-surface-hover, #334155);
-  color: var(--text-strong, #f8fafc);
-  border-color: var(--border-strong, #475569);
+  background: var(--bg-surface-hover, #252e28);
+  color: var(--text-strong, #e6ece8);
+  border-color: var(--border-strong, #435248);
 }
 
 .shared-modal-body {

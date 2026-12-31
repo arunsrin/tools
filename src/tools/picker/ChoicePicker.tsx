@@ -48,7 +48,7 @@ const PRESETS: Record<string, string[]> = {
 };
 
 const SLICE_COLORS = [
-  '#0284c7', // Sky
+  '#335942', // Forest Sage
   '#6366f1', // Indigo
   '#8b5cf6', // Violet
   '#ec4899', // Pink
@@ -233,7 +233,7 @@ export default function ChoicePicker({ onBack }: ChoicePickerProps) {
     canvas.height = canvas.offsetHeight;
 
     const particles: Particle[] = [];
-    const colors = ['#38bdf8', '#818cf8', '#f472b6', '#34d399', '#facc15', '#fb923c'];
+    const colors = ['#8fb99e', '#818cf8', '#f472b6', '#34d399', '#facc15', '#fb923c'];
 
     for (let i = 0; i < 65; i++) {
       particles.push({
@@ -507,8 +507,8 @@ export default function ChoicePicker({ onBack }: ChoicePickerProps) {
     if (count === 0) {
       return (
         <svg viewBox={`0 0 ${size} ${size}`} className="picker-wheel-svg" role="img" aria-label="Empty Wheel">
-          <circle cx={center} cy={center} r={radius} fill="#1e293b" stroke="#334155" strokeWidth="4" />
-          <text x={center} y={center} textAnchor="middle" fill="#94a3b8" dominantBaseline="middle" fontSize="14">
+          <circle cx={center} cy={center} r={radius} fill="#1b211d" stroke="#2f3a33" strokeWidth="4" />
+          <text x={center} y={center} textAnchor="middle" fill="#96a69c" dominantBaseline="middle" fontSize="14">
             No items in pool
           </text>
         </svg>
@@ -518,7 +518,7 @@ export default function ChoicePicker({ onBack }: ChoicePickerProps) {
     if (count === 1) {
       return (
         <svg viewBox={`0 0 ${size} ${size}`} className="picker-wheel-svg" role="img" aria-label="Single Option Wheel">
-          <circle cx={center} cy={center} r={radius} fill={SLICE_COLORS[0]} stroke="#0f172a" strokeWidth="3" />
+          <circle cx={center} cy={center} r={radius} fill={SLICE_COLORS[0]} stroke="#131815" strokeWidth="3" />
           <text
             x={center}
             y={center}
@@ -572,7 +572,7 @@ export default function ChoicePicker({ onBack }: ChoicePickerProps) {
               <path
                 d={pathData}
                 fill={SLICE_COLORS[idx % SLICE_COLORS.length]}
-                stroke="#0f172a"
+                stroke="#131815"
                 strokeWidth="2.5"
               />
               <text
@@ -592,8 +592,8 @@ export default function ChoicePicker({ onBack }: ChoicePickerProps) {
           );
         })}
         {/* Center hub peg */}
-        <circle cx={center} cy={center} r="22" fill="#0f172a" stroke="#38bdf8" strokeWidth="3" />
-        <circle cx={center} cy={center} r="8" fill="#38bdf8" />
+        <circle cx={center} cy={center} r="22" fill="#131815" stroke="#8fb99e" strokeWidth="3" />
+        <circle cx={center} cy={center} r="8" fill="#8fb99e" />
       </svg>
     );
   };

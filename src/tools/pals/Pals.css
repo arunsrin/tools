@@ -1,7 +1,8 @@
 .pals-wrapper {
   min-height: 100vh;
-  background-color: var(--bg-canvas, #0f172a);
-  color: var(--text-primary, #f1f5f9);
+  background-color: var(--bg-canvas, #131815);
+  color: var(--text-primary, #d2dad4);
+  font-family: var(--font-family-sans);
   padding: 1.5rem 1rem 3rem;
   display: flex;
   flex-direction: column;
@@ -28,8 +29,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem 1rem;
-  background: var(--bg-surface, #1e293b);
-  border: 1px solid var(--border-subtle, #334155);
+  background: var(--bg-surface, #1b211d);
+  border: 1px solid var(--border-subtle, #2f3a33);
   border-radius: var(--radius-lg, 12px);
   padding: 0.85rem 1rem;
 }
@@ -45,7 +46,7 @@
 .pals-control-label {
   font-size: 0.85rem;
   font-weight: 600;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, #96a69c);
 }
 
 .pals-segmented-group {
@@ -57,11 +58,12 @@
 }
 
 .pals-sound-btn {
-  background: var(--bg-canvas, #0f172a);
-  color: var(--text-primary, #f1f5f9);
-  border: 1px solid var(--border-subtle, #334155);
+  background: var(--bg-canvas, #131815);
+  color: var(--text-primary, #d2dad4);
+  border: 1px solid var(--border-subtle, #2f3a33);
   border-radius: var(--radius-md, 8px);
   padding: 0.4rem 0.8rem;
+  font-family: inherit;
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
@@ -69,22 +71,22 @@
 }
 
 .pals-sound-btn:hover {
-  border-color: var(--accent, #38bdf8);
-  color: var(--text-strong, #f8fafc);
+  border-color: var(--accent, #8fb99e);
+  color: var(--text-strong, #e6ece8);
 }
 
 .pals-sound-btn.sound-on {
-  border-color: var(--accent, #38bdf8);
-  color: var(--accent, #38bdf8);
-  background: var(--accent-tint, rgba(56, 189, 248, 0.12));
+  border-color: var(--accent, #8fb99e);
+  color: var(--accent, #8fb99e);
+  background: var(--accent-tint, rgba(143, 185, 158, 0.12));
 }
 
 /* Canvas Area */
 .pals-canvas-container {
   position: relative;
   width: 100%;
-  background: var(--bg-canvas, #0f172a);
-  border: 2px solid var(--border-subtle, #334155);
+  background: var(--bg-canvas, #131815);
+  border: 2px solid var(--border-subtle, #2f3a33);
   border-radius: 14px;
   overflow: hidden;
   box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
@@ -120,9 +122,9 @@
 }
 
 .pals-hud-badge {
-  background: rgba(15, 23, 42, 0.88);
+  background: rgba(19, 24, 21, 0.88);
   backdrop-filter: blur(6px);
-  border: 1px solid var(--border-strong, #475569);
+  border: 1px solid var(--border-strong, #435248);
   border-radius: var(--radius-md, 8px);
   padding: 0.35rem 0.75rem;
   display: flex;
@@ -133,18 +135,18 @@
 
 .pals-hud-name {
   font-weight: 700;
-  color: var(--accent, #38bdf8);
+  color: var(--accent, #8fb99e);
 }
 
 .pals-hud-mood {
-  color: var(--text-primary, #f1f5f9);
+  color: var(--text-primary, #d2dad4);
   font-size: 0.8rem;
 }
 
 .pals-hud-stats {
-  background: rgba(15, 23, 42, 0.88);
+  background: rgba(19, 24, 21, 0.88);
   backdrop-filter: blur(6px);
-  border: 1px solid var(--border-strong, #475569);
+  border: 1px solid var(--border-strong, #435248);
   border-radius: var(--radius-md, 8px);
   padding: 0.35rem 0.75rem;
   display: flex;
@@ -154,20 +156,20 @@
 
 .pals-hud-snack {
   font-weight: 600;
-  color: var(--status-warning, #fbbf24);
+  color: var(--status-warning, #f0be67);
 }
 
 .pals-energy-bar {
   width: 60px;
   height: 8px;
-  background: var(--border-subtle, #334155);
+  background: var(--border-subtle, #2f3a33);
   border-radius: var(--radius-pill, 9999px);
   overflow: hidden;
 }
 
 .pals-energy-fill {
   height: 100%;
-  background: var(--status-success, #4ade80);
+  background: var(--status-success, #7ad19a);
   border-radius: var(--radius-pill, 9999px);
   transition: width 0.3s ease;
 }
@@ -180,11 +182,12 @@
 }
 
 .pals-action-btn {
-  background: var(--bg-surface, #1e293b);
-  color: var(--text-primary, #f1f5f9);
-  border: 1px solid var(--border-subtle, #334155);
+  background: var(--bg-surface, #1b211d);
+  color: var(--text-primary, #d2dad4);
+  border: 1px solid var(--border-subtle, #2f3a33);
   border-radius: 10px;
   padding: 0.65rem 0.75rem;
+  font-family: inherit;
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
@@ -196,8 +199,8 @@
 }
 
 .pals-action-btn:hover {
-  background: var(--bg-surface-hover, #334155);
-  border-color: var(--accent, #38bdf8);
+  background: var(--bg-surface-hover, #252e28);
+  border-color: var(--accent, #8fb99e);
   transform: translateY(-1px);
 }
 
@@ -206,17 +209,17 @@
 }
 
 .pals-pet-btn:hover {
-  border-color: var(--status-danger, #f87171);
+  border-color: var(--status-danger, #f08a8a);
   color: #fecdd3;
 }
 
 .pals-ball-btn:hover {
-  border-color: var(--accent, #38bdf8);
-  color: var(--accent-hover, #7dd3fc);
+  border-color: var(--accent, #8fb99e);
+  color: var(--accent-hover, #add0b9);
 }
 
 .pals-treat-btn:hover {
-  border-color: var(--status-warning, #fbbf24);
+  border-color: var(--status-warning, #f0be67);
   color: #fde68a;
 }
 
@@ -226,21 +229,21 @@
 }
 
 .pals-reset-btn {
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, #96a69c);
 }
 
 .pals-reset-btn:hover {
-  border-color: var(--border-strong, #475569);
-  color: var(--text-strong, #f8fafc);
+  border-color: var(--border-strong, #435248);
+  color: var(--text-strong, #e6ece8);
 }
 
 /* Tip Card */
 .pals-tip-card {
-  background: var(--bg-surface, #1e293b);
-  border: 1px dashed var(--border-strong, #475569);
+  background: var(--bg-surface, #1b211d);
+  border: 1px dashed var(--border-strong, #435248);
   border-radius: 10px;
   padding: 0.75rem 1rem;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, #96a69c);
   font-size: 0.85rem;
   line-height: 1.4;
 }
@@ -250,7 +253,7 @@
 }
 
 .pals-tip-card strong {
-  color: var(--accent, #38bdf8);
+  color: var(--accent, #8fb99e);
 }
 
 /* Mobile Responsiveness */
@@ -286,8 +289,8 @@
     position: static;
     order: -1;
     padding: 0.5rem 0.6rem;
-    background: var(--bg-elevated, #0b1120);
-    border-bottom: 1px solid var(--border-subtle, #334155);
+    background: var(--bg-elevated, #0d110f);
+    border-bottom: 1px solid var(--border-subtle, #2f3a33);
     font-size: 0.75rem;
     gap: 0.4rem;
   }
@@ -295,7 +298,7 @@
   .pals-hud-badge,
   .pals-hud-stats {
     padding: 0.25rem 0.5rem;
-    background: var(--bg-surface, #1e293b);
+    background: var(--bg-surface, #1b211d);
   }
 
   .pals-action-bar {

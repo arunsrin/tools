@@ -9,9 +9,9 @@
   max-width: min(380px, calc(100vw - 2rem));
   padding: 0.75rem 1rem;
   border-radius: var(--radius-lg, 12px);
-  border: 1px solid var(--border-strong, #475569);
-  background: var(--bg-surface, #1e293b);
-  color: var(--text-strong, #f8fafc);
+  border: 1px solid var(--border-strong, #435248);
+  background: var(--bg-surface, #1b211d);
+  color: var(--text-strong, #e6ece8);
   box-shadow: 0 14px 30px -8px rgba(0, 0, 0, 0.55);
   font-size: 0.9rem;
   font-weight: 500;
@@ -19,20 +19,20 @@
 }
 
 .shared-toast--info {
-  border-color: var(--accent, #38bdf8);
+  border-color: var(--accent, #8fb99e);
 }
 
 .shared-toast--success {
-  border-color: var(--status-success, #4ade80);
+  border-color: var(--status-success, #7ad19a);
 }
 
 .shared-toast--warning {
-  border-color: var(--status-warning, #fbbf24);
+  border-color: var(--status-warning, #f0be67);
 }
 
 .shared-toast--error {
-  border-color: var(--status-danger, #f87171);
-  background: var(--bg-elevated, #0b1120);
+  border-color: var(--status-danger, #f08a8a);
+  background: var(--bg-elevated, #0d110f);
 }
 
 .shared-toast-message {
@@ -51,14 +51,14 @@
   border: none;
   border-radius: var(--radius-sm, 6px);
   background: transparent;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, #96a69c);
   cursor: pointer;
   flex-shrink: 0;
 }
 
 .shared-toast-dismiss:hover {
-  color: var(--text-strong, #f8fafc);
-  background: var(--bg-surface-hover, #334155);
+  color: var(--text-strong, #e6ece8);
+  background: var(--bg-surface-hover, #252e28);
 }
 
 @media (max-width: 480px) {

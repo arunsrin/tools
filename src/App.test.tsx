@@ -103,11 +103,11 @@ describe('App (Tools Hub Dashboard & URL Routing)', () => {
     expect(screen.getByRole('heading', { level: 1, name: /tools hub/i })).toBeInTheDocument();
   });
 
-  it('renders a Featured badge on the Biomorphs card', () => {
+  it('renders a Moved badge on the Biomorphs card', () => {
     render(<App />);
     const biomorphsCard = screen.getByRole('link', { name: /biomorphs/i });
-    expect(biomorphsCard).toHaveClass('featured');
-    expect(biomorphsCard).toHaveTextContent(/featured/i);
+    expect(biomorphsCard).toHaveClass('moved');
+    expect(biomorphsCard).toHaveTextContent(/moved/i);
   });
 
   it('renders footer attribution with author link, co-author note, and icon-only GitHub link', () => {
@@ -224,7 +224,8 @@ describe('App (Tools Hub Dashboard & URL Routing)', () => {
     fireEvent.click(biomorphsCard);
 
     expect(window.location.pathname).toBe('/biomorphs');
-    expect(screen.getByRole('heading', { level: 1, name: /biomorphs: the evolutionary watchmaker/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 1, name: /biomorphs has moved/i })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /open biomorphs app/i })).toHaveAttribute('href', 'https://biomorphs.arunsr.in/');
     expect(screen.getByRole('button', { name: /back to tools hub/i })).toBeInTheDocument();
 
     fireEvent.click(screen.getByRole('button', { name: /back to tools hub/i }));
@@ -296,7 +297,7 @@ describe('App (Tools Hub Dashboard & URL Routing)', () => {
     window.history.replaceState({}, '', '/biomorphs');
     render(<App />);
 
-    expect(screen.getByRole('heading', { level: 1, name: /biomorphs: the evolutionary watchmaker/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 1, name: /biomorphs has moved/i })).toBeInTheDocument();
   });
 
   it('mounts directly to Great Books when loading /greatbooks path', () => {

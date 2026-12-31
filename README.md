@@ -11,7 +11,7 @@ A centralized static hub for hosting multiple small, self-contained utilities. B
 ## 🚀 Featured Tools
 
 - **[Big Text](https://tools.arunsr.in/big)**: A high-visibility full-screen text display. Scale text to fill your entire screen for use in noisy environments, presentations, or at a distance.
-- **[Biomorphs](https://tools.arunsr.in/biomorphs)**: Evolutionary Watchmaker artificial selection sandbox guiding morphology of generative alien organisms through 2-way comparative duels, timeline rewind, and DNA sharing.
+- **[Biomorphs](https://tools.arunsr.in/biomorphs)**: Moved placeholder pointing to the standalone Biomorphs app at [biomorphs.arunsr.in](https://biomorphs.arunsr.in/) ([GitHub](https://github.com/arunsrin/biomorphs)).
 - **[Cute Pomo](https://tools.arunsr.in/pomo)**: A playful Pomodoro and focus timer featuring Sprouting Tomato Buddy, synthesized Web Audio chimes, and cycle tracking.
 - **[Desktop Pals](https://tools.arunsr.in/pals)**: An interactive canvas companion toy with physics playgrounds, obstacles, toys & treats (Pip the Penguin, Barnaby the Pup, Sprout the Sprite).
 - **[Fractal Explorer](https://tools.arunsr.in/fractal)**: An interactive Mandelbrot, Julia, and Burning Ship fractal explorer with deep continuous zoom and 4K wallpaper export studio.
@@ -23,7 +23,7 @@ A centralized static hub for hosting multiple small, self-contained utilities. B
 
 ## 🎨 Theme & Easter Eggs
 
-- **Cyan Color Harmony (Dark Theme by Default):** Inspired by [arunsr.in](https://www.arunsr.in), featuring a deep slate/navy palette (`#0f172a` / `#1e293b`) with vibrant cyan and sky-blue accents (`#38bdf8`).
+- **Forest Sage Theme & Fira Sans Typography (Dark Theme by Default):** Consistent dark forest palette across the hub and every tool — background `#131815`, surface `#1b211d`, primary text `#d2dad4`, and sage hyperlink/secondary accent `#8fb99e` — paired with **Fira Sans** typography everywhere via `--font-family-sans`.
 - **Interactive Chessboard Watermark:** A subtle SVG 8×8 corner watermark fading gracefully into the screen. Click the knight (♞) for famous quotes on chess, art, and strategy from Marcel Duchamp, Garry Kasparov, Savielly Tartakower, and more.
 - **Hidden ASCII Banner:** Curious developers inspecting page source will discover a hidden ASCII Owl of Athena and philosophical greeting.
 
@@ -85,7 +85,7 @@ This project is designed to be hosted as a static-only Worker using **Cloudflare
 - `src/components/`: Hub-level components (`ChessWatermark`).
 - `src/tools/`: Directory containing individual modular tools:
   - `src/tools/big/`: The Big Text tool module.
-  - `src/tools/biomorphs/`: The Biomorphs Evolutionary Watchmaker artificial selection sandbox tool module.
+  - `src/tools/biomorphs/`: Deprecated placeholder redirecting visitors to [biomorphs.arunsr.in](https://biomorphs.arunsr.in/).
   - `src/tools/fractal/`: The Fractal Explorer and wallpaper studio tool module.
   - `src/tools/greatbooks/`: The Great Books digital catalogue and public domain ebook downloader tool module.
   - `src/tools/pals/`: The Desktop Pals interactive companion sandbox tool module.

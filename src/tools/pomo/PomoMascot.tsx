@@ -83,9 +83,9 @@ export default function PomoMascot({ phase, isRunning, isFinishedAlert }: Mascot
             <line x1="52" y1="80" x2="68" y2="84" stroke="#881337" strokeWidth="2.5" strokeLinecap="round" />
             <line x1="108" y1="80" x2="92" y2="84" stroke="#881337" strokeWidth="2.5" strokeLinecap="round" />
 
-            <circle cx="60" cy="94" r="7.5" fill="#0f172a" />
+            <circle cx="60" cy="94" r="7.5" fill="#131815" />
             <circle cx="58" cy="91.5" r="2.8" fill="#ffffff" />
-            <circle cx="100" cy="94" r="7.5" fill="#0f172a" />
+            <circle cx="100" cy="94" r="7.5" fill="#131815" />
             <circle cx="98" cy="91.5" r="2.8" fill="#ffffff" />
 
             <path
@@ -124,10 +124,10 @@ export default function PomoMascot({ phase, isRunning, isFinishedAlert }: Mascot
             />
 
             <g className="pomo-cup" transform="translate(118, 106) scale(0.75)">
-              <rect x="0" y="4" width="18" height="18" rx="3" fill="#38bdf8" stroke="#0284c7" strokeWidth="1.5" />
-              <path d="M 18 8 Q 25 12 18 17" fill="none" stroke="#38bdf8" strokeWidth="2.2" strokeLinecap="round" />
-              <path className="pomo-steam-line pomo-steam-1" d="M 5 0 Q 3 -6 6 -11" fill="none" stroke="#bae6fd" strokeWidth="1.5" strokeLinecap="round" />
-              <path className="pomo-steam-line pomo-steam-2" d="M 12 0 Q 14 -6 11 -11" fill="none" stroke="#bae6fd" strokeWidth="1.5" strokeLinecap="round" />
+              <rect x="0" y="4" width="18" height="18" rx="3" fill="#8fb99e" stroke="#335942" strokeWidth="1.5" />
+              <path d="M 18 8 Q 25 12 18 17" fill="none" stroke="#8fb99e" strokeWidth="2.2" strokeLinecap="round" />
+              <path className="pomo-steam-line pomo-steam-1" d="M 5 0 Q 3 -6 6 -11" fill="none" stroke="#d2dad4" strokeWidth="1.5" strokeLinecap="round" />
+              <path className="pomo-steam-line pomo-steam-2" d="M 12 0 Q 14 -6 11 -11" fill="none" stroke="#d2dad4" strokeWidth="1.5" strokeLinecap="round" />
             </g>
           </g>
         )}
@@ -158,8 +158,8 @@ export default function PomoMascot({ phase, isRunning, isFinishedAlert }: Mascot
             <g className="pomo-sparkles">
               <path d="M 32 60 L 34 54 L 40 52 L 34 50 L 32 44 L 30 50 L 24 52 L 30 54 Z" fill="#fbbf24" />
               <path d="M 128 58 L 130 52 L 136 50 L 130 48 L 128 42 L 126 48 L 120 50 L 126 52 Z" fill="#fbbf24" />
-              <circle cx="28" cy="74" r="2" fill="#38bdf8" />
-              <circle cx="134" cy="72" r="2" fill="#38bdf8" />
+              <circle cx="28" cy="74" r="2" fill="#8fb99e" />
+              <circle cx="134" cy="72" r="2" fill="#8fb99e" />
             </g>
           </g>
         )}
