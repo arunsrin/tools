@@ -6,16 +6,16 @@ Desktop Pals is an interactive 2D canvas companion sandbox inspired by classic v
 ## 2. Functional Requirements
 
 ### 2.1 Companions ("Pals")
-- **Pip the Penguin (🐧)**: Waddles with playful head bobbing, slides smoothly on belly during fast runs or tosses, flaps wings while jumping; favorite treat: Silver Fish (`🐟`).
-- **Barnaby the Pup (🐶)**: Bounding stride with animated wagging tail, sits and pants happily when resting, dashes enthusiastically after toys; favorite treat: Bone (`🦴`).
-- **Sprout the Forest Sprite (👾)**: Bouncy squish-and-stretch jelly animation, gentle floating descent, swaying leaf sprout on head; favorite treat: Star Berry (`🫐`).
-- **Autonomous State Machine**: Transitions between `idle`, `walking`, `jumping`, `sliding`, `chasing`, `eating`, `sleeping`, and `dragged`, turning around upon reaching screen borders or obstacle ledges.
+- **Pip the Penguin (🐧)**: Shaded charcoal coat with head tuft, billowing sage-knit scarf, flapping flippers, alternating webbed feet, opening beak when eating/dragged, blinking eyes, dynamic ground shadow, and belly slide; favorite treat: Silver Fish (`🐟`).
+- **Barnaby the Pup (🐶)**: Shaded golden-caramel coat with cream chest tuft, sage collar with brass bell tag, floppy bouncing ears, wagging cream-tipped tail, animated stride paws, panting tongue, expressive eyebrow, blinking eyes, and dynamic ground shadow; favorite treat: Bone (`🦴`).
+- **Sprout the Forest Sprite (👾)**: Bioluminescent layered jelly body with soft outer aura, specular highlight, animated twin-leaf head sprout with glowing bud, stubby shuffling feet, blinking eyes, expressive mouth, and rosy blush; favorite treat: Star Berry (`🫐`).
+- **Autonomous State Machine**: Transitions between `idle`, `walking`, `jumping`, `sliding`, `chasing`, `eating`, `sleeping` (with floating `z` particles), and `dragged`, turning around upon reaching screen borders or obstacle ledges.
 
-### 2.2 Switchable Environments & Obstacle Physics
-- **City Rooftop (🏙️)**: Night skyline silhouettes, neon building lights, brick rooftop ledges, air conditioner / water tower platforms.
-- **Enchanted Forest (🌲)**: Emerald night glow, mossy logs, giant mushroom cap platforms, drifting firefly particles.
-- **Playground Sandbox (🎪)**: Colorful festive flags, climbing blocks, wooden ramps, springy bouncy trampoline platform that imparts high vertical impulse.
-- **Collision & Gravity Physics**: Full platform AABB collision detection with solid floor clamping (`FLOOR_Y`) and one-way elevated platforms, gravity acceleration, velocity decay, and bouncy restitution normalized to frame delta-time (`dt`).
+### 2.2 Switchable Environments, Interactive Scenery & Obstacle Physics
+- **City Rooftop (🏙️)**: Twinkling stars, crescent moon with halo, drifting clouds, distant parallax skyline, blinking rooftop antenna beacons, water tanks, rising chimney steam wisps, string lights, brick parapet floor, vented AC unit, and truss fire escape. Click the sky/moon for shooting stars, buildings to toggle window lights, or platforms for steam/pulse feedback.
+- **Enchanted Forest (🌲)**: Twinkling canopy stars, glowing full moon with volumetric light rays, misty rolling hills, swaying tree canopies, floor ferns & miniature toadstools, drifting fireflies with halos, mossy earth with swaying grass, dangling vines, and glowing mushroom caps. Click the moon for light ripples, sky/trees for firefly & leaf bursts, or mushrooms for glowing spore pulses.
+- **Playground Sandbox (🎪)**: Twilight festival sky, animated Ferris wheel with swinging gondolas, park hedges, swaying bunting flags, textured sandpit floor, wooden play block, spring-compressing bouncy trampoline, and High Fort with fluttering flag. Click the sky/Ferris wheel for bubble bursts & wheel speed boosts, the trampoline for a spring boing, or the High Fort for flag flutters & sparkles.
+- **Subtle Pointer Parallax & Collision Physics**: Pointer movement drives gentle parallax depth across distant scenery layers; full platform AABB collision detection with solid floor clamping (`FLOOR_Y`) and one-way elevated platforms normalized to frame delta-time (`dt`).
 
 ### 2.3 Interactive Play Mechanics
 - **Pointer Drag & Toss**: Direct mouse/touch interaction to grab, carry, and throw companions with preserved drag momentum while clamping release coordinates cleanly above/within floor bounds.

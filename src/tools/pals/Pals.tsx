@@ -7,6 +7,7 @@ import { createAudioController, type AudioController } from '../../shared/utils/
 import { getCanvasPointerPos } from '../../shared/utils/canvas';
 import {
   clampPalPosition,
+  createEnvInteractionState,
   DEFAULT_PALS_PREFS,
   ENV_PLATFORMS,
   normalizeFrameDelta,
@@ -20,7 +21,9 @@ import {
   renderParticles,
   renderPlatforms,
   renderTreat,
+  stepEnvInteraction,
   stepPalsPhysics,
+  triggerEnvironmentInteraction,
   validatePalsPrefs,
   VIRTUAL_HEIGHT,
   VIRTUAL_WIDTH,
@@ -117,6 +120,7 @@ export default function Pals({ onBack }: PalsProps) {
   const ballRef = useRef<Ball | null>(null);
   const treatRef = useRef<Treat | null>(null);
   const particlesRef = useRef<Particle[]>([]);
+  const envStateRef = useRef(createEnvInteractionState());
   const isDraggingRef = useRef(false);
   const dragOffsetRef = useRef({ x: 0, y: 0 });
   const lastPointerRef = useRef({ x: 0, y: 0, time: 0 });
@@ -240,15 +244,40 @@ export default function Pals({ onBack }: PalsProps) {
       pal.vx = 0;
       pal.vy = 0;
       (e.target as HTMLElement).setPointerCapture?.(e.pointerId);
-    } else {
+    } else if (dist <= pal.radius * 2.8) {
       handlePet();
+    } else {
+      const env = selectedEnvRef.current;
+      const result = triggerEnvironmentInteraction(
+        env,
+        coords.x,
+        coords.y,
+        envStateRef.current,
+        particlesRef.current,
+        ENV_PLATFORMS[env]
+      );
+      const controller = audioControllerRef.current;
+      if (controller && result.handled) {
+        if (result.reaction === 'platform-pulse' || result.reaction === 'fort-flag') {
+          playBounceSound(controller, soundEnabledRef.current, true);
+        } else {
+          playPetSound(controller, soundEnabledRef.current);
+        }
+      }
+      if (result.mood) {
+        setMood(result.mood);
+      }
     }
   };
 
   const handlePointerMove = (e: React.PointerEvent<HTMLCanvasElement>) => {
     const canvas = canvasRef.current;
-    if (!isDraggingRef.current || !canvas) return;
+    if (!canvas) return;
     const coords = getCanvasPointerPos(e, canvas, VIRTUAL_WIDTH, VIRTUAL_HEIGHT);
+    envStateRef.current.pointerX = coords.x;
+    envStateRef.current.pointerY = coords.y;
+
+    if (!isDraggingRef.current) return;
     const pal = palRef.current;
     const now = performance.now();
     const dtMs = Math.max(1, now - lastPointerRef.current.time);
@@ -298,6 +327,9 @@ export default function Pals({ onBack }: PalsProps) {
       const palType = selectedPalRef.current;
       const platforms = ENV_PLATFORMS[env];
       const controller = audioControllerRef.current;
+      const envState = envStateRef.current;
+
+      stepEnvInteraction(envState, dt);
 
       if (controller) {
         const { consumedTreat } = stepPalsPhysics({
@@ -314,6 +346,7 @@ export default function Pals({ onBack }: PalsProps) {
           onEatTreat: handleEatTreat,
           onSetMood: setMood,
           onBoostEnergy: handleBoostEnergy,
+          envState,
         });
         if (consumedTreat) {
           treatRef.current = null;
@@ -321,8 +354,8 @@ export default function Pals({ onBack }: PalsProps) {
       }
 
       ctx.clearRect(0, 0, VIRTUAL_WIDTH, VIRTUAL_HEIGHT);
-      renderEnvironmentBackground(ctx, env, tickAccumulator);
-      renderPlatforms(ctx, platforms, env);
+      renderEnvironmentBackground(ctx, env, tickAccumulator, envState);
+      renderPlatforms(ctx, platforms, env, tickAccumulator, envState);
       if (treatRef.current) {
         renderTreat(ctx, treatRef.current);
       }
@@ -490,8 +523,9 @@ export default function Pals({ onBack }: PalsProps) {
         {/* Instructions / Tip Card */}
         <div className="pals-tip-card">
           <p>
-            💡 <strong>Play Tip:</strong> Click and drag your pal to toss them with gravity! Watch
-            them jump on platforms, slide on their belly, catch balls, and gobble treats.
+            💡 <strong>Play Tip:</strong> Drag and toss your pal with gravity, or click the scenery
+            to play — toggle city window lights, launch shooting stars, burst forest fireflies &amp;
+            glowing mushrooms, or boing the trampoline and spin the Ferris wheel!
           </p>
         </div>
       </main>

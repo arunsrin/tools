@@ -26,6 +26,29 @@ export interface Particle {
   text?: string;
   color?: string;
   size: number;
+  kind?: 'dot' | 'ring' | 'spark' | 'leaf' | 'bubble';
+  gravity?: number;
+  wobble?: number;
+}
+
+export interface ShootingStar {
+  x: number;
+  y: number;
+  vx: number;
+  vy: number;
+  life: number;
+  maxLife: number;
+}
+
+export interface EnvInteractionState {
+  pointerX: number;
+  pointerY: number;
+  litBuildings: number[];
+  platformPulses: Record<string, number>;
+  shootingStars: ShootingStar[];
+  flagFlutter: number;
+  ferrisBoost: number;
+  moonGlow: number;
 }
 
 export interface Ball {
