@@ -1,6 +1,7 @@
 import { playWithAudio, type AudioController } from '../../shared/utils/audio';
 import type {
   Ball,
+  EnvInteractionState,
   EnvironmentType,
   PalEntity,
   PalMood,
@@ -27,6 +28,26 @@ export const DEFAULT_PALS_PREFS: PalsPrefs = {
   snacksCount: 0,
 };
 
+export interface CityBuilding {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  windowCols: number;
+  windowRows: number;
+  antenna?: boolean;
+  tank?: boolean;
+}
+
+export const CITY_BUILDINGS: readonly CityBuilding[] = [
+  { x: 28, y: 185, w: 96, h: 220, windowCols: 3, windowRows: 5, antenna: true },
+  { x: 140, y: 120, w: 118, h: 285, windowCols: 3, windowRows: 7, tank: true },
+  { x: 274, y: 158, w: 126, h: 247, windowCols: 4, windowRows: 6 },
+  { x: 420, y: 98, w: 108, h: 307, windowCols: 3, windowRows: 8, antenna: true },
+  { x: 544, y: 142, w: 124, h: 263, windowCols: 4, windowRows: 6 },
+  { x: 682, y: 174, w: 92, h: 231, windowCols: 2, windowRows: 5, tank: true },
+];
+
 export const ENV_PLATFORMS: Record<EnvironmentType, Platform[]> = {
   city: [
     { id: 'floor', x: 0, y: FLOOR_Y, width: VIRTUAL_WIDTH, height: 45, type: 'brick' },
@@ -47,6 +68,298 @@ export const ENV_PLATFORMS: Record<EnvironmentType, Platform[]> = {
     { id: 'p3', x: 560, y: 220, width: 150, height: 20, type: 'solid', label: 'High Fort' },
   ],
 };
+
+export function createEnvInteractionState(): EnvInteractionState {
+  return {
+    pointerX: VIRTUAL_WIDTH / 2,
+    pointerY: VIRTUAL_HEIGHT / 2,
+    litBuildings: [0, 1, 1, 1, 0, 1],
+    platformPulses: {},
+    shootingStars: [],
+    flagFlutter: 0,
+    ferrisBoost: 0,
+    moonGlow: 0,
+  };
+}
+
+export function stepEnvInteraction(envState: EnvInteractionState, dt: number): void {
+  if (dt <= 0) return;
+
+  const decay = Math.pow(0.92, dt);
+  for (const key of Object.keys(envState.platformPulses)) {
+    const nextVal = envState.platformPulses[key] * decay;
+    if (nextVal < 0.01) {
+      delete envState.platformPulses[key];
+    } else {
+      envState.platformPulses[key] = nextVal;
+    }
+  }
+
+  envState.flagFlutter = Math.max(0, envState.flagFlutter * Math.pow(0.94, dt));
+  envState.ferrisBoost = Math.max(0, envState.ferrisBoost * Math.pow(0.96, dt));
+  envState.moonGlow = Math.max(0, envState.moonGlow * Math.pow(0.95, dt));
+
+  for (let i = envState.shootingStars.length - 1; i >= 0; i--) {
+    const star = envState.shootingStars[i];
+    star.x += star.vx * dt;
+    star.y += star.vy * dt;
+    star.life += dt;
+    if (star.life >= star.maxLife) {
+      envState.shootingStars.splice(i, 1);
+    }
+  }
+}
+
+export interface EnvInteractionResult {
+  handled: boolean;
+  reaction:
+    | 'none'
+    | 'shooting-star'
+    | 'building-lights'
+    | 'platform-pulse'
+    | 'firefly-burst'
+    | 'moon-glow'
+    | 'bubble-burst'
+    | 'fort-flag';
+  mood?: PalMood;
+}
+
+export function triggerEnvironmentInteraction(
+  env: EnvironmentType,
+  x: number,
+  y: number,
+  envState: EnvInteractionState,
+  particles: Particle[],
+  platforms: Platform[]
+): EnvInteractionResult {
+  // 1. Check elevated platform hits first across all environments
+  for (const plat of platforms) {
+    if (plat.id === 'floor') continue;
+    const hitX = x >= plat.x - 6 && x <= plat.x + plat.width + 6;
+    const hitY = y >= plat.y - 18 && y <= plat.y + plat.height + 16;
+    if (hitX && hitY) {
+      envState.platformPulses[plat.id] = 1;
+      if (plat.type === 'mushroom') {
+        for (let i = 0; i < 8; i++) {
+          particles.push({
+            x: x + (Math.random() - 0.5) * 40,
+            y: plat.y - 2,
+            vx: (Math.random() - 0.5) * 2.4,
+            vy: -1.4 - Math.random() * 2.2,
+            life: 0,
+            maxLife: 45 + Math.random() * 20,
+            color: i % 2 === 0 ? '#a3e635' : '#fde68a',
+            size: 2.5 + Math.random() * 2,
+            kind: 'spark',
+            wobble: Math.random() * Math.PI * 2,
+          });
+        }
+      } else if (plat.type === 'bouncy') {
+        for (let i = 0; i < 6; i++) {
+          particles.push({
+            x: plat.x + plat.width * (0.2 + i * 0.12),
+            y: plat.y - 4,
+            vx: (Math.random() - 0.5) * 2.2,
+            vy: -2.2 - Math.random() * 1.8,
+            life: 0,
+            maxLife: 34,
+            text: i % 2 === 0 ? '⭐' : '✨',
+            size: 13,
+          });
+        }
+      } else if (env === 'playground' && plat.id === 'p3') {
+        envState.flagFlutter = 1;
+        for (let i = 0; i < 7; i++) {
+          particles.push({
+            x: plat.x + plat.width - 20,
+            y: plat.y - 28,
+            vx: -1.2 - Math.random() * 2.4,
+            vy: -1.5 - Math.random() * 1.5,
+            life: 0,
+            maxLife: 38,
+            color: i % 2 === 0 ? '#f0be67' : '#8fb99e',
+            size: 3 + Math.random() * 1.5,
+            kind: 'spark',
+            wobble: Math.random() * Math.PI * 2,
+          });
+        }
+        return { handled: true, reaction: 'fort-flag', mood: 'Joyful' };
+      } else {
+        for (let i = 0; i < 6; i++) {
+          particles.push({
+            x: x + (Math.random() - 0.5) * 28,
+            y: plat.y - 2,
+            vx: (Math.random() - 0.5) * 2,
+            vy: -1.1 - Math.random() * 1.3,
+            life: 0,
+            maxLife: 32,
+            color: env === 'city' ? 'rgba(210, 218, 212, 0.55)' : 'rgba(173, 208, 185, 0.65)',
+            size: 4 + Math.random() * 3,
+            kind: 'dot',
+          });
+        }
+      }
+      particles.push({
+        x,
+        y: plat.y,
+        vx: 0,
+        vy: 0,
+        life: 0,
+        maxLife: 24,
+        color: '#8fb99e',
+        size: 10,
+        kind: 'ring',
+      });
+      return { handled: true, reaction: 'platform-pulse', mood: 'Joyful' };
+    }
+  }
+
+  // 2. Environment-specific background interactions
+  if (env === 'city') {
+    const moonDist = Math.hypot(x - 675, y - 78);
+    if (moonDist < 48 || y < 145) {
+      envState.moonGlow = 1;
+      envState.shootingStars.push({
+        x: Math.max(80, Math.min(720, x)),
+        y: Math.max(24, Math.min(120, y)),
+        vx: x > VIRTUAL_WIDTH / 2 ? -8.5 : 8.5,
+        vy: 3.2,
+        life: 0,
+        maxLife: 46,
+      });
+      particles.push({
+        x,
+        y,
+        vx: 0,
+        vy: 0,
+        life: 0,
+        maxLife: 28,
+        color: '#e6ece8',
+        size: 12,
+        kind: 'ring',
+      });
+      return { handled: true, reaction: 'shooting-star', mood: 'Joyful' };
+    }
+
+    for (let i = 0; i < CITY_BUILDINGS.length; i++) {
+      const b = CITY_BUILDINGS[i];
+      if (x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h) {
+        envState.litBuildings[i] = envState.litBuildings[i] ? 0 : 1;
+        const turningOn = Boolean(envState.litBuildings[i]);
+        for (let p = 0; p < 5; p++) {
+          particles.push({
+            x: x + (Math.random() - 0.5) * 26,
+            y: y + (Math.random() - 0.5) * 18,
+            vx: (Math.random() - 0.5) * 1.4,
+            vy: -0.9 - Math.random() * 1.4,
+            life: 0,
+            maxLife: 30,
+            color: turningOn ? '#f0be67' : '#8fb99e',
+            size: 2.5 + Math.random() * 2,
+            kind: 'spark',
+            wobble: Math.random() * Math.PI * 2,
+          });
+        }
+        return { handled: true, reaction: 'building-lights', mood: 'Joyful' };
+      }
+    }
+
+    envState.shootingStars.push({
+      x: 120 + Math.random() * 480,
+      y: 35 + Math.random() * 55,
+      vx: 7.5,
+      vy: 2.8,
+      life: 0,
+      maxLife: 44,
+    });
+    return { handled: true, reaction: 'shooting-star', mood: 'Joyful' };
+  }
+
+  if (env === 'forest') {
+    const moonDist = Math.hypot(x - 700, y - 82);
+    if (moonDist < 54) {
+      envState.moonGlow = 1;
+      particles.push({
+        x: 700,
+        y: 82,
+        vx: 0,
+        vy: 0,
+        life: 0,
+        maxLife: 36,
+        color: '#fef08a',
+        size: 32,
+        kind: 'ring',
+      });
+      for (let i = 0; i < 8; i++) {
+        const ang = (i / 8) * Math.PI * 2;
+        particles.push({
+          x: 700 + Math.cos(ang) * 28,
+          y: 82 + Math.sin(ang) * 28,
+          vx: Math.cos(ang) * 1.5,
+          vy: Math.sin(ang) * 1.5,
+          life: 0,
+          maxLife: 42,
+          color: '#fef08a',
+          size: 3,
+          kind: 'spark',
+          wobble: ang,
+        });
+      }
+      return { handled: true, reaction: 'moon-glow', mood: 'Joyful' };
+    }
+
+    const leafPalette = ['#4ade80', '#8fb99e', '#a3e635', '#f0be67'];
+    for (let i = 0; i < 8; i++) {
+      particles.push({
+        x: x + (Math.random() - 0.5) * 44,
+        y: y + (Math.random() - 0.5) * 26,
+        vx: (Math.random() - 0.5) * 2.1,
+        vy: -1.4 - Math.random() * 1.4,
+        life: 0,
+        maxLife: 56 + Math.random() * 24,
+        color: leafPalette[i % leafPalette.length],
+        size: i % 2 === 0 ? 4 : 3,
+        kind: i % 2 === 0 ? 'leaf' : 'spark',
+        gravity: i % 2 === 0 ? 0.045 : 0,
+        wobble: Math.random() * Math.PI * 2,
+      });
+    }
+    return { handled: true, reaction: 'firefly-burst', mood: 'Joyful' };
+  }
+
+  // Playground: bubbles, confetti, and Ferris wheel speed boost!
+  const ferrisDist = Math.hypot(x - 190, y - 225);
+  if (ferrisDist < 95) {
+    envState.ferrisBoost = 1;
+  }
+  const bubbleColors = ['#8fb99e', '#f0be67', '#f472b6', '#7dd3fc', '#c4b5fd'];
+  for (let i = 0; i < 7; i++) {
+    particles.push({
+      x: x + (Math.random() - 0.5) * 34,
+      y: y + (Math.random() - 0.5) * 20,
+      vx: (Math.random() - 0.5) * 2.2,
+      vy: -1.3 - Math.random() * 1.8,
+      life: 0,
+      maxLife: 58 + Math.random() * 22,
+      color: bubbleColors[i % bubbleColors.length],
+      size: 5 + Math.random() * 5,
+      kind: 'bubble',
+      wobble: Math.random() * Math.PI * 2,
+    });
+  }
+  particles.push({
+    x,
+    y,
+    vx: 0,
+    vy: 0,
+    life: 0,
+    maxLife: 24,
+    color: '#f0be67',
+    size: 10,
+    kind: 'ring',
+  });
+  return { handled: true, reaction: 'bubble-burst', mood: 'Joyful' };
+}
 
 export function validatePalsPrefs(raw: unknown): PalsPrefs {
   if (!raw || typeof raw !== 'object') {
@@ -178,6 +491,7 @@ export interface PhysicsStepInput {
   onEatTreat: () => void;
   onSetMood: (mood: PalMood) => void;
   onBoostEnergy: (delta: number) => void;
+  envState?: EnvInteractionState;
 }
 
 export function stepPalsPhysics({
@@ -194,6 +508,7 @@ export function stepPalsPhysics({
   onEatTreat,
   onSetMood,
   onBoostEnergy,
+  envState,
 }: PhysicsStepInput): { consumedTreat: boolean } {
   let consumedTreat = false;
 
@@ -220,6 +535,9 @@ export function stepPalsPhysics({
             playBounceSound(audioController, soundEnabled, true);
             pal.stretch = 1.4;
             pal.squash = 0.7;
+            if (envState) {
+              envState.platformPulses[plat.id] = 1;
+            }
             particles.push({
               x: pal.x,
               y: plat.y,
@@ -231,6 +549,9 @@ export function stepPalsPhysics({
               size: 14,
             });
           } else {
+            if (plat.type === 'mushroom' && pal.vy > 2.5 && envState) {
+              envState.platformPulses[plat.id] = 0.85;
+            }
             if (pal.vy > 5) {
               playBounceSound(audioController, soundEnabled, false);
               pal.squash = 1.25;
@@ -273,17 +594,20 @@ export function stepPalsPhysics({
           pal.stateTimer = 140;
         } else {
           const rand = Math.random();
-          if (rand < 0.4) {
+          if (rand < 0.36) {
             pal.state = 'walking';
             pal.facing = Math.random() > 0.5 ? 'right' : 'left';
             pal.stateTimer = 60 + Math.floor(Math.random() * 90);
-          } else if (rand < 0.65 && selectedPal === 'pip') {
+          } else if (rand < 0.6 && selectedPal === 'pip') {
             pal.state = 'sliding';
             pal.facing = Math.random() > 0.5 ? 'right' : 'left';
             pal.stateTimer = 50 + Math.floor(Math.random() * 50);
-          } else if (rand < 0.85) {
+          } else if (rand < 0.78) {
             pal.state = 'idle';
             pal.stateTimer = 60 + Math.floor(Math.random() * 90);
+          } else if (rand < 0.86) {
+            pal.state = 'sleeping';
+            pal.stateTimer = 110 + Math.floor(Math.random() * 70);
           } else if (pal.isGrounded) {
             pal.vy = -9 - Math.random() * 3;
             pal.vx = (pal.facing === 'right' ? 3 : -3) * (0.8 + Math.random() * 0.5);
@@ -291,6 +615,19 @@ export function stepPalsPhysics({
             pal.stateTimer = 60;
           }
         }
+      }
+
+      if (pal.state === 'sleeping' && Math.floor(tickCount) % 45 === 0 && !treat && !ball) {
+        particles.push({
+          x: pal.x + (pal.facing === 'right' ? 12 : -12),
+          y: pal.y - pal.radius - 4,
+          vx: 0.4,
+          vy: -0.65,
+          life: 0,
+          maxLife: 58,
+          text: 'z',
+          size: 13,
+        });
       }
 
       if (pal.state === 'walking') {
@@ -307,7 +644,7 @@ export function stepPalsPhysics({
             vy: -0.5,
             life: 0,
             maxLife: 20,
-            color: 'rgba(255,255,255,0.4)',
+            color: 'rgba(255,255,255,0.45)',
             size: 4,
           });
         }
@@ -370,6 +707,9 @@ export function stepPalsPhysics({
           if (plat.type === 'bouncy') {
             ball.vy = -13;
             playBounceSound(audioController, soundEnabled, true);
+            if (envState) {
+              envState.platformPulses[plat.id] = 0.85;
+            }
           } else {
             ball.vy = -ball.vy * 0.75;
           }
@@ -423,406 +763,11 @@ export function stepPalsPhysics({
   return { consumedTreat };
 }
 
-export function renderEnvironmentBackground(
-  ctx: CanvasRenderingContext2D,
-  env: EnvironmentType,
-  tick: number
-): void {
-  if (env === 'city') {
-    const sky = ctx.createLinearGradient(0, 0, 0, VIRTUAL_HEIGHT);
-    sky.addColorStop(0, '#090d16');
-    sky.addColorStop(1, '#17223b');
-    ctx.fillStyle = sky;
-    ctx.fillRect(0, 0, VIRTUAL_WIDTH, VIRTUAL_HEIGHT);
-
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.7)';
-    for (let i = 0; i < 40; i++) {
-      const sx = (i * 73 + 12) % VIRTUAL_WIDTH;
-      const sy = (i * 37 + 5) % 240;
-      const rad = (i % 3 === 0 ? 1.5 : 1) * (0.8 + 0.2 * Math.sin(tick * 0.05 + i));
-      ctx.beginPath();
-      ctx.arc(sx, sy, rad, 0, Math.PI * 2);
-      ctx.fill();
-    }
-
-    ctx.fillStyle = '#131815';
-    ctx.fillRect(40, 160, 90, 250);
-    ctx.fillRect(150, 110, 110, 300);
-    ctx.fillRect(280, 140, 130, 270);
-    ctx.fillRect(430, 90, 100, 320);
-    ctx.fillRect(550, 130, 120, 280);
-    ctx.fillRect(690, 150, 80, 260);
-
-    ctx.fillStyle = '#8fb99e';
-    for (let row = 0; row < 6; row++) {
-      for (let col = 0; col < 3; col++) {
-        if ((row + col + Math.floor(tick * 0.02)) % 4 !== 0) {
-          ctx.fillRect(165 + col * 28, 140 + row * 22, 12, 10);
-          ctx.fillRect(450 + col * 26, 120 + row * 22, 10, 9);
-        }
-      }
-    }
-  } else if (env === 'forest') {
-    const sky = ctx.createLinearGradient(0, 0, 0, VIRTUAL_HEIGHT);
-    sky.addColorStop(0, '#04130d');
-    sky.addColorStop(1, '#0e2b1f');
-    ctx.fillStyle = sky;
-    ctx.fillRect(0, 0, VIRTUAL_WIDTH, VIRTUAL_HEIGHT);
-
-    ctx.fillStyle = '#fef08a';
-    ctx.beginPath();
-    ctx.arc(710, 80, 32, 0, Math.PI * 2);
-    ctx.fill();
-
-    ctx.fillStyle = '#062016';
-    ctx.beginPath();
-    ctx.arc(60, 200, 120, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.beginPath();
-    ctx.arc(740, 210, 130, 0, Math.PI * 2);
-    ctx.fill();
-
-    for (let i = 0; i < 15; i++) {
-      const fx = (i * 97 + tick * 0.4 * (i % 2 === 0 ? 1 : -1)) % VIRTUAL_WIDTH;
-      const fy = 100 + ((i * 43 + Math.sin(tick * 0.04 + i) * 30) % 270);
-      const glow = Math.sin(tick * 0.08 + i) * 0.5 + 0.5;
-      ctx.fillStyle = `rgba(163, 230, 53, ${0.4 + glow * 0.6})`;
-      ctx.beginPath();
-      ctx.arc((fx + VIRTUAL_WIDTH) % VIRTUAL_WIDTH, fy, 2 + glow * 1.5, 0, Math.PI * 2);
-      ctx.fill();
-    }
-  } else {
-    const sky = ctx.createLinearGradient(0, 0, 0, VIRTUAL_HEIGHT);
-    sky.addColorStop(0, '#19112b');
-    sky.addColorStop(1, '#2f1a4a');
-    ctx.fillStyle = sky;
-    ctx.fillRect(0, 0, VIRTUAL_WIDTH, VIRTUAL_HEIGHT);
-
-    const buntingColors = ['#f43f5e', '#8fb99e', '#fbbf24', '#34d399', '#a855f7'];
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.4)';
-    ctx.lineWidth = 1.5;
-    ctx.beginPath();
-    ctx.moveTo(0, 40);
-    ctx.quadraticCurveTo(400, 90, VIRTUAL_WIDTH, 40);
-    ctx.stroke();
-
-    for (let i = 0; i < 16; i++) {
-      const t = i / 15;
-      const bx = t * VIRTUAL_WIDTH;
-      const by = (1 - t) * (1 - t) * 40 + 2 * (1 - t) * t * 90 + t * t * 40;
-      ctx.fillStyle = buntingColors[i % buntingColors.length];
-      ctx.beginPath();
-      ctx.moveTo(bx - 10, by);
-      ctx.lineTo(bx + 10, by);
-      ctx.lineTo(bx, by + 18);
-      ctx.closePath();
-      ctx.fill();
-    }
-  }
-}
-
-export function renderPlatforms(
-  ctx: CanvasRenderingContext2D,
-  platforms: Platform[],
-  env: EnvironmentType
-): void {
-  for (const plat of platforms) {
-    if (plat.id === 'floor') {
-      if (env === 'city') {
-        ctx.fillStyle = '#1b211d';
-        ctx.fillRect(plat.x, plat.y, plat.width, plat.height);
-        ctx.fillStyle = '#8fb99e';
-        ctx.fillRect(plat.x, plat.y, plat.width, 4);
-      } else if (env === 'forest') {
-        ctx.fillStyle = '#14532d';
-        ctx.fillRect(plat.x, plat.y, plat.width, plat.height);
-        ctx.fillStyle = '#22c55e';
-        ctx.fillRect(plat.x, plat.y, plat.width, 5);
-      } else {
-        ctx.fillStyle = '#78350f';
-        ctx.fillRect(plat.x, plat.y, plat.width, plat.height);
-        ctx.fillStyle = '#f59e0b';
-        ctx.fillRect(plat.x, plat.y, plat.width, 5);
-      }
-      continue;
-    }
-
-    if (plat.type === 'bouncy') {
-      ctx.fillStyle = '#335942';
-      ctx.fillRect(plat.x, plat.y, plat.width, plat.height);
-      ctx.fillStyle = '#8fb99e';
-      ctx.fillRect(plat.x, plat.y, plat.width, 4);
-
-      ctx.strokeStyle = '#f59e0b';
-      ctx.lineWidth = 3;
-      for (let s = plat.x + 20; s < plat.x + plat.width - 15; s += 25) {
-        ctx.beginPath();
-        ctx.moveTo(s, plat.y + plat.height);
-        ctx.lineTo(s + 6, plat.y + plat.height + 12);
-        ctx.lineTo(s - 6, plat.y + plat.height + 24);
-        ctx.stroke();
-      }
-    } else if (plat.type === 'mushroom') {
-      ctx.fillStyle = '#e11d48';
-      ctx.beginPath();
-      ctx.ellipse(
-        plat.x + plat.width / 2,
-        plat.y + 10,
-        plat.width / 2,
-        plat.height,
-        0,
-        Math.PI,
-        0,
-        false
-      );
-      ctx.fill();
-
-      ctx.fillStyle = '#ffffff';
-      ctx.beginPath();
-      ctx.arc(plat.x + plat.width * 0.3, plat.y + 4, 5, 0, Math.PI * 2);
-      ctx.arc(plat.x + plat.width * 0.7, plat.y + 6, 6, 0, Math.PI * 2);
-      ctx.fill();
-
-      ctx.fillStyle = '#fef08a';
-      ctx.fillRect(plat.x + plat.width * 0.4, plat.y + 10, plat.width * 0.2, 40);
-    } else {
-      const color = env === 'city' ? '#2f3a33' : env === 'forest' ? '#713f12' : '#9a3412';
-      ctx.fillStyle = color;
-      ctx.fillRect(plat.x, plat.y, plat.width, plat.height);
-
-      ctx.fillStyle = env === 'city' ? '#62786a' : env === 'forest' ? '#15803d' : '#fb923c';
-      ctx.fillRect(plat.x, plat.y, plat.width, 4);
-    }
-  }
-}
-
-export function renderPal(ctx: CanvasRenderingContext2D, pal: PalEntity, palType: PalType): void {
-  ctx.save();
-  ctx.translate(pal.x, pal.y);
-  ctx.scale(pal.squash, pal.stretch);
-
-  const flip = pal.facing === 'left' ? -1 : 1;
-  ctx.scale(flip, 1);
-
-  if (palType === 'pip') {
-    if (pal.state === 'sliding') {
-      ctx.rotate(0.2);
-    }
-
-    ctx.fillStyle = 'rgba(0,0,0,0.25)';
-    ctx.beginPath();
-    ctx.ellipse(0, pal.radius, pal.radius * 0.8, 6, 0, 0, Math.PI * 2);
-    ctx.fill();
-
-    ctx.fillStyle = '#131815';
-    ctx.beginPath();
-    ctx.ellipse(0, 0, pal.radius * 0.85, pal.radius, 0, 0, Math.PI * 2);
-    ctx.fill();
-
-    ctx.fillStyle = '#e6ece8';
-    ctx.beginPath();
-    ctx.ellipse(2, 4, pal.radius * 0.55, pal.radius * 0.7, 0, 0, Math.PI * 2);
-    ctx.fill();
-
-    ctx.fillStyle = '#f59e0b';
-    ctx.beginPath();
-    ctx.moveTo(pal.radius * 0.5, -4);
-    ctx.lineTo(pal.radius * 0.95, 0);
-    ctx.lineTo(pal.radius * 0.5, 4);
-    ctx.closePath();
-    ctx.fill();
-
-    ctx.fillStyle = '#131815';
-    ctx.beginPath();
-    ctx.arc(pal.radius * 0.35, -7, 3.5, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.fillStyle = '#ffffff';
-    ctx.beginPath();
-    ctx.arc(pal.radius * 0.4, -8, 1.2, 0, Math.PI * 2);
-    ctx.fill();
-
-    const wingAngle =
-      pal.state === 'jumping'
-        ? Math.sin(pal.animTime * 14) * 0.6
-        : pal.state === 'walking'
-          ? Math.sin(pal.animTime * 8) * 0.3
-          : 0;
-    ctx.save();
-    ctx.translate(-pal.radius * 0.4, 0);
-    ctx.rotate(wingAngle);
-    ctx.fillStyle = '#1e293b';
-    ctx.beginPath();
-    ctx.ellipse(0, 4, 6, 14, 0.2, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
-
-    const footOffset = pal.state === 'walking' ? Math.sin(pal.animTime * 10) * 4 : 0;
-    ctx.fillStyle = '#ea580c';
-    ctx.beginPath();
-    ctx.ellipse(-6, pal.radius - 2 + footOffset, 6, 3, 0, 0, Math.PI * 2);
-    ctx.ellipse(6, pal.radius - 2 - footOffset, 6, 3, 0, 0, Math.PI * 2);
-    ctx.fill();
-  } else if (palType === 'barnaby') {
-    ctx.fillStyle = 'rgba(0,0,0,0.25)';
-    ctx.beginPath();
-    ctx.ellipse(0, pal.radius, pal.radius * 0.9, 6, 0, 0, Math.PI * 2);
-    ctx.fill();
-
-    ctx.fillStyle = '#b45309';
-    ctx.beginPath();
-    ctx.ellipse(0, 2, pal.radius * 0.9, pal.radius * 0.8, 0, 0, Math.PI * 2);
-    ctx.fill();
-
-    ctx.fillStyle = '#d97706';
-    ctx.beginPath();
-    ctx.arc(pal.radius * 0.35, -8, pal.radius * 0.65, 0, Math.PI * 2);
-    ctx.fill();
-
-    const earBounce = Math.sin(pal.animTime * 12) * 0.15;
-    ctx.save();
-    ctx.translate(pal.radius * 0.1, -14);
-    ctx.rotate(earBounce);
-    ctx.fillStyle = '#78350f';
-    ctx.beginPath();
-    ctx.ellipse(0, 10, 7, 14, -0.2, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
-
-    ctx.fillStyle = '#fef3c7';
-    ctx.beginPath();
-    ctx.ellipse(pal.radius * 0.65, -4, 9, 7, 0, 0, Math.PI * 2);
-    ctx.fill();
-
-    ctx.fillStyle = '#451a03';
-    ctx.beginPath();
-    ctx.arc(pal.radius * 0.85, -6, 3.5, 0, Math.PI * 2);
-    ctx.fill();
-
-    ctx.fillStyle = '#1e293b';
-    ctx.beginPath();
-    ctx.arc(pal.radius * 0.45, -11, 3.5, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.fillStyle = '#ffffff';
-    ctx.beginPath();
-    ctx.arc(pal.radius * 0.5, -12, 1.2, 0, Math.PI * 2);
-    ctx.fill();
-
-    const tailWag = Math.sin(pal.animTime * 18) * 0.5;
-    ctx.save();
-    ctx.translate(-pal.radius * 0.7, 0);
-    ctx.rotate(tailWag - 0.4);
-    ctx.fillStyle = '#b45309';
-    ctx.beginPath();
-    ctx.ellipse(-8, -4, 12, 4, -0.3, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
-
-    ctx.fillStyle = '#f43f5e';
-    ctx.beginPath();
-    ctx.ellipse(pal.radius * 0.75, 1, 3.5, 5, 0.3, 0, Math.PI * 2);
-    ctx.fill();
-  } else {
-    ctx.fillStyle = 'rgba(0,0,0,0.25)';
-    ctx.beginPath();
-    ctx.ellipse(0, pal.radius, pal.radius * 0.8, 5, 0, 0, Math.PI * 2);
-    ctx.fill();
-
-    const jellyGrad = ctx.createRadialGradient(-5, -5, 4, 0, 0, pal.radius);
-    jellyGrad.addColorStop(0, '#34d399');
-    jellyGrad.addColorStop(1, '#059669');
-    ctx.fillStyle = jellyGrad;
-    ctx.beginPath();
-    ctx.ellipse(0, 0, pal.radius * 0.85, pal.radius * 0.8, 0, 0, Math.PI * 2);
-    ctx.fill();
-
-    const leafSway = Math.sin(pal.animTime * 6) * 0.25;
-    ctx.save();
-    ctx.translate(0, -pal.radius * 0.75);
-    ctx.rotate(leafSway);
-    ctx.fillStyle = '#4ade80';
-    ctx.beginPath();
-    ctx.moveTo(0, 0);
-    ctx.quadraticCurveTo(8, -12, 0, -20);
-    ctx.quadraticCurveTo(-8, -12, 0, 0);
-    ctx.fill();
-    ctx.restore();
-
-    ctx.fillStyle = '#064e3b';
-    ctx.beginPath();
-    ctx.arc(pal.radius * 0.3, -4, 4, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.fillStyle = '#ffffff';
-    ctx.beginPath();
-    ctx.arc(pal.radius * 0.34, -5.5, 1.5, 0, Math.PI * 2);
-    ctx.fill();
-
-    ctx.fillStyle = 'rgba(251, 113, 133, 0.6)';
-    ctx.beginPath();
-    ctx.arc(pal.radius * 0.45, 3, 4, 0, Math.PI * 2);
-    ctx.fill();
-  }
-
-  ctx.restore();
-}
-
-export function renderBall(ctx: CanvasRenderingContext2D, ball: Ball): void {
-  ctx.save();
-  ctx.translate(ball.x, ball.y);
-
-  ctx.fillStyle = '#8fb99e';
-  ctx.beginPath();
-  ctx.arc(0, 0, ball.radius, 0, Math.PI * 2);
-  ctx.fill();
-
-  ctx.fillStyle = '#e6ece8';
-  ctx.beginPath();
-  ctx.arc(-3, -3, ball.radius * 0.4, 0, Math.PI * 2);
-  ctx.fill();
-
-  ctx.restore();
-}
-
-export function renderTreat(ctx: CanvasRenderingContext2D, treat: Treat): void {
-  ctx.save();
-  ctx.translate(treat.x, treat.y);
-  ctx.font = '22px sans-serif';
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-
-  const icon = treat.type === 'fish' ? '🐟' : treat.type === 'bone' ? '🦴' : '🫐';
-  ctx.fillText(icon, 0, 0);
-  ctx.restore();
-}
-
-export function renderParticles(
-  ctx: CanvasRenderingContext2D,
-  particles: Particle[],
-  dt = 1
-): void {
-  for (let i = particles.length - 1; i >= 0; i--) {
-    const p = particles[i];
-    p.life += dt;
-    p.x += p.vx * dt;
-    p.y += p.vy * dt;
-
-    const alpha = Math.max(0, 1 - p.life / p.maxLife);
-
-    ctx.save();
-    ctx.globalAlpha = alpha;
-    if (p.text) {
-      ctx.font = `${p.size}px sans-serif`;
-      ctx.textAlign = 'center';
-      ctx.fillText(p.text, p.x, p.y);
-    } else if (p.color) {
-      ctx.fillStyle = p.color;
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    ctx.restore();
-
-    if (p.life >= p.maxLife) {
-      particles.splice(i, 1);
-    }
-  }
-}
+export {
+  renderBall,
+  renderEnvironmentBackground,
+  renderPal,
+  renderParticles,
+  renderPlatforms,
+  renderTreat,
+} from './palsRenderer';

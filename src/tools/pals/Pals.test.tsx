@@ -2,10 +2,13 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { render, screen, fireEvent, act } from '@testing-library/react';
 import Pals from './Pals';
 import {
+  createEnvInteractionState,
   ENV_PLATFORMS,
   FLOOR_Y,
   normalizeFrameDelta,
+  stepEnvInteraction,
   stepPalsPhysics,
+  triggerEnvironmentInteraction,
 } from './palsEngine';
 import { createAudioController } from '../../shared/utils/audio';
 import type { PalEntity } from './types';
@@ -513,5 +516,82 @@ describe('Desktop Pals Component', () => {
     }).not.toThrow();
 
     expect(screen.getByText(/barnaby the pup/i)).toBeInTheDocument();
+  });
+
+  it('triggers interactive background reactions across City, Forest, and Playground', () => {
+    const particles: import('./types').Particle[] = [];
+
+    // City: sky spawns shooting star; clicking building toggles lights
+    const cityState = createEnvInteractionState();
+    const skyRes = triggerEnvironmentInteraction('city', 200, 60, cityState, particles, ENV_PLATFORMS.city);
+    expect(skyRes.reaction).toBe('shooting-star');
+    expect(cityState.shootingStars.length).toBe(1);
+
+    const prevLit = cityState.litBuildings[1];
+    const bldgRes = triggerEnvironmentInteraction('city', 190, 220, cityState, particles, ENV_PLATFORMS.city);
+    expect(bldgRes.reaction).toBe('building-lights');
+    expect(cityState.litBuildings[1]).not.toBe(prevLit);
+
+    // Forest: moon glow & firefly burst & mushroom pulse
+    const forestState = createEnvInteractionState();
+    const moonRes = triggerEnvironmentInteraction('forest', 700, 82, forestState, particles, ENV_PLATFORMS.forest);
+    expect(moonRes.reaction).toBe('moon-glow');
+    expect(forestState.moonGlow).toBe(1);
+
+    const fireflyRes = triggerEnvironmentInteraction('forest', 320, 140, forestState, particles, ENV_PLATFORMS.forest);
+    expect(fireflyRes.reaction).toBe('firefly-burst');
+
+    const shroomRes = triggerEnvironmentInteraction('forest', 140, 295, forestState, particles, ENV_PLATFORMS.forest);
+    expect(shroomRes.reaction).toBe('platform-pulse');
+    expect(forestState.platformPulses.f1).toBe(1);
+
+    // Playground: ferris wheel boost + bubble burst + fort flag + trampoline pulse
+    const pgState = createEnvInteractionState();
+    const bubbleRes = triggerEnvironmentInteraction('playground', 190, 220, pgState, particles, ENV_PLATFORMS.playground);
+    expect(bubbleRes.reaction).toBe('bubble-burst');
+    expect(pgState.ferrisBoost).toBe(1);
+
+    const fortRes = triggerEnvironmentInteraction('playground', 630, 220, pgState, particles, ENV_PLATFORMS.playground);
+    expect(fortRes.reaction).toBe('fort-flag');
+    expect(pgState.flagFlutter).toBe(1);
+
+    const trampRes = triggerEnvironmentInteraction('playground', 400, 325, pgState, particles, ENV_PLATFORMS.playground);
+    expect(trampRes.reaction).toBe('platform-pulse');
+    expect(pgState.platformPulses.p2).toBe(1);
+
+    // Decay step advances pulses and shooting stars cleanly
+    stepEnvInteraction(cityState, 60);
+    expect(cityState.shootingStars.length).toBe(0);
+    stepEnvInteraction(pgState, 10);
+    expect(pgState.platformPulses.p2).toBeLessThan(1);
+    expect(pgState.flagFlutter).toBeLessThan(1);
+  });
+
+  it('exercises live canvas background clicks and parallax across environments', () => {
+    render(<Pals onBack={onBackMock} />);
+    const canvas = screen.getByTestId('pals-canvas');
+
+    // City: hover parallax + click sky + click building + click platform
+    fireEvent.pointerMove(canvas, { clientX: 600, clientY: 120, pointerId: 1 });
+    fireEvent.pointerDown(canvas, { clientX: 675, clientY: 78, pointerId: 1 });
+    fireEvent.pointerDown(canvas, { clientX: 190, clientY: 200, pointerId: 1 });
+    fireEvent.pointerDown(canvas, { clientX: 140, clientY: 310, pointerId: 1 });
+    stepFrames(15);
+
+    // Forest: moon, canopy, mushroom
+    fireEvent.click(screen.getByRole('button', { name: /🌲 forest/i }));
+    fireEvent.pointerDown(canvas, { clientX: 700, clientY: 82, pointerId: 1 });
+    fireEvent.pointerDown(canvas, { clientX: 150, clientY: 295, pointerId: 1 });
+    fireEvent.pointerDown(canvas, { clientX: 300, clientY: 130, pointerId: 1 });
+    stepFrames(15);
+
+    // Playground: Ferris wheel, trampoline, high fort
+    fireEvent.click(screen.getByRole('button', { name: /🎪 playground/i }));
+    fireEvent.pointerDown(canvas, { clientX: 190, clientY: 220, pointerId: 1 });
+    fireEvent.pointerDown(canvas, { clientX: 400, clientY: 325, pointerId: 1 });
+    fireEvent.pointerDown(canvas, { clientX: 620, clientY: 220, pointerId: 1 });
+    stepFrames(15);
+
+    expect(screen.getByText(/mood: joyful/i)).toBeInTheDocument();
   });
 });
