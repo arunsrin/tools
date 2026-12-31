@@ -1,4 +1,4 @@
-export type ToolKey = 'big' | 'timezone' | 'picker' | 'pomo' | 'pals' | 'fractal' | 'biomorphs';
+export type ToolKey = 'big' | 'timezone' | 'picker' | 'pomo' | 'pals' | 'fractal' | 'biomorphs' | 'greatbooks';
 export type View = 'hub' | ToolKey;
 
 export interface ToolRegistryEntry {
@@ -48,6 +48,13 @@ export const TOOL_REGISTRY: readonly ToolRegistryEntry[] = [
     icon: '🌀',
   },
   {
+    key: 'greatbooks',
+    path: '/greatbooks',
+    title: 'Great Books',
+    description: 'Mortimer Adler’s reading list with verified Project Gutenberg public domain ebooks.',
+    icon: '📚',
+  },
+  {
     key: 'picker',
     path: '/picker',
     title: 'Random Picker',
@@ -71,6 +78,7 @@ export const TOOL_ROUTES: Record<ToolKey, string> = {
   pals: '/pals',
   fractal: '/fractal',
   biomorphs: '/biomorphs',
+  greatbooks: '/greatbooks',
 };
 
 export const TOOL_BY_KEY: Record<ToolKey, ToolRegistryEntry> = {
@@ -79,8 +87,9 @@ export const TOOL_BY_KEY: Record<ToolKey, ToolRegistryEntry> = {
   pomo: TOOL_REGISTRY[2],
   pals: TOOL_REGISTRY[3],
   fractal: TOOL_REGISTRY[4],
-  picker: TOOL_REGISTRY[5],
-  timezone: TOOL_REGISTRY[6],
+  greatbooks: TOOL_REGISTRY[5],
+  picker: TOOL_REGISTRY[6],
+  timezone: TOOL_REGISTRY[7],
 };
 
 const ROUTE_TO_TOOL: Record<string, ToolKey> = {
@@ -91,6 +100,7 @@ const ROUTE_TO_TOOL: Record<string, ToolKey> = {
   pals: 'pals',
   fractal: 'fractal',
   biomorphs: 'biomorphs',
+  greatbooks: 'greatbooks',
 };
 
 function matchSingleSegmentTool(rawPath: string): ToolKey | null {

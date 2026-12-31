@@ -9,6 +9,7 @@ import PomoTimer from './tools/pomo/PomoTimer';
 import Pals from './tools/pals/Pals';
 import FractalExplorer from './tools/fractal/FractalExplorer';
 import Biomorphs from './tools/biomorphs/Biomorphs';
+import GreatBooks from './tools/greatbooks/GreatBooks';
 import ChessWatermark from './components/ChessWatermark';
 import ToolErrorBoundary from './shared/components/ToolErrorBoundary';
 import {
@@ -102,6 +103,8 @@ export default function App() {
       activeTool = <FractalExplorer onBack={handleBackToHub} />;
     } else if (view === 'biomorphs') {
       activeTool = <Biomorphs onBack={handleBackToHub} />;
+    } else if (view === 'greatbooks') {
+      activeTool = <GreatBooks onBack={handleBackToHub} />;
     }
 
     return (
@@ -176,6 +179,16 @@ export default function App() {
             <div className="tool-icon">🌀</div>
             <h2>Fractal Explorer</h2>
             <p>Deep zoom Mandelbrot, Julia & Burning Ship sets with 4K wallpaper studio.</p>
+          </a>
+
+          <a
+            href={TOOL_ROUTES.greatbooks}
+            className="tool-card"
+            onClick={handleCardClick('greatbooks')}
+          >
+            <div className="tool-icon">📚</div>
+            <h2>Great Books</h2>
+            <p>Mortimer Adler’s reading list with verified Project Gutenberg public domain ebooks.</p>
           </a>
 
           <a
