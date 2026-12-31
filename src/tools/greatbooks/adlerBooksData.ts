@@ -1,5 +1,5 @@
 // Mortimer Adler's Reading List from "How to Read a Book" (Appendix A, 1972)
-// Curated with verified legal public domain ebook links from Project Gutenberg and copyright indicators.
+// Curated with Project Gutenberg links verified against the official pg_catalog.csv.gz feed (Dec 27, 2026).
 import type { AdlerAuthor } from "./greatBooksTypes";
 
 export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
@@ -55,7 +55,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "2-1",
         "title": "The Old Testament",
         "gbww": false,
-        "note": null,
+        "note": "King James Version (complete Old & New Testaments)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/10",
         "source": "Project Gutenberg",
@@ -71,7 +71,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 3,
     "name": "Aeschylus",
-    "dates": "c. 525\u2013456 B.C.",
+    "dates": "c. 525–456 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Drama & Theater",
     "gatewayToGreatBooks": false,
@@ -80,9 +80,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "3-a",
         "title": "Tragedies",
         "gbww": true,
-        "note": null,
+        "note": "Tragedies and Fragments (Plumptre translation)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/27458",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/53174",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -96,7 +96,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 4,
     "name": "Sophocles",
-    "dates": "c. 495\u2013406 B.C.",
+    "dates": "c. 495–406 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Drama & Theater",
     "gatewayToGreatBooks": false,
@@ -105,9 +105,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "4-a",
         "title": "Tragedies",
         "gbww": true,
-        "note": null,
+        "note": "The Seven Plays in English Verse (Lewis Campbell)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/31",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/14484",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -121,16 +121,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 5,
     "name": "Herodotus",
-    "dates": "c. 484\u2013425 B.C.",
+    "dates": "c. 484–425 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": false,
     "works": [
       {
         "id": "5-a",
-        "title": "History(of the Persian Wars)",
+        "title": "History (of the Persian Wars)",
         "gbww": true,
-        "note": null,
+        "note": "Volume 1 of 2 (Vol. 2: #2456)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/2707",
         "source": "Project Gutenberg",
@@ -146,7 +146,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 6,
     "name": "Euripides",
-    "dates": "c. 485\u2013406 B.C.",
+    "dates": "c. 485–406 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Drama & Theater",
     "gatewayToGreatBooks": false,
@@ -155,9 +155,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "6-a",
         "title": "Tragedies",
         "gbww": true,
-        "note": "esp. Medea,Hippolytus,The Bacchae",
+        "note": "esp. Medea,Hippolytus,The Bacchae — The Tragedies of Euripides, Volume I (Buckley)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/35170",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/15081",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -171,7 +171,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 7,
     "name": "Thucydides",
-    "dates": "c. 460\u2013400 B.C.",
+    "dates": "c. 460–400 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": false,
@@ -196,7 +196,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 8,
     "name": "Hippocrates",
-    "dates": "c. 460\u2013377? B.C.",
+    "dates": "c. 460–377? B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -205,9 +205,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "8-a",
         "title": "Medical Writings",
         "gbww": true,
-        "note": null,
+        "note": "The Genuine Works of Hippocrates, Vol. 1 of 2",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/5131",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/72583",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -221,7 +221,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 9,
     "name": "Aristophanes",
-    "dates": "c. 448\u2013380 B.C.",
+    "dates": "c. 448–380 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Drama & Theater",
     "gatewayToGreatBooks": false,
@@ -230,9 +230,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "9-a",
         "title": "Comedies",
         "gbww": true,
-        "note": "esp. The Clouds,The Birds,The Frogs",
+        "note": "esp. The Clouds,The Birds,The Frogs — The Eleven Comedies, Volume 1 (Vol. 2: #8689)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/7700",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/8688",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -246,7 +246,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 10,
     "name": "Plato",
-    "dates": "c. 427\u2013347 B.C.",
+    "dates": "c. 427–347 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -255,7 +255,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "10-a",
         "title": "Dialogues",
         "gbww": true,
-        "note": "esp. The Republic,Symposium,Phaedo,Meno,Apology,Phaedrus, Protagoras,Gorgias,Sophist,Theaetetus",
+        "note": "esp. The Republic,Symposium,Phaedo,Meno,Apology,Phaedrus, Protagoras,Gorgias,Sophist,Theaetetus — The Republic (Jowett; individual dialogues also on Gutenberg)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/1497",
         "source": "Project Gutenberg",
@@ -271,7 +271,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 11,
     "name": "Aristotle",
-    "dates": "384\u2013322 B.C.",
+    "dates": "384–322 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -280,7 +280,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "11-a",
         "title": "Works",
         "gbww": true,
-        "note": "esp. Organon,Physics,Metaphysics,On the Soul,The Nicomachean Ethics,Politics,Rhetoric,Poetics",
+        "note": "esp. Organon,Physics,Metaphysics,On the Soul,The Nicomachean Ethics,Politics,Rhetoric,Poetics — Nicomachean Ethics (Politics: #6762, Poetics: #1974, Categories: #2412)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/8438",
         "source": "Project Gutenberg",
@@ -296,7 +296,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 12,
     "name": "Epicurus",
-    "dates": "c. 341\u2013270 B.C.",
+    "dates": "c. 341–270 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": true,
@@ -305,9 +305,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "12-a",
         "title": "Letter to Herodotus",
         "gbww": false,
-        "note": null,
+        "note": "Preserved in Diogenes Laertius, Book X",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/57898",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/57342",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -320,9 +320,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "12-b",
         "title": "Letter to Menoeceus",
         "gbww": false,
-        "note": null,
+        "note": "Preserved in Diogenes Laertius, Book X",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/57898",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/57342",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -336,7 +336,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 13,
     "name": "Euclid",
-    "dates": "\ufb02.c. 300 B.C.",
+    "dates": "ﬂ.c. 300 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -345,7 +345,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "13-a",
         "title": "Elements (of Geometry)",
         "gbww": true,
-        "note": null,
+        "note": "The First Six Books of the Elements of Euclid (John Casey)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/21076",
         "source": "Project Gutenberg",
@@ -361,7 +361,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 14,
     "name": "Archimedes",
-    "dates": "c. 287\u2013212 B.C.",
+    "dates": "c. 287–212 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -370,9 +370,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "14-a",
         "title": "Works",
         "gbww": true,
-        "note": "esp. On the Equilibrium of Planes,On Floating Bodies,The SandReckoner",
+        "note": "esp. On the Equilibrium of Planes,On Floating Bodies,The SandReckoner — Geometrical Solutions Derived from Mechanics (partial works)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/71158",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/7825",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -386,7 +386,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 15,
     "name": "Apollonius of Perga",
-    "dates": "\ufb02.c. 240 B.C.",
+    "dates": "ﬂ.c. 240 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -397,21 +397,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/68266",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 16,
     "name": "Cicero",
-    "dates": "106\u201343 B.C.",
+    "dates": "106–43 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": true,
@@ -420,9 +415,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "16-a",
         "title": "Works",
         "gbww": false,
-        "note": "esp. Orations,On Friendship,On Old Age",
+        "note": "esp. Orations,On Friendship,On Old Age — De Officiis (Letters: #2812, Friendship/Old Age: #2808)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/14970",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/47001",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -436,7 +431,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 17,
     "name": "Lucretius",
-    "dates": "c. 95\u201355 B.C.",
+    "dates": "c. 95–55 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -461,7 +456,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 18,
     "name": "Virgil",
-    "dates": "70\u201319 B.C.",
+    "dates": "70–19 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Epic & Poetry",
     "gatewayToGreatBooks": false,
@@ -470,7 +465,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "18-a",
         "title": "Works",
         "gbww": true,
-        "note": null,
+        "note": "The Aeneid (Dryden; Eclogues: #230, Georgics: #232)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/228",
         "source": "Project Gutenberg",
@@ -486,7 +481,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 19,
     "name": "Horace",
-    "dates": "65\u20138 B.C.",
+    "dates": "65–8 B.C.",
     "era": "Ancient Greece & Rome",
     "genre": "Epic & Poetry",
     "gatewayToGreatBooks": false,
@@ -495,9 +490,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "19-a",
         "title": "Works",
         "gbww": false,
-        "note": "esp. Odes and Epodes,The Art of Poetry",
+        "note": "esp. Odes and Epodes,The Art of Poetry — The Works of Horace",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/5419",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/14020",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -520,7 +515,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "20-a",
         "title": "History of Rome",
         "gbww": false,
-        "note": null,
+        "note": "Books 01–08 (Vols. 2–4: #10907, #12582, #44318)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/19725",
         "source": "Project Gutenberg",
@@ -545,7 +540,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "21-a",
         "title": "Works",
         "gbww": false,
-        "note": "esp. Metamorphoses",
+        "note": "esp. Metamorphoses — Metamorphoses Books I–VII (Books VIII–XV: #26073)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/21765",
         "source": "Project Gutenberg",
@@ -561,7 +556,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 22,
     "name": "Plutarch",
-    "dates": "c. 45\u2013120",
+    "dates": "c. 45–120",
     "era": "Ancient Greece & Rome",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": true,
@@ -585,7 +580,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "22-b",
         "title": "Moralia",
         "gbww": false,
-        "note": null,
+        "note": "Plutarch's Morals (Shilleto)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/23639",
         "source": "Project Gutenberg",
@@ -601,7 +596,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 23,
     "name": "Tacitus",
-    "dates": "c. 55\u2013117",
+    "dates": "c. 55–117",
     "era": "Ancient Greece & Rome",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": true,
@@ -610,9 +605,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "23-a",
         "title": "Histories",
         "gbww": true,
-        "note": null,
+        "note": "Volumes I and II (Fyfe)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/108",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/16927",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -625,9 +620,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "23-b",
         "title": "Annals",
         "gbww": true,
-        "note": null,
+        "note": "First Six Annals (with Germany and Agricola)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/108",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/7959",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -640,47 +635,24 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "23-c",
         "title": "Agricola",
         "gbww": false,
-        "note": null,
+        "note": "The Germany and the Agricola of Tacitus",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Tacitus",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/7524",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       },
       {
         "id": "23-d",
         "title": "Germania",
         "gbww": false,
-        "note": null,
+        "note": "The Germany and the Agricola of Tacitus",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Tacitus",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
-      }
-    ]
-  },
-  {
-    "id": 24,
-    "name": "Nicomachus of Gerasa",
-    "dates": "\ufb02.c. 100 A.D.",
-    "era": "Ancient Greece & Rome",
-    "genre": "Science & Mathematics",
-    "gatewayToGreatBooks": false,
-    "works": [
-      {
-        "id": "24-a",
-        "title": "Introduction to Arithmetic",
-        "gbww": true,
-        "note": null,
-        "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/68997",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/7524",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -692,9 +664,29 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
     ]
   },
   {
+    "id": 24,
+    "name": "Nicomachus of Gerasa",
+    "dates": "ﬂ.c. 100 A.D.",
+    "era": "Ancient Greece & Rome",
+    "genre": "Science & Mathematics",
+    "gatewayToGreatBooks": false,
+    "works": [
+      {
+        "id": "24-a",
+        "title": "Introduction to Arithmetic",
+        "gbww": true,
+        "note": null,
+        "inCopyright": false,
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
+      }
+    ]
+  },
+  {
     "id": 25,
     "name": "Epictetus",
-    "dates": "c. 60\u2013120",
+    "dates": "c. 60–120",
     "era": "Ancient Greece & Rome",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": true,
@@ -703,7 +695,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "25-a",
         "title": "Discourses",
         "gbww": true,
-        "note": null,
+        "note": "Selection from the Discourses with the Encheiridion",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/10661",
         "source": "Project Gutenberg",
@@ -718,33 +710,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "25-b",
         "title": "Encheiridion (Handbook)",
         "gbww": false,
-        "note": null,
+        "note": "The Enchiridion (Higginson)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Epictetus",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
-      }
-    ]
-  },
-  {
-    "id": 26,
-    "name": "Ptolemy",
-    "dates": "c. 100\u2013170;\ufb02.127\u2013151",
-    "era": "Ancient Greece & Rome",
-    "genre": "Science & Mathematics",
-    "gatewayToGreatBooks": false,
-    "works": [
-      {
-        "id": "26-a",
-        "title": "Almagest",
-        "gbww": true,
-        "note": null,
-        "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/68832",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/45109",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -756,9 +724,29 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
     ]
   },
   {
+    "id": 26,
+    "name": "Ptolemy",
+    "dates": "c. 100–170;ﬂ.127–151",
+    "era": "Ancient Greece & Rome",
+    "genre": "Science & Mathematics",
+    "gatewayToGreatBooks": false,
+    "works": [
+      {
+        "id": "26-a",
+        "title": "Almagest",
+        "gbww": true,
+        "note": null,
+        "inCopyright": false,
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
+      }
+    ]
+  },
+  {
     "id": 27,
     "name": "Lucian",
-    "dates": "c. 120\u2013c. 190",
+    "dates": "c. 120–c. 190",
     "era": "Ancient Greece & Rome",
     "genre": "Essays & Satire",
     "gatewayToGreatBooks": true,
@@ -767,9 +755,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "27-a",
         "title": "Works",
         "gbww": false,
-        "note": "esp. The Way to Write History,The True History,The Sale of Creeds",
+        "note": "esp. The Way to Write History,The True History,The Sale of Creeds — Volume 1 of 4 (Vols. 2–4: #6585, #6829, #47242)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/64468",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/6327",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -783,7 +771,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 28,
     "name": "Marcus Aurelius",
-    "dates": "121\u2013180",
+    "dates": "121–180",
     "era": "Ancient Greece & Rome",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -808,7 +796,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 29,
     "name": "Galen",
-    "dates": "c. 130\u2013200",
+    "dates": "c. 130–200",
     "era": "Ancient Greece & Rome",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -819,7 +807,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/57597",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/43383",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -842,7 +830,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "30-1",
         "title": "The New Testament",
         "gbww": false,
-        "note": null,
+        "note": "King James Version (complete Old & New Testaments)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/10",
         "source": "Project Gutenberg",
@@ -858,7 +846,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 31,
     "name": "Plotinus",
-    "dates": "205\u2013270",
+    "dates": "205–270",
     "era": "Early Christian & Middle Ages",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -867,7 +855,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "31-a",
         "title": "The Enneads",
         "gbww": true,
-        "note": null,
+        "note": "Complete Works Vol. 1 of 4 (Vols. 2–4: #42931–#42933)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/42930",
         "source": "Project Gutenberg",
@@ -883,7 +871,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 32,
     "name": "St. Augustine",
-    "dates": "354\u2013430",
+    "dates": "354–430",
     "era": "Early Christian & Middle Ages",
     "genre": "Theology & Sacred Texts",
     "gatewayToGreatBooks": false,
@@ -892,7 +880,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "32-a",
         "title": "Works",
         "gbww": false,
-        "note": "esp. On the Teacher,*Confessions,*The City of God,*Christian Doctrine",
+        "note": "esp. On the Teacher,*Confessions,*The City of God,*Christian Doctrine — Confessions (City of God Vol. 1: #45304, Vol. 2: #45305)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/3296",
         "source": "Project Gutenberg",
@@ -942,9 +930,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "34-1",
         "title": "The Nibelungenlied",
         "gbww": false,
-        "note": "(TheV\u00f6lsunga Sagais the Scandinavian version of the same legend.",
+        "note": "(TheVölsunga Sagais the Scandinavian version of the same legend.",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/7420",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/1151",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -983,7 +971,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 36,
     "name": "St. Thomas Aquinas",
-    "dates": "c. 1225\u20131274",
+    "dates": "c. 1225–1274",
     "era": "Early Christian & Middle Ages",
     "genre": "Theology & Sacred Texts",
     "gatewayToGreatBooks": false,
@@ -992,7 +980,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "36-a",
         "title": "Summa Theologica",
         "gbww": true,
-        "note": null,
+        "note": "Part I (Prima Pars); Parts I-II: #17897, II-II: #18755, III: #19950",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/17611",
         "source": "Project Gutenberg",
@@ -1008,7 +996,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 37,
     "name": "Dante Alighieri",
-    "dates": "1265\u20131321",
+    "dates": "1265–1321",
     "era": "Early Christian & Middle Ages",
     "genre": "Epic & Poetry",
     "gatewayToGreatBooks": true,
@@ -1017,7 +1005,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "37-a",
         "title": "Works",
         "gbww": false,
-        "note": null,
+        "note": "The Divine Comedy (Cary, Doré illustrated)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/8800",
         "source": "Project Gutenberg",
@@ -1030,11 +1018,11 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
       },
       {
         "id": "37-b",
-        "title": "(esp.The New Life,On Monarchy,*The Divine Comedy)",
+        "title": "Selected Works (esp. The New Life, On Monarchy, *The Divine Comedy)",
         "gbww": false,
-        "note": null,
+        "note": "The New Life (Rossetti); De Monarchia: #33896",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/34547",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/41085",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1047,8 +1035,8 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   },
   {
     "id": 38,
-    "name": "Geo\ufb00rey Chaucer",
-    "dates": "c. 1340\u20131400",
+    "name": "Geoffrey Chaucer",
+    "dates": "c. 1340–1400",
     "era": "Early Christian & Middle Ages",
     "genre": "Epic & Poetry",
     "gatewayToGreatBooks": false,
@@ -1057,9 +1045,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "38-a",
         "title": "Works",
         "gbww": false,
-        "note": "esp. *Troilus and Criseyde,*Canterbury Tales",
+        "note": "esp. *Troilus and Criseyde,*Canterbury Tales — The Canterbury Tales, and Other Poems (Troilus: #257)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/221",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/2383",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1073,7 +1061,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 39,
     "name": "Leonardo da Vinci",
-    "dates": "1452\u20131519",
+    "dates": "1452–1519",
     "era": "Renaissance & Reformation",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -1097,8 +1085,8 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   },
   {
     "id": 40,
-    "name": "Niccol\u00f2 Machiavelli",
-    "dates": "1469\u20131527",
+    "name": "Niccolò Machiavelli",
+    "dates": "1469–1527",
     "era": "Renaissance & Reformation",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": false,
@@ -1138,7 +1126,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 41,
     "name": "Desiderius Erasmus",
-    "dates": "c. 1469\u20131536",
+    "dates": "c. 1469–1536",
     "era": "Renaissance & Reformation",
     "genre": "Essays & Satire",
     "gatewayToGreatBooks": false,
@@ -1149,7 +1137,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/939",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/9371",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1163,7 +1151,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 42,
     "name": "Nicolaus Copernicus",
-    "dates": "1473\u20131543",
+    "dates": "1473–1543",
     "era": "Renaissance & Reformation",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -1172,6 +1160,26 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "42-a",
         "title": "On the Revolutions of the Heavenly Spheres",
         "gbww": true,
+        "note": null,
+        "inCopyright": false,
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Sir Thomas More",
+    "dates": "c. 1478–1535",
+    "era": "Renaissance & Reformation",
+    "genre": "Philosophy & Ethics",
+    "gatewayToGreatBooks": false,
+    "works": [
+      {
+        "id": "43-a",
+        "title": "Utopia",
+        "gbww": false,
         "note": null,
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/2130",
@@ -1186,34 +1194,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
     ]
   },
   {
-    "id": 43,
-    "name": "Sir Thomas More",
-    "dates": "c. 1478\u20131535",
-    "era": "Renaissance & Reformation",
-    "genre": "Philosophy & Ethics",
-    "gatewayToGreatBooks": false,
-    "works": [
-      {
-        "id": "43-a",
-        "title": "Utopia",
-        "gbww": false,
-        "note": null,
-        "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/1547",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
-      }
-    ]
-  },
-  {
     "id": 44,
     "name": "Martin Luther",
-    "dates": "1483\u20131546",
+    "dates": "1483–1546",
     "era": "Renaissance & Reformation",
     "genre": "Theology & Sacred Texts",
     "gatewayToGreatBooks": false,
@@ -1222,9 +1205,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "44-a",
         "title": "Three Treatises",
         "gbww": false,
-        "note": null,
+        "note": "Works of Martin Luther, Vol. I (Vol. II: #34904)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/1200",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/31604",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1237,22 +1220,23 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "44-b",
         "title": "Table-Talk",
         "gbww": false,
-        "note": null,
+        "note": "Selections from the Table Talk",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Martin%20Luther",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/9841",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
   },
   {
     "id": 45,
-    "name": "Fran\u00e7ois Rabelais",
-    "dates": "c. 1495\u20131553",
+    "name": "François Rabelais",
+    "dates": "c. 1495–1553",
     "era": "Renaissance & Reformation",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": false,
@@ -1263,7 +1247,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/65135",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/1200",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1277,7 +1261,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 46,
     "name": "John Calvin",
-    "dates": "1509\u20131564",
+    "dates": "1509–1564",
     "era": "Renaissance & Reformation",
     "genre": "Theology & Sacred Texts",
     "gatewayToGreatBooks": false,
@@ -1286,6 +1270,31 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "46-a",
         "title": "Institutes of the Christian Religion",
         "gbww": false,
+        "note": "Volume 1 of 2 (Vol. 2: #64392)",
+        "inCopyright": false,
+        "downloadUrl": "https://www.gutenberg.org/ebooks/45001",
+        "source": "Project Gutenberg",
+        "formats": [
+          "ePub",
+          "Kindle",
+          "Read Online",
+          "Plain Text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Michel de Montaigne",
+    "dates": "1533–1592",
+    "era": "Renaissance & Reformation",
+    "genre": "Essays & Satire",
+    "gatewayToGreatBooks": false,
+    "works": [
+      {
+        "id": "47-a",
+        "title": "Essays",
+        "gbww": true,
         "note": null,
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/3600",
@@ -1300,16 +1309,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
     ]
   },
   {
-    "id": 47,
-    "name": "Michel de Montaigne",
-    "dates": "1533\u20131592",
+    "id": 48,
+    "name": "William Gilbert",
+    "dates": "1540–1603",
     "era": "Renaissance & Reformation",
-    "genre": "Essays & Satire",
+    "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
     "works": [
       {
-        "id": "47-a",
-        "title": "Essays",
+        "id": "48-a",
+        "title": "On the Loadstone and Magnetic Bodies",
         "gbww": true,
         "note": null,
         "inCopyright": false,
@@ -1325,16 +1334,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
     ]
   },
   {
-    "id": 48,
-    "name": "William Gilbert",
-    "dates": "1540\u20131603",
+    "id": 49,
+    "name": "Miguel de Cervantes",
+    "dates": "1547–1616",
     "era": "Renaissance & Reformation",
-    "genre": "Science & Mathematics",
+    "genre": "Fiction & Literature",
     "gatewayToGreatBooks": false,
     "works": [
       {
-        "id": "48-a",
-        "title": "On the Loadstone and Magnetic Bodies",
+        "id": "49-a",
+        "title": "Don Quixote",
         "gbww": true,
         "note": null,
         "inCopyright": false,
@@ -1350,34 +1359,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
     ]
   },
   {
-    "id": 49,
-    "name": "Miguel de Cervantes",
-    "dates": "1547\u20131616",
-    "era": "Renaissance & Reformation",
-    "genre": "Fiction & Literature",
-    "gatewayToGreatBooks": false,
-    "works": [
-      {
-        "id": "49-a",
-        "title": "Don Quixote",
-        "gbww": true,
-        "note": null,
-        "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/1942",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
-      }
-    ]
-  },
-  {
     "id": 50,
     "name": "Edmund Spenser",
-    "dates": "c. 1552\u20131599",
+    "dates": "c. 1552–1599",
     "era": "Renaissance & Reformation",
     "genre": "Epic & Poetry",
     "gatewayToGreatBooks": false,
@@ -1388,22 +1372,17 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/242",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       },
       {
         "id": "50-b",
-        "title": "The Fa\u00ebrie Queene",
+        "title": "The Faërie Queene",
         "gbww": false,
-        "note": null,
+        "note": "Vol. 1 of 2 (Vol. 2: #72698)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/5500",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/70717",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1417,7 +1396,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 51,
     "name": "Francis Bacon",
-    "dates": "1561\u20131626",
+    "dates": "1561–1626",
     "era": "Renaissance & Reformation",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": true,
@@ -1428,7 +1407,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/100",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/575",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1443,12 +1422,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Francis%20Bacon",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/5500",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       },
       {
@@ -1457,12 +1437,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Francis%20Bacon",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/45988",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       },
       {
@@ -1471,12 +1452,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Francis%20Bacon",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/2434",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -1484,7 +1466,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 52,
     "name": "William Shakespeare",
-    "dates": "1564\u20131616",
+    "dates": "1564–1616",
     "era": "Renaissance & Reformation",
     "genre": "Drama & Theater",
     "gatewayToGreatBooks": false,
@@ -1495,7 +1477,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/46207",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/100",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1509,7 +1491,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 53,
     "name": "Galileo Galilei",
-    "dates": "1564\u20131642",
+    "dates": "1564–1642",
     "era": "Renaissance & Reformation",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": true,
@@ -1520,7 +1502,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/68997",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/46036",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1535,21 +1517,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/68997",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 54,
     "name": "Johannes Kepler",
-    "dates": "1571\u20131630",
+    "dates": "1571–1630",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -1560,14 +1537,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/17921",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       },
       {
         "id": "54-b",
@@ -1575,21 +1547,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/17921",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 55,
     "name": "William Harvey",
-    "dates": "1578\u20131657",
+    "dates": "1578–1657",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -1600,7 +1567,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/3207",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/67065",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1613,28 +1580,30 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "55-b",
         "title": "On the Circulation of the Blood",
         "gbww": true,
-        "note": null,
+        "note": "Included in The Works of William Harvey M.D.",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=William%20Harvey",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/58857",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       },
       {
         "id": "55-c",
         "title": "On the Generation of Animals",
         "gbww": true,
-        "note": null,
+        "note": "Included in The Works of William Harvey M.D.",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=William%20Harvey",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/58857",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -1642,7 +1611,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 56,
     "name": "Thomas Hobbes",
-    "dates": "1588\u20131679",
+    "dates": "1588–1679",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": false,
@@ -1653,7 +1622,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/59",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/3207",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1666,8 +1635,8 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   },
   {
     "id": 57,
-    "name": "Ren\u00e9 Descartes",
-    "dates": "1596\u20131650",
+    "name": "René Descartes",
+    "dates": "1596–1650",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -1678,14 +1647,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/20",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       },
       {
         "id": "57-b",
@@ -1693,7 +1657,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/608",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/59",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1708,26 +1672,23 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Ren%C3%A9%20Descartes",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       },
       {
         "id": "57-d",
         "title": "Meditations on First Philosophy",
         "gbww": true,
-        "note": null,
+        "note": "Six Metaphysical Meditations",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Ren%C3%A9%20Descartes",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/70091",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -1735,7 +1696,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 58,
     "name": "John Milton",
-    "dates": "1608\u20131674",
+    "dates": "1608–1674",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Epic & Poetry",
     "gatewayToGreatBooks": false,
@@ -1744,9 +1705,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "58-a",
         "title": "Works",
         "gbww": false,
-        "note": null,
+        "note": "Poetical Works (Paradise Lost: #20, Areopagitica: #608)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/14954",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/1745",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1757,24 +1718,25 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
       },
       {
         "id": "58-b",
-        "title": "(esp. *the minor poems, * Areopagitica,*Paradise Lost,*Samson Agonistes)",
+        "title": "Selected Works (esp. the minor poems, *Areopagitica, *Paradise Lost, *Samson Agonistes)",
         "gbww": false,
-        "note": null,
+        "note": "Paradise Lost (Minor Poems: #31706, Areopagitica: #608)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=John%20Milton",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/20",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
   },
   {
     "id": 59,
-    "name": "Moli\u00e8re",
-    "dates": "1622\u20131673",
+    "name": "Molière",
+    "dates": "1622–1673",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Drama & Theater",
     "gatewayToGreatBooks": true,
@@ -1783,9 +1745,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "59-a",
         "title": "Comedies",
         "gbww": false,
-        "note": null,
+        "note": "Tartuffe (The Miser: #6923, Imaginary Invalid: #9070)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/8781",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/2027",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1796,16 +1758,17 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
       },
       {
         "id": "59-b",
-        "title": "(esp.The Miser,The School for Wives,The Misanthrope,The Doctor in Spite of Himself,Tartu\ufb00e)",
+        "title": "Selected Comedies (esp. The Miser, The School for Wives, The Misanthrope, The Doctor in Spite of Himself, Tartuffe)",
         "gbww": false,
-        "note": null,
+        "note": "The Miser (Tartuffe: #2027, Flying Doctor: #27072)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Moli%C3%A8re",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/6923",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -1813,7 +1776,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 60,
     "name": "Blaise Pascal",
-    "dates": "1623\u20131662",
+    "dates": "1623–1662",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -1824,7 +1787,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/31998",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/73959",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -1835,7 +1798,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
       },
       {
         "id": "60-b",
-        "title": "Pens\u00e9es",
+        "title": "Pensées",
         "gbww": true,
         "note": null,
         "inCopyright": false,
@@ -1850,25 +1813,20 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
       },
       {
         "id": "60-c",
-        "title": "Scienti\ufb01c Treatises",
+        "title": "Scientific Treatises",
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/68997",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 61,
     "name": "Christiaan Huygens",
-    "dates": "1629\u20131695",
+    "dates": "1629–1695",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -1893,7 +1851,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 62,
     "name": "Benedict de Spinoza",
-    "dates": "1632\u20131677",
+    "dates": "1632–1677",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -1918,7 +1876,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 63,
     "name": "John Locke",
-    "dates": "1632\u20131704",
+    "dates": "1632–1704",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -1926,6 +1884,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
       {
         "id": "63-a",
         "title": "Letter Concerning Toleration",
+        "gbww": true,
+        "note": null,
+        "inCopyright": false,
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
+      },
+      {
+        "id": "63-b",
+        "title": "“Of Civil Government” (second treatise in Two Treatises on Government)",
         "gbww": true,
         "note": null,
         "inCopyright": false,
@@ -1939,10 +1907,10 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         ]
       },
       {
-        "id": "63-b",
-        "title": "\u201cOf Civil Government\u201d (second treatise in Two Treatises on Government)",
+        "id": "63-c",
+        "title": "Essay Concerning Human Understanding",
         "gbww": true,
-        "note": null,
+        "note": "Volume 1 of 2 (Vol. 2: #10616)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/10615",
         "source": "Project Gutenberg",
@@ -1954,39 +1922,21 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         ]
       },
       {
-        "id": "63-c",
-        "title": "Essay Concerning Human Understanding",
-        "gbww": true,
-        "note": null,
-        "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=John%20Locke",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
-      },
-      {
         "id": "63-d",
         "title": "Thoughts Concerning Education",
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=John%20Locke",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 64,
     "name": "Jean Baptiste Racine",
-    "dates": "1639\u20131699",
+    "dates": "1639–1699",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Drama & Theater",
     "gatewayToGreatBooks": false,
@@ -1995,7 +1945,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "64-a",
         "title": "Tragedies",
         "gbww": false,
-        "note": "esp. Andromache,Phaedra",
+        "note": "esp. Andromache,Phaedra — Phaedra (Esther: #15790, Athaliah: #21967)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/1977",
         "source": "Project Gutenberg",
@@ -2011,7 +1961,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 65,
     "name": "Isaac Newton",
-    "dates": "1642\u20131727",
+    "dates": "1642–1727",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -2020,9 +1970,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "65-a",
         "title": "Mathematical Principles of Natural Philosophy",
         "gbww": true,
-        "note": null,
+        "note": "English translation (Newton's Principia)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/28233",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/76404",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2051,7 +2001,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 66,
     "name": "Gottfried Wilhelm von Leibniz",
-    "dates": "1646\u20131716",
+    "dates": "1646–1716",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -2062,14 +2012,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/39904",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       },
       {
         "id": "66-b",
@@ -2077,14 +2022,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/39904",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       },
       {
         "id": "66-c",
@@ -2092,21 +2032,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/39904",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 67,
     "name": "Daniel Defoe",
-    "dates": "1660\u20131731",
+    "dates": "1660–1731",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": true,
@@ -2131,14 +2066,14 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 68,
     "name": "Jonathan Swift",
-    "dates": "1667\u20131745",
+    "dates": "1667–1745",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": true,
     "works": [
       {
         "id": "68-a",
-        "title": "AT a l eo faT u b",
+        "title": "A Tale of a Tub",
         "gbww": false,
         "note": null,
         "inCopyright": false,
@@ -2157,7 +2092,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/4118",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/4208",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2168,7 +2103,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
       },
       {
         "id": "68-c",
-        "title": "Gulliver\u2019s Travels",
+        "title": "Gulliver’s Travels",
         "gbww": true,
         "note": null,
         "inCopyright": false,
@@ -2183,7 +2118,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
       },
       {
         "id": "68-d",
-        "title": "AM o d e s tP r o p o s a l",
+        "title": "A Modest Proposal",
         "gbww": false,
         "note": null,
         "inCopyright": false,
@@ -2201,7 +2136,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 69,
     "name": "William Congreve",
-    "dates": "1670\u20131729",
+    "dates": "1670–1729",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Drama & Theater",
     "gatewayToGreatBooks": false,
@@ -2226,7 +2161,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 70,
     "name": "George Berkeley",
-    "dates": "1685\u20131753",
+    "dates": "1685–1753",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -2251,7 +2186,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 71,
     "name": "Alexander Pope",
-    "dates": "1688\u20131744",
+    "dates": "1688–1744",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Epic & Poetry",
     "gatewayToGreatBooks": false,
@@ -2262,7 +2197,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/2428",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/7409",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2277,7 +2212,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/2300",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/9800",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2306,7 +2241,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 72,
     "name": "Charles de Secondat, Baron de Montesquieu",
-    "dates": "1689\u20131755",
+    "dates": "1689–1755",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": false,
@@ -2317,14 +2252,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/27532",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       },
       {
         "id": "72-b",
@@ -2332,20 +2262,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Charles%20de%20Secondat%2C%20Baron%20de%20Montesquieu",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 73,
     "name": "Voltaire",
-    "dates": "1694\u20131778",
+    "dates": "1694–1778",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Essays & Satire",
     "gatewayToGreatBooks": true,
@@ -2356,7 +2282,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/19942",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/2445",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2371,7 +2297,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/35621",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/19942",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2386,12 +2312,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Voltaire",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/18569",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -2399,7 +2326,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 74,
     "name": "Henry Fielding",
-    "dates": "1707\u20131754",
+    "dates": "1707–1754",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": false,
@@ -2408,9 +2335,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "74-a",
         "title": "Joseph Andrews",
         "gbww": false,
-        "note": null,
+        "note": "Volume 1 (Vol. 2: #9609)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/6593",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/9611",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2425,12 +2352,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Henry%20Fielding",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/6593",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -2438,7 +2366,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 75,
     "name": "Samuel Johnson",
-    "dates": "1709\u20131784",
+    "dates": "1709–1784",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Essays & Satire",
     "gatewayToGreatBooks": true,
@@ -2449,7 +2377,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/3709",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/13350",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2462,9 +2390,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "75-b",
         "title": "Dictionary",
         "gbww": false,
-        "note": null,
+        "note": "Preface to a Dictionary of the English Language",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/652",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/5430",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2479,26 +2407,28 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Samuel%20Johnson",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/652",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       },
       {
         "id": "75-d",
         "title": "The Lives of the Poets",
         "gbww": false,
-        "note": "esp. the essays on Milton and Pope",
+        "note": "esp. the essays on Milton and Pope — Volume 1 (Vol. II: #24218)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Samuel%20Johnson",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/4679",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -2506,7 +2436,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 76,
     "name": "David Hume",
-    "dates": "1711\u20131776",
+    "dates": "1711–1776",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": true,
@@ -2517,7 +2447,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/9662",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/4705",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2530,14 +2460,15 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "76-b",
         "title": "Essays Moral and Political",
         "gbww": false,
-        "note": null,
+        "note": "Essays (Political Discourses: #59792)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=David%20Hume",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/36120",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       },
       {
@@ -2546,20 +2477,21 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=David%20Hume",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/9662",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
   },
   {
     "id": 77,
-    "name": "Jean Jaques Rousseau",
-    "dates": "1712\u20131778",
+    "name": "Jean-Jacques Rousseau",
+    "dates": "1712–1778",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": true,
@@ -2583,9 +2515,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "77-b",
         "title": "On the Political Economy",
         "gbww": true,
-        "note": null,
+        "note": "Included in The Social Contract & Discourses",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/5427",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/46333",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2600,7 +2532,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/46333",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/5427",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2613,14 +2545,15 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "77-d",
         "title": "The Social Contract",
         "gbww": true,
-        "note": null,
+        "note": "The Social Contract & Discourses",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Jean%20Jaques%20Rousseau",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/46333",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -2628,7 +2561,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 78,
     "name": "Laurence Sterne",
-    "dates": "1713\u20131768",
+    "dates": "1713–1768",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": false,
@@ -2654,7 +2587,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/1079",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/804",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2668,7 +2601,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 79,
     "name": "Adam Smith",
-    "dates": "1723\u20131790",
+    "dates": "1723–1790",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": false,
@@ -2679,7 +2612,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/3300",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/67363",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2694,12 +2627,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Adam%20Smith",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/3300",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -2707,7 +2641,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 80,
     "name": "Immanuel Kant",
-    "dates": "1724\u20131804",
+    "dates": "1724–1804",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": true,
@@ -2733,7 +2667,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/5683",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/5682",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2748,7 +2682,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/48433",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/5683",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2763,13 +2697,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Immanuel%20Kant",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       },
       {
         "id": "80-e",
@@ -2777,12 +2707,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Immanuel%20Kant",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/48433",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       },
       {
@@ -2791,12 +2722,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Immanuel%20Kant",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/50922",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -2804,7 +2736,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 81,
     "name": "Edward Gibbon",
-    "dates": "1737\u20131794",
+    "dates": "1737–1794",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": false,
@@ -2813,7 +2745,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "81-a",
         "title": "The Decline and Fall of the Roman Empire",
         "gbww": true,
-        "note": null,
+        "note": "Table of Contents linking to all volumes (Vol. 1: #731)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/25717",
         "source": "Project Gutenberg",
@@ -2828,9 +2760,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "81-b",
         "title": "Autobiography",
         "gbww": false,
-        "note": null,
+        "note": "Memoirs of My Life and Writings",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/8900",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/6031",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2844,7 +2776,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 82,
     "name": "James Boswell",
-    "dates": "1740\u20131795",
+    "dates": "1740–1795",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Essays & Satire",
     "gatewayToGreatBooks": false,
@@ -2853,9 +2785,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "82-a",
         "title": "Journal",
         "gbww": false,
-        "note": "esp. London Journal",
+        "note": "esp. London Journal — Journal of a Tour to the Hebrides with Samuel Johnson",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/1564",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/6018",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -2868,14 +2800,15 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "82-b",
         "title": "Life of Samuel Johnson, Ll.D.",
         "gbww": true,
-        "note": null,
+        "note": "Abridged edition (Vols. 1–6: #8918–#11729)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=James%20Boswell",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/1564",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -2883,7 +2816,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 83,
     "name": "Antoine Laurent Lavoisier",
-    "dates": "1743\u20131794",
+    "dates": "1743–1794",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -2908,7 +2841,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 84,
     "name": "John Jay",
-    "dates": "1745\u20131829), James Madison (1751\u20131836), and Alexander Hamilton (1757\u20131804",
+    "dates": "1745–1829), James Madison (1751–1836), and Alexander Hamilton (1757–1804",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": false,
@@ -2933,7 +2866,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 85,
     "name": "Jeremy Bentham",
-    "dates": "1748\u20131832",
+    "dates": "1748–1832",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -2944,14 +2877,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/58212",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       },
       {
         "id": "85-b",
@@ -2959,20 +2887,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Jeremy%20Bentham",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 86,
     "name": "Johann Wolfgang von Goethe",
-    "dates": "1749\u20131832",
+    "dates": "1749–1832",
     "era": "Enlightenment & Scientific Revolution",
     "genre": "Drama & Theater",
     "gatewayToGreatBooks": false,
@@ -2981,7 +2905,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "86-a",
         "title": "Faust",
         "gbww": true,
-        "note": null,
+        "note": "Faust Part 1 (Bayard Taylor translation)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/14591",
         "source": "Project Gutenberg",
@@ -2996,9 +2920,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "86-b",
         "title": "Poetry and Truth",
         "gbww": false,
-        "note": null,
+        "note": "Truth and Poetry: From My Own Life",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/14591",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/52654",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3012,7 +2936,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 87,
     "name": "Jean Baptiste Joseph Fourier",
-    "dates": "1768\u20131830",
+    "dates": "1768–1830",
     "era": "19th Century",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -3023,21 +2947,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/47306",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 88,
     "name": "Georg Wilhelm Friedrich Hegel",
-    "dates": "1770\u20131831",
+    "dates": "1770–1831",
     "era": "19th Century",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -3048,14 +2967,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/40733",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       },
       {
         "id": "88-b",
@@ -3063,14 +2977,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/25525",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       },
       {
         "id": "88-c",
@@ -3078,20 +2987,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Georg%20Wilhelm%20Friedrich%20Hegel",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 89,
     "name": "William Wordsworth",
-    "dates": "1770\u20131850",
+    "dates": "1770–1850",
     "era": "19th Century",
     "genre": "Epic & Poetry",
     "gatewayToGreatBooks": false,
@@ -3100,9 +3005,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "89-a",
         "title": "Poems",
         "gbww": false,
-        "note": "esp. Lyrical Ballads,L u c yp o e m s ,s o n n e t s ;The Prelude",
+        "note": "esp. Lyrical Ballads,L u c yp o e m s ,s o n n e t s ;The Prelude — Poetical Works Vol. 1 of 8 (Lyrical Ballads: #9622)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/8824",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/10219",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3116,7 +3021,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 90,
     "name": "Samuel Taylor Coleridge",
-    "dates": "1772\u20131834",
+    "dates": "1772–1834",
     "era": "19th Century",
     "genre": "Epic & Poetry",
     "gatewayToGreatBooks": false,
@@ -3125,9 +3030,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "90-a",
         "title": "Poems",
         "gbww": false,
-        "note": "esp. \u201cKubla Khan,\u201dRime of the Ancient Mariner",
+        "note": "esp. “Kubla Khan,”Rime of the Ancient Mariner — Complete Poetical Works (Rime of the Ancient Mariner: #151)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/151",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/29090",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3142,7 +3047,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/151",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/6081",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3156,7 +3061,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 91,
     "name": "Jane Austen",
-    "dates": "1775\u20131817",
+    "dates": "1775–1817",
     "era": "19th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": false,
@@ -3196,7 +3101,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 92,
     "name": "Karl von Clausewitz",
-    "dates": "1780\u20131831",
+    "dates": "1780–1831",
     "era": "19th Century",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": true,
@@ -3221,7 +3126,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 93,
     "name": "Stendhal",
-    "dates": "1783\u20131842",
+    "dates": "1783–1842",
     "era": "19th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": false,
@@ -3245,9 +3150,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "93-b",
         "title": "The Charterhouse of Parma",
         "gbww": false,
-        "note": null,
+        "note": "Volume 1 (Vol. 2: #66375)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/44747",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/66374",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3262,12 +3167,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Stendhal",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/53720",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -3275,7 +3181,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 94,
     "name": "George Gordon, Lord Byron",
-    "dates": "1788\u20131824",
+    "dates": "1788–1824",
     "era": "19th Century",
     "genre": "Epic & Poetry",
     "gatewayToGreatBooks": false,
@@ -3300,7 +3206,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 95,
     "name": "Arthur Schopenhauer",
-    "dates": "1788\u20131860",
+    "dates": "1788–1860",
     "era": "19th Century",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": true,
@@ -3311,7 +3217,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/38427",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/10732",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3325,7 +3231,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 96,
     "name": "Michael Faraday",
-    "dates": "1791\u20131867",
+    "dates": "1791–1867",
     "era": "19th Century",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": true,
@@ -3349,7 +3255,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "96-b",
         "title": "Experimental Researches in Electricity",
         "gbww": true,
-        "note": null,
+        "note": "Volume 1",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/14986",
         "source": "Project Gutenberg",
@@ -3365,7 +3271,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 97,
     "name": "Charles Lyell",
-    "dates": "1797\u20131875",
+    "dates": "1797–1875",
     "era": "19th Century",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": true,
@@ -3390,7 +3296,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 98,
     "name": "Auguste Comte",
-    "dates": "1798\u20131857",
+    "dates": "1798–1857",
     "era": "19th Century",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -3399,9 +3305,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "98-a",
         "title": "The Positive Philosophy",
         "gbww": false,
-        "note": null,
+        "note": "A General View of Positivism (French Cours: #31882)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/31882",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/53799",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3414,15 +3320,15 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   },
   {
     "id": 99,
-    "name": "Honor\u00e9 de Balzac",
-    "dates": "1799\u20131850",
+    "name": "Honoré de Balzac",
+    "dates": "1799–1850",
     "era": "19th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": true,
     "works": [
       {
         "id": "99-a",
-        "title": "P\u00e8re Goriot",
+        "title": "Père Goriot",
         "gbww": false,
         "note": null,
         "inCopyright": false,
@@ -3437,16 +3343,17 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
       },
       {
         "id": "99-b",
-        "title": "Eug\u00e9nie Grandet",
+        "title": "Eugénie Grandet",
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Honor%C3%A9%20de%20Balzac",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/1715",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -3454,7 +3361,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 100,
     "name": "Ralph Waldo Emerson",
-    "dates": "1803\u20131882",
+    "dates": "1803–1882",
     "era": "19th Century",
     "genre": "Essays & Satire",
     "gatewayToGreatBooks": true,
@@ -3465,7 +3372,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/2945",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/6312",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3478,9 +3385,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "100-b",
         "title": "Essays",
         "gbww": false,
-        "note": null,
+        "note": "First Series (Second Series: #2945)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/2945",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/2944",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3495,20 +3402,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Ralph%20Waldo%20Emerson",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 101,
     "name": "Nathaniel Hawthorne",
-    "dates": "1804\u20131864",
+    "dates": "1804–1864",
     "era": "19th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": true,
@@ -3533,7 +3436,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 102,
     "name": "Alexis de Tocqueville",
-    "dates": "1805\u20131859",
+    "dates": "1805–1859",
     "era": "19th Century",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": true,
@@ -3542,7 +3445,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "102-a",
         "title": "Democracy in America",
         "gbww": false,
-        "note": null,
+        "note": "Volume 1 (Vol. 2: #816)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/815",
         "source": "Project Gutenberg",
@@ -3558,18 +3461,18 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 103,
     "name": "John Stuart Mill",
-    "dates": "1806\u20131873",
+    "dates": "1806–1873",
     "era": "19th Century",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": true,
     "works": [
       {
         "id": "103-a",
-        "title": "AS y s t e mo fL o g i c",
+        "title": "A System of Logic",
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/34901",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/27942",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3599,7 +3502,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/27083",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/5669",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3644,7 +3547,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/103",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/10378",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3658,7 +3561,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 104,
     "name": "Charles Darwin",
-    "dates": "1809\u20131882",
+    "dates": "1809–1882",
     "era": "19th Century",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": true,
@@ -3713,7 +3616,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 105,
     "name": "Charles Dickens",
-    "dates": "1812\u20131870",
+    "dates": "1812–1870",
     "era": "19th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": true,
@@ -3722,7 +3625,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "105-a",
         "title": "Works",
         "gbww": false,
-        "note": "esp. Pickwick Papers,David Copper\ufb01eld,Hard Times",
+        "note": "esp. Pickwick Papers,David Copperﬁeld,Hard Times — The Pickwick Papers (A Tale of Two Cities: #98, David Copperfield: #766)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/580",
         "source": "Project Gutenberg",
@@ -3738,7 +3641,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 106,
     "name": "Claude Bernard",
-    "dates": "1813\u20131878",
+    "dates": "1813–1878",
     "era": "19th Century",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": true,
@@ -3749,21 +3652,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/35154",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 107,
     "name": "Henry David Thoreau",
-    "dates": "1817\u20131862",
+    "dates": "1817–1862",
     "era": "19th Century",
     "genre": "Essays & Satire",
     "gatewayToGreatBooks": true,
@@ -3803,7 +3701,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 108,
     "name": "Karl Marx",
-    "dates": "1818\u20131883",
+    "dates": "1818–1883",
     "era": "19th Century",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": false,
@@ -3814,21 +3712,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": "(together with the *Communist Manifesto",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/61",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 109,
     "name": "George Eliot",
-    "dates": "1819\u20131880",
+    "dates": "1819–1880",
     "era": "19th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": false,
@@ -3839,7 +3732,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/2701",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/507",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3851,46 +3744,6 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
       {
         "id": "109-b",
         "title": "Middlemarch",
-        "gbww": false,
-        "note": null,
-        "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/4018",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
-      }
-    ]
-  },
-  {
-    "id": 110,
-    "name": "Herman Melville",
-    "dates": "1819\u20131891",
-    "era": "19th Century",
-    "genre": "Fiction & Literature",
-    "gatewayToGreatBooks": true,
-    "works": [
-      {
-        "id": "110-a",
-        "title": "Moby Dick",
-        "gbww": true,
-        "note": null,
-        "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/550",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
-      },
-      {
-        "id": "110-b",
-        "title": "Billy Budd",
         "gbww": false,
         "note": null,
         "inCopyright": false,
@@ -3906,9 +3759,49 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
     ]
   },
   {
+    "id": 110,
+    "name": "Herman Melville",
+    "dates": "1819–1891",
+    "era": "19th Century",
+    "genre": "Fiction & Literature",
+    "gatewayToGreatBooks": true,
+    "works": [
+      {
+        "id": "110-a",
+        "title": "Moby Dick",
+        "gbww": true,
+        "note": null,
+        "inCopyright": false,
+        "downloadUrl": "https://www.gutenberg.org/ebooks/2701",
+        "source": "Project Gutenberg",
+        "formats": [
+          "ePub",
+          "Kindle",
+          "Read Online",
+          "Plain Text"
+        ]
+      },
+      {
+        "id": "110-b",
+        "title": "Billy Budd",
+        "gbww": false,
+        "note": null,
+        "inCopyright": false,
+        "downloadUrl": "https://www.gutenberg.org/ebooks/76513",
+        "source": "Project Gutenberg",
+        "formats": [
+          "ePub",
+          "Kindle",
+          "Read Online",
+          "Plain Text"
+        ]
+      }
+    ]
+  },
+  {
     "id": 111,
     "name": "Fyodor Dostoevsky",
-    "dates": "1821\u20131881",
+    "dates": "1821–1881",
     "era": "19th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": true,
@@ -3949,7 +3842,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/2805",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/28054",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -3963,7 +3856,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 112,
     "name": "Gustave Flaubert",
-    "dates": "1821\u20131880",
+    "dates": "1821–1880",
     "era": "19th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": true,
@@ -3987,9 +3880,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "112-b",
         "title": "Three Stories",
         "gbww": false,
-        "note": null,
+        "note": "Three Short Works",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/1290",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/10458",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4003,7 +3896,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 113,
     "name": "Henrik Ibsen",
-    "dates": "1828\u20131906",
+    "dates": "1828–1906",
     "era": "19th Century",
     "genre": "Drama & Theater",
     "gatewayToGreatBooks": true,
@@ -4012,7 +3905,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "113-a",
         "title": "Plays",
         "gbww": false,
-        "note": "esp. Hedda Gabler,AD o l l \u2019 sH o u s e,The Wild Duck",
+        "note": "esp. Hedda Gabler,AD o l l ’ sH o u s e,The Wild Duck — A Doll's House (Ghosts: #8121, Hedda Gabler: #4093)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/2542",
         "source": "Project Gutenberg",
@@ -4028,7 +3921,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 114,
     "name": "Leo Tolstoy",
-    "dates": "1828\u20131910",
+    "dates": "1828–1910",
     "era": "19th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": true,
@@ -4069,7 +3962,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/24380",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/64908",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4082,14 +3975,15 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "114-d",
         "title": "Twenty-three Tales",
         "gbww": false,
-        "note": null,
+        "note": "What Men Live By, and Other Tales",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Leo%20Tolstoy",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/6157",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -4097,7 +3991,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 115,
     "name": "Mark Twain",
-    "dates": "1835\u20131910",
+    "dates": "1835–1910",
     "era": "19th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": true,
@@ -4137,7 +4031,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 116,
     "name": "William James",
-    "dates": "1842\u20131910",
+    "dates": "1842–1910",
     "era": "19th Century",
     "genre": "Psychology & Mind",
     "gatewayToGreatBooks": true,
@@ -4146,9 +4040,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "116-a",
         "title": "The Principles of Psychology",
         "gbww": true,
-        "note": null,
+        "note": "Volume 1 of 2 (Vol. 2: #57634)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/58279",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/57628",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4163,7 +4057,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/5649",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/621",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4178,7 +4072,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/621",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/5116",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4193,12 +4087,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=William%20James",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/32547",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       }
     ]
@@ -4206,7 +4101,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 117,
     "name": "Henry James",
-    "dates": "1843\u20131916",
+    "dates": "1843–1916",
     "era": "19th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": true,
@@ -4232,7 +4127,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/2833",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/432",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4246,7 +4141,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 118,
     "name": "Friedrich Wilhelm Nietzsche",
-    "dates": "1844\u20131900",
+    "dates": "1844–1900",
     "era": "19th Century",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -4300,9 +4195,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "118-d",
         "title": "The Will to Power",
         "gbww": false,
-        "note": null,
+        "note": "Books I and II (Books III and IV: #52915)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/52319",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/52914",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4315,8 +4210,8 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   },
   {
     "id": 119,
-    "name": "Jules Henri Poincar\u00e9",
-    "dates": "1854\u20131912",
+    "name": "Jules Henri Poincaré",
+    "dates": "1854–1912",
     "era": "20th Century",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": false,
@@ -4327,7 +4222,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/35451",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/37157",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4340,9 +4235,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "119-b",
         "title": "Science and Method",
         "gbww": false,
-        "note": null,
+        "note": "Included in The Foundations of Science",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/35451",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/39713",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4356,7 +4251,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 120,
     "name": "Sigmund Freud",
-    "dates": "1856\u20131939",
+    "dates": "1856–1939",
     "era": "20th Century",
     "genre": "Psychology & Mind",
     "gatewayToGreatBooks": false,
@@ -4367,7 +4262,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/48433",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/66048",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4382,7 +4277,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/48433",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/75810",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4396,10 +4291,15 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "title": "Civilization and Its Discontents",
         "gbww": true,
         "note": null,
-        "inCopyright": true,
-        "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
-        "formats": []
+        "inCopyright": false,
+        "downloadUrl": "https://www.gutenberg.org/ebooks/78221",
+        "source": "Project Gutenberg",
+        "formats": [
+          "ePub",
+          "Kindle",
+          "Read Online",
+          "Plain Text"
+        ]
       },
       {
         "id": "120-d",
@@ -4407,20 +4307,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": true,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Sigmund%20Freud",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 121,
     "name": "George Bernard Shaw",
-    "dates": "1856\u20131950",
+    "dates": "1856–1950",
     "era": "20th Century",
     "genre": "Drama & Theater",
     "gatewayToGreatBooks": true,
@@ -4429,9 +4325,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "121-a",
         "title": "Plays (and Prefaces)",
         "gbww": false,
-        "note": "esp. Man and Superman,Major Barbara,Caesar and Cleopatra, Pygmalion,Saint Joan",
+        "note": "esp. Man and Superman,Major Barbara,Caesar and Cleopatra, Pygmalion,Saint Joan — Man and Superman (Pygmalion: #3825, Major Barbara: #3790, Arms and the Man: #3618)",
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/3618",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/3328",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4445,7 +4341,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 122,
     "name": "Max Planck",
-    "dates": "1858\u20131947",
+    "dates": "1858–1947",
     "era": "20th Century",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": true,
@@ -4456,7 +4352,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/40030",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/33663",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4472,17 +4368,17 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       },
       {
         "id": "122-c",
-        "title": "Scienti\ufb01c Autobiography",
+        "title": "Scientific Autobiography",
         "gbww": false,
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       }
     ]
@@ -4490,7 +4386,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 123,
     "name": "Henri Bergson",
-    "dates": "1859\u20131941",
+    "dates": "1859–1941",
     "era": "20th Century",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -4501,7 +4397,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/26163",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/56852",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4516,6 +4412,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
+      },
+      {
+        "id": "123-c",
+        "title": "Creative Evolution",
+        "gbww": false,
+        "note": null,
+        "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/26163",
         "source": "Project Gutenberg",
         "formats": [
@@ -4526,27 +4432,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         ]
       },
       {
-        "id": "123-c",
-        "title": "Creative Evolution",
-        "gbww": false,
-        "note": null,
-        "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Henri%20Bergson",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
-      },
-      {
         "id": "123-d",
         "title": "The Two Sources of Morality and Religion",
         "gbww": false,
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       }
     ]
@@ -4554,7 +4446,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 124,
     "name": "John Dewey",
-    "dates": "1859\u20131952",
+    "dates": "1859–1952",
     "era": "20th Century",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": true,
@@ -4565,7 +4457,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/852",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/37423",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4595,13 +4487,9 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=John%20Dewey",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       },
       {
         "id": "124-d",
@@ -4610,7 +4498,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       }
     ]
@@ -4618,7 +4506,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 125,
     "name": "Alfred North Whitehead",
-    "dates": "1861\u20131947",
+    "dates": "1861–1947",
     "era": "20th Century",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": true,
@@ -4643,10 +4531,15 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "title": "Science and the Modern World",
         "gbww": false,
         "note": null,
-        "inCopyright": true,
-        "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
-        "formats": []
+        "inCopyright": false,
+        "downloadUrl": "https://www.gutenberg.org/ebooks/68611",
+        "source": "Project Gutenberg",
+        "formats": [
+          "ePub",
+          "Kindle",
+          "Read Online",
+          "Plain Text"
+        ]
       },
       {
         "id": "125-c",
@@ -4655,7 +4548,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       },
       {
@@ -4665,7 +4558,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       }
     ]
@@ -4673,7 +4566,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 126,
     "name": "George Santayana",
-    "dates": "1863\u20131952",
+    "dates": "1863–1952",
     "era": "20th Century",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": true,
@@ -4699,12 +4592,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=George%20Santayana",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/77155",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       },
       {
@@ -4714,7 +4608,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       }
     ]
@@ -4722,7 +4616,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 127,
     "name": "Nikolai Lenin",
-    "dates": "1870\u20131924",
+    "dates": "1870–1924",
     "era": "20th Century",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": false,
@@ -4733,21 +4627,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/46605",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 128,
     "name": "Marcel Proust",
-    "dates": "1871\u20131922",
+    "dates": "1871–1922",
     "era": "20th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": false,
@@ -4756,7 +4645,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "id": "128-a",
         "title": "Remembrance of Things Past",
         "gbww": false,
-        "note": null,
+        "note": "Swann's Way (Within a Budding Grove: #63532, Guermantes Way: #73425)",
         "inCopyright": false,
         "downloadUrl": "https://www.gutenberg.org/ebooks/7178",
         "source": "Project Gutenberg",
@@ -4772,7 +4661,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 129,
     "name": "Bertrand Russell",
-    "dates": "1872\u20131970",
+    "dates": "1872–1970",
     "era": "20th Century",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": true,
@@ -4798,12 +4687,13 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Bertrand%20Russell",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/2529",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
           "Kindle",
-          "Read Online"
+          "Read Online",
+          "Plain Text"
         ]
       },
       {
@@ -4813,7 +4703,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       },
       {
@@ -4823,7 +4713,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       }
     ]
@@ -4831,7 +4721,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 130,
     "name": "Thomas Mann",
-    "dates": "1875\u20131955",
+    "dates": "1875–1955",
     "era": "20th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": true,
@@ -4843,7 +4733,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       },
       {
@@ -4853,7 +4743,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       }
     ]
@@ -4861,7 +4751,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 131,
     "name": "Albert Einstein",
-    "dates": "1879\u20131955",
+    "dates": "1879–1955",
     "era": "20th Century",
     "genre": "Science & Mathematics",
     "gatewayToGreatBooks": true,
@@ -4872,7 +4762,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/30155",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/36276",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -4888,17 +4778,17 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       },
       {
         "id": "131-c",
-        "title": "The Evolution of Physics(with L. Infeld)",
+        "title": "The Evolution of Physics (with L. Infeld)",
         "gbww": false,
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       }
     ]
@@ -4906,14 +4796,14 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 132,
     "name": "James Joyce",
-    "dates": "1882\u20131941",
+    "dates": "1882–1941",
     "era": "20th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": true,
     "works": [
       {
         "id": "132-a",
-        "title": "\u201cThe Dead\u201d inDubliners",
+        "title": "“The Dead” in Dubliners",
         "gbww": false,
         "note": null,
         "inCopyright": false,
@@ -4961,7 +4851,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 133,
     "name": "Jacques Maritain",
-    "dates": "1882\u2013",
+    "dates": "1882–",
     "era": "20th Century",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -4973,7 +4863,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       },
       {
@@ -4983,7 +4873,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       },
       {
@@ -4993,7 +4883,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       },
       {
@@ -5003,7 +4893,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       }
     ]
@@ -5011,7 +4901,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 134,
     "name": "Franz Kafka",
-    "dates": "1883\u20131924",
+    "dates": "1883–1924",
     "era": "20th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": false,
@@ -5022,7 +4912,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/5200",
+        "downloadUrl": "https://www.gutenberg.org/ebooks/7849",
         "source": "Project Gutenberg",
         "formats": [
           "ePub",
@@ -5037,21 +4927,16 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "gbww": false,
         "note": null,
         "inCopyright": false,
-        "downloadUrl": "https://www.gutenberg.org/ebooks/7849",
-        "source": "Project Gutenberg",
-        "formats": [
-          "ePub",
-          "Kindle",
-          "Read Online",
-          "Plain Text"
-        ]
+        "downloadUrl": null,
+        "source": "Not Available",
+        "formats": []
       }
     ]
   },
   {
     "id": 135,
     "name": "Arnold Toynbee",
-    "dates": "1889\u2013",
+    "dates": "1889–",
     "era": "20th Century",
     "genre": "History, Politics & Society",
     "gatewayToGreatBooks": false,
@@ -5063,7 +4948,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       },
       {
@@ -5073,7 +4958,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       }
     ]
@@ -5081,7 +4966,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 136,
     "name": "Jean Paul Sartre",
-    "dates": "1905\u2013",
+    "dates": "1905–",
     "era": "20th Century",
     "genre": "Philosophy & Ethics",
     "gatewayToGreatBooks": false,
@@ -5093,7 +4978,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       },
       {
@@ -5103,7 +4988,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       },
       {
@@ -5113,7 +4998,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       }
     ]
@@ -5121,7 +5006,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
   {
     "id": 137,
     "name": "Aleksandr I. Solzhenitsyn",
-    "dates": "1918\u2013",
+    "dates": "1918–",
     "era": "20th Century",
     "genre": "Fiction & Literature",
     "gatewayToGreatBooks": false,
@@ -5133,7 +5018,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       },
       {
@@ -5143,7 +5028,7 @@ export const ADLER_GREAT_BOOKS: AdlerAuthor[] = [
         "note": null,
         "inCopyright": true,
         "downloadUrl": null,
-        "source": "In Copyright \u00b7 Reference Only",
+        "source": "In Copyright · Reference Only",
         "formats": []
       }
     ]

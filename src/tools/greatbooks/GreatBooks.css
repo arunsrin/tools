@@ -682,7 +682,8 @@
   color: #38bdf8;
 }
 
-.copyright-badge {
+.copyright-badge,
+.unavailable-badge {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
@@ -693,6 +694,12 @@
   border: 1px dashed #475569;
   padding: 0.35rem 0.65rem;
   border-radius: 6px;
+}
+
+.unavailable-badge {
+  color: #cbd5e1;
+  border-style: solid;
+  border-color: #334155;
 }
 
 /* Empty State */
@@ -753,7 +760,7 @@
 
 .footer-subtext {
   font-size: 0.82rem;
-  color: #64748b;
+  color: #94a3b8;
   margin-top: 0.5rem;
 }
 

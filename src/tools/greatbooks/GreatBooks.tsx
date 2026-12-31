@@ -424,9 +424,13 @@ const AuthorCard = memo(function AuthorCard({ author }: AuthorCardProps) {
 
               {/* Download / Ebook Link Action */}
               <div className="work-download-action">
-                {work.inCopyright || !work.downloadUrl ? (
+                {work.inCopyright ? (
                   <span className="copyright-badge" title="Under active copyright protection. Available at public libraries or bookstores.">
                     🔒 In Copyright · Reference Only
+                  </span>
+                ) : !work.downloadUrl ? (
+                  <span className="unavailable-badge" title="Public domain work not currently available in English on Project Gutenberg.">
+                    📄 Not Available on Project Gutenberg
                   </span>
                 ) : (
                   <a

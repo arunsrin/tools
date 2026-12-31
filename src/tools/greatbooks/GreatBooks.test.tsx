@@ -147,6 +147,41 @@ describe('GreatBooks Component', { timeout: 35000 }, () => {
     expect(screen.getAllByText(/Free on Project Gutenberg/i).length).toBeGreaterThan(0);
   });
 
+  it('links Greek tragedians (Aeschylus, Sophocles, Euripides) to verified Gutenberg editions', () => {
+    render(<GreatBooks onBack={onBackMock} />);
+
+    const searchInput = screen.getByRole('searchbox', { name: /search authors and books/i });
+
+    fireEvent.change(searchInput, { target: { value: 'Aeschylus' } });
+    expect(screen.getByRole('link', { name: /download or read tragedies/i })).toHaveAttribute(
+      'href',
+      'https://www.gutenberg.org/ebooks/53174'
+    );
+
+    fireEvent.change(searchInput, { target: { value: 'Sophocles' } });
+    expect(screen.getByRole('link', { name: /download or read tragedies/i })).toHaveAttribute(
+      'href',
+      'https://www.gutenberg.org/ebooks/14484'
+    );
+
+    fireEvent.change(searchInput, { target: { value: 'Euripides' } });
+    expect(screen.getByRole('link', { name: /download or read tragedies/i })).toHaveAttribute(
+      'href',
+      'https://www.gutenberg.org/ebooks/15081'
+    );
+  });
+
+  it('renders "Not Available on Project Gutenberg" for unhosted public domain works', () => {
+    render(<GreatBooks onBack={onBackMock} />);
+
+    const searchInput = screen.getByRole('searchbox', { name: /search authors and books/i });
+    fireEvent.change(searchInput, { target: { value: 'Montesquieu' } });
+
+    const unavailableBadges = screen.getAllByText(/not available on project gutenberg/i);
+    expect(unavailableBadges.length).toBeGreaterThan(0);
+    expect(screen.queryByText(/in copyright · reference only/i)).not.toBeInTheDocument();
+  });
+
   it('renders "In Copyright · Reference Only" badge for 20th C. copyrighted books', () => {
     render(<GreatBooks onBack={onBackMock} />);
 

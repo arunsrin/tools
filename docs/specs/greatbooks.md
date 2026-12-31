@@ -76,7 +76,8 @@ The **Great Books** tool catalogues, structures, and enriches Mortimer J. Adler 
 - Collection Badges (`GBWW`, `Gateway`).
 - Recommended Works list with Adler's specific dialogue/work recommendations highlighted.
 - Ebook Availability & Download Button:
-  - **Public Domain:** Prominent download button linking directly to verified Project Gutenberg eBook page with format indicators (`ePub`, `Kindle`, `Read Online`, `Plain Text`).
+  - **Public Domain (Available):** Prominent download button linking directly to verified Project Gutenberg eBook page (`pg_catalog.csv.gz`-verified) with format indicators (`ePub`, `Kindle`, `Read Online`, `Plain Text`).
+  - **Public Domain (Not on Project Gutenberg):** Subtle badge stating *"Not Available on Project Gutenberg"*.
   - **In Copyright:** Subtle badge stating *"In Copyright · Reference Only"*.
 - Zero Distraction: Clean, fast exploration focused strictly on Adler's curated corpus, works, and verified legal download destinations.
 
@@ -99,8 +100,8 @@ The **Great Books** tool catalogues, structures, and enriches Mortimer J. Adler 
 ## 6. Acceptance Criteria
 1. [x] All 137 authors from Adler's Appendix A catalogued with correct dates and works.
 2. [ ] Accurate assignment of 6 historical eras and 8 discipline genres across all entries.
-3. [ ] Canonical Project Gutenberg public domain download links for all non-copyrighted books.
-4. [ ] Clear "In Copyright / Reference Only" designation for modern copyrighted titles.
+3. [x] Canonical Project Gutenberg public domain download links verified against `pg_catalog.csv.gz` (206 verified direct links, 33 honest unavailable, 24 in copyright).
+4. [x] Clear "In Copyright · Reference Only" designation for modern copyrighted titles and "Not Available on Project Gutenberg" for unhosted public domain works.
 5. [ ] Working view switcher between Chronological Timeline and By Genre.
 6. [ ] Real-time search across author names, titles, and genres.
 7. [ ] Working filters for Free Ebook, GBWW, Gateway, Era, and Genre.

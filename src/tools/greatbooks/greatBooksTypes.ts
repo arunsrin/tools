@@ -19,6 +19,7 @@ export type BookGenre =
 
 export type DownloadSource =
   | 'Project Gutenberg'
+  | 'Not Available'
   | 'In Copyright · Reference Only';
 
 export interface BookWork {
